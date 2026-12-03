@@ -59,9 +59,10 @@
       "smartrecruiters:AbbVie:3743990015684516",
       "smartrecruiters:AbbVie:3743990015684556",
       "smartrecruiters:AbbVie:3743990015684626",
-      "smartrecruiters:AbbVie:3743990016414086"
+      "smartrecruiters:AbbVie:3743990016414086",
+      "smartrecruiters:AbbVie:3743990017189496"
      ],
-     "count": 17
+     "count": 18
     }
    }
   },
@@ -900,9 +901,10 @@
       "greenhouse:bandwidth:8414440",
       "greenhouse:bandwidth:8414444",
       "greenhouse:bandwidth:8414448",
-      "greenhouse:bandwidth:8414452"
+      "greenhouse:bandwidth:8414452",
+      "greenhouse:bandwidth:8432223"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -1149,9 +1151,12 @@
       "smartrecruiters:BoschGroup:744000146546699",
       "smartrecruiters:BoschGroup:744000146546849",
       "smartrecruiters:BoschGroup:744000146547599",
-      "smartrecruiters:BoschGroup:744000162076254"
+      "smartrecruiters:BoschGroup:744000162076254",
+      "smartrecruiters:BoschGroup:744000164346496",
+      "smartrecruiters:BoschGroup:744000164349935",
+      "smartrecruiters:BoschGroup:744000164350259"
      ],
-     "count": 4
+     "count": 7
     },
     "Fall 2026": {
      "first_posted": "2026-09-17",
@@ -1403,6 +1408,13 @@
    "name": "Castelion",
    "cycles": {
     "Fall 2026": {
+     "first_posted": "2026-09-07",
+     "role_ids": [
+      "greenhouse:castelioncorporation:4386047009"
+     ],
+     "count": 1
+    },
+    "Summer 2027": {
      "first_posted": "2026-09-07",
      "role_ids": [
       "greenhouse:castelioncorporation:4386047009"
@@ -2804,6 +2816,20 @@
     }
    }
   },
+  "gofundme": {
+   "name": "GoFundMe",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-30",
+     "role_ids": [
+      "greenhouse:gofundme:8380406",
+      "greenhouse:gofundme:8380488",
+      "greenhouse:gofundme:8438752"
+     ],
+     "count": 3
+    }
+   }
+  },
   "grant thornton": {
    "name": "Grant Thornton",
    "cycles": {
@@ -2873,6 +2899,18 @@
      "first_posted": "2026-09-22",
      "role_ids": [
       "ashby:grow-therapy:92bfe88a-4c23-48c8-8f7b-4959ab6cd8d8"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "gusto": {
+   "name": "Gusto",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-30",
+     "role_ids": [
+      "greenhouse:gusto:8415853"
      ],
      "count": 1
     }
@@ -3088,9 +3126,10 @@
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155561",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:155562",
       "oracle:ibqbjb.fa.ocs.oraclecloud.com:157903",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088"
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158088",
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:158336"
      ],
-     "count": 9
+     "count": 10
     }
    }
   },
@@ -3415,9 +3454,10 @@
     "Summer 2027": {
      "first_posted": "2026-11-02",
      "role_ids": [
-      "smartrecruiters:Intuitive:744000159218439"
+      "smartrecruiters:Intuitive:744000159218439",
+      "smartrecruiters:Intuitive:744000164381059"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -3711,6 +3751,18 @@
     }
    }
   },
+  "langan engineering environmental services": {
+   "name": "Langan Engineering & Environmental Services",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-10-22",
+     "role_ids": [
+      "greenhouse:langanengineeringandenvironmentalservicesllc:4451342009"
+     ],
+     "count": 1
+    }
+   }
+  },
   "lawrence livermore national laboratory llnl": {
    "name": "Lawrence Livermore National Laboratory (LLNL)",
    "cycles": {
@@ -3885,6 +3937,7 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
+      "greenhouse:lucidmotors:5290758007",
       "greenhouse:lucidmotors:5290800007",
       "greenhouse:lucidmotors:5290904007",
       "greenhouse:lucidmotors:5290911007",
@@ -3894,7 +3947,7 @@
       "greenhouse:lucidmotors:5290925007",
       "greenhouse:lucidmotors:5290947007"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -4265,6 +4318,19 @@
       "oracle:hckd.fa.us2.oraclecloud.com:2040172"
      ],
      "count": 1
+    }
+   }
+  },
+  "moloco": {
+   "name": "Moloco",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "greenhouse:moloco:8220100003",
+      "greenhouse:moloco:8220103003"
+     ],
+     "count": 2
     }
    }
   },
@@ -4871,6 +4937,18 @@
     }
    }
   },
+  "oracle": {
+   "name": "Oracle",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-03",
+     "role_ids": [
+      "oracle:eeho.fa.us2.oraclecloud.com:352642"
+     ],
+     "count": 1
+    }
+   }
+  },
   "oshkosh": {
    "name": "Oshkosh",
    "cycles": {
@@ -5132,6 +5210,18 @@
     }
    }
   },
+  "podium": {
+   "name": "Podium",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-02",
+     "role_ids": [
+      "greenhouse:podium81:8396524"
+     ],
+     "count": 1
+    }
+   }
+  },
   "poet": {
    "name": "POET",
    "cycles": {
@@ -5316,14 +5406,17 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11150",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11153",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11154",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11167",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11231",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11266",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324"
      ],
-     "count": 6
+     "count": 9
     }
    }
   },
@@ -5776,9 +5869,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-03",
      "role_ids": [
-      "greenhouse:samsungresearchamericainternship:8927216002"
+      "greenhouse:samsungresearchamericainternship:8927216002",
+      "greenhouse:samsungresearchamericainternship:8962812002",
+      "greenhouse:samsungresearchamericainternship:8969975002"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -5962,6 +6057,7 @@
      "role_ids": [
       "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:2d4c1eef-2569-46e1-9924-23588d5c5e86",
+      "ashby:shield:35c4e10c-ec77-46dd-b587-e847c9618a29",
       "ashby:shield:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:a28e047a-ee12-452c-883b-ecd995d1b6b2",
       "ashby:shield:db04c516-d21a-449c-8bfd-1cf830eafb5a",
@@ -5971,7 +6067,7 @@
       "lever:shieldai:ac38d092-f435-4301-880b-48d0e92679a4",
       "lever:shieldai:db8fc063-8856-4404-991c-f287712de949"
      ],
-     "count": 10
+     "count": 11
     }
    }
   },
@@ -7347,5 +7443,5 @@
    }
   }
  },
- "updated_at": "2026-11-30T16:10:53Z"
+ "updated_at": "2026-12-03T19:02:30Z"
 }
