@@ -34,7 +34,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 
 from intern_engine import config, enrich, filters, models, paths, sponsorship, store  # noqa: E402
 from intern_engine.models import Job  # noqa: E402
-from intern_engine.net import HostLimiter, Net  # noqa: E402
+from intern_engine.net import BotChallenge, HostLimiter, Net, ProviderPaused  # noqa: E402
 from intern_engine.pipeline import CONNECTORS, USER_AGENT  # noqa: E402
 
 _MIN_FETCH_COVERAGE = 0.80
@@ -44,7 +44,7 @@ _MIN_FETCH_COVERAGE = 0.80
 class TextResult:
     """Outcome of obtaining posting text; absence is never overloaded."""
 
-    status: str  # OK | NO-TEXT | FETCH-FAILED
+    status: str  # OK | NO-TEXT | FETCH-FAILED | TURNED-AWAY
     text: str = ""
     error: str = ""
 
@@ -56,6 +56,17 @@ def _record_to_job(record: dict) -> Job:
         title=record.get("title", ""), location=record.get("location", ""),
         url=record.get("url", ""), posted_at=record.get("posted_at"),
     )
+
+
+def _failure(exc: Exception) -> str:
+    """A provider refusing us is not a failed retrieval of that posting.
+
+    Workday's Cloudflare challenges (2026-11-13 on) turned away most Workday
+    roles, about 60% of the inferred backlog, so counting them as failures held
+    coverage under the floor and aborted the audit. They are skipped this week
+    instead, and audited once the provider answers again.
+    """
+    return "TURNED-AWAY" if isinstance(exc, (BotChallenge, ProviderPaused)) else "FETCH-FAILED"
 
 
 async def _texts_for(jobs: list[Job], companies: list[dict]) -> dict[str, TextResult]:
@@ -77,9 +88,7 @@ async def _texts_for(jobs: list[Job], companies: list[dict]) -> dict[str, TextRe
                     texts[job.id] = TextResult("OK" if text.strip() else "NO-TEXT", text)
                 except Exception as exc:  # noqa: BLE001 — audit one role, not none
                     print(f"  (fetch failed: {job.company} — {type(exc).__name__})")
-                    texts[job.id] = TextResult(
-                        "FETCH-FAILED", error=type(exc).__name__
-                    )
+                    texts[job.id] = TextResult(_failure(exc), error=type(exc).__name__)
             else:
                 list_sourced.setdefault((job.source, job.company_slug), []).append(job)
 
@@ -97,9 +106,7 @@ async def _texts_for(jobs: list[Job], companies: list[dict]) -> dict[str, TextRe
             except Exception as exc:  # noqa: BLE001
                 print(f"  (list fetch failed: {key[1]} — {type(exc).__name__})")
                 for job in wanted:
-                    texts[job.id] = TextResult(
-                        "FETCH-FAILED", error=type(exc).__name__
-                    )
+                    texts[job.id] = TextResult(_failure(exc), error=type(exc).__name__)
                 continue
             descriptions = {j.id: j.description or "" for j in fetched.jobs}
             for job in wanted:
@@ -126,12 +133,12 @@ def main() -> None:
 
     verdicts: dict[str, list] = {
         "CONFIRMED": [], "MOVED": [], "OFF-CYCLE": [],
-        "NO-SIGNAL": [], "NO-TEXT": [], "FETCH-FAILED": [],
+        "NO-SIGNAL": [], "NO-TEXT": [], "FETCH-FAILED": [], "TURNED-AWAY": [],
     }
     for record in inferred:
         result = texts[record["id"]]
-        if result.status == "FETCH-FAILED":
-            verdicts["FETCH-FAILED"].append((record, result.error or None))
+        if result.status in ("FETCH-FAILED", "TURNED-AWAY"):
+            verdicts[result.status].append((record, result.error or None))
             continue
         if result.status == "NO-TEXT":
             verdicts["NO-TEXT"].append((record, None))
@@ -147,8 +154,9 @@ def main() -> None:
         else:
             verdicts["OFF-CYCLE"].append((record, stated))
 
-    fetch_ok = len(inferred) - len(verdicts["FETCH-FAILED"])
-    coverage = fetch_ok / len(inferred) if inferred else 1.0
+    askable = len(inferred) - len(verdicts["TURNED-AWAY"])
+    fetch_ok = askable - len(verdicts["FETCH-FAILED"])
+    coverage = fetch_ok / askable if askable else 1.0
 
     for verdict, rows in verdicts.items():
         print(f"\n{verdict} ({len(rows)})")
@@ -160,7 +168,8 @@ def main() -> None:
             print(f"  {record.get('company','')[:26]:<26} | {note:<26} | "
                   f"{record.get('title','')[:56]}")
 
-    print(f"\nFetch coverage: {fetch_ok}/{len(inferred)} ({coverage:.1%})")
+    print(f"\nFetch coverage: {fetch_ok}/{askable} ({coverage:.1%}); "
+          f"{len(verdicts['TURNED-AWAY'])} turned away by their provider and skipped")
     if coverage < _MIN_FETCH_COVERAGE:
         print(f"Audit aborted: coverage is below {_MIN_FETCH_COVERAGE:.0%}; "
               "failed retrievals are not season evidence.")

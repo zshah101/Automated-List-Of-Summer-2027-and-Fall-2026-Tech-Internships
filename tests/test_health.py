@@ -66,6 +66,45 @@ class TestBreaker:
         assert health.key(professional) not in data
 
 
+class TestProviderRefusals:
+    """A provider saying no to us is not a board failing.
+
+    From 2026-11-22 Workday's Cloudflare challenged every board a run. Counting
+    those quarantined ~1,900 healthy boards in three runs, and registry-decay
+    held the whole site until 12-03.
+    """
+
+    WORKDAY = {"ats": "workday", "slug": "acme", "site": "Careers", "name": "Acme"}
+
+    def test_a_challenge_or_pause_leaves_no_mark(self):
+        data: dict = {}
+        for error in ("BotChallenge: bot challenge (429, cf-mitigated) from acme.wd1",
+                      "ProviderPaused: provider paused after a bot challenge (40s left)") * 3:
+            health.record(data, self.WORKDAY, error, now=NOW)
+        assert data == {}
+
+    def test_it_does_not_reset_a_real_failure_streak_either(self):
+        data: dict = {}
+        health.record(data, self.WORKDAY, "HTTPStatusError: 404", now=NOW)
+        health.record(data, self.WORKDAY, "ProviderPaused: paused", now=NOW)
+        assert data[health.key(self.WORKDAY)]["consecutive_failures"] == 1
+
+    def test_boards_benched_for_a_challenge_by_the_old_engine_come_back(self):
+        data = {health.key(self.WORKDAY): {
+            "consecutive_failures": 5, "last_attempt_at": "2026-07-01T11:00:00Z",
+            "last_error": "BotChallenge: bot challenge (429, cf-mitigated) from acme.wd1",
+        }}
+        active, benched = health.partition([self.WORKDAY], data, now=NOW)
+        assert active == [self.WORKDAY] and benched == []
+
+    def test_a_real_failure_still_quarantines(self):
+        data: dict = {}
+        for _ in range(3):
+            health.record(data, self.WORKDAY, "HTTPStatusError: Client error '422'", now=NOW)
+        _, benched = health.partition([self.WORKDAY], data, now=NOW + timedelta(hours=1))
+        assert benched == [self.WORKDAY]
+
+
 def test_corrupt_health_state_is_fatal(tmp_path, monkeypatch):
     path = tmp_path / "health.json"
     path.write_text('{"greenhouse:acme": {"consecutive_failures": "three"}}',

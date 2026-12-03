@@ -52,6 +52,7 @@ from .connectors import (
     workday,
 )
 from .net import HostLimiter, Net
+from .net import turned_away as net_turned_away
 
 CONNECTORS = {
     "greenhouse": greenhouse.fetch,
@@ -77,6 +78,10 @@ PER_HOST_CONCURRENCY = 8
 # into one eight-request queue.
 PER_PROVIDER_CONCURRENCY = GLOBAL_CONCURRENCY
 BOARD_TIMEOUT_SECONDS = 180
+# Wall-clock budget for the whole fetch, second chances included. A full sweep
+# with Workday answering took ~17 minutes; the job's hard limit is 45.
+FETCH_BUDGET_SECONDS = 20 * 60
+_MAX_SECOND_CHANCE_ROUNDS = 20
 USER_AGENT = f"intern-engine/3.0 (+https://github.com/{config.repo_slug()})"
 
 
@@ -145,9 +150,43 @@ def _partial_reason_counts(results) -> Counter:
     )
 
 
+async def _second_chances(results: list, refetch, limiter, deadline: float) -> None:
+    """Ask again the boards a provider turned away, once its pause is over.
+
+    A bot challenge pauses the whole provider (net._Brake), and every board that
+    reaches it during the pause is turned away without a request. Those boards
+    are not broken. They wait here, outside the global gate so they starve
+    nobody, and are re-asked when the pause ends; the brake restarts at one
+    request in flight and earns concurrency back as answers come back clean.
+    Whatever is still turned away when the budget runs out stays reported as
+    such, and the breaker does not hold it against the board.
+    """
+    loop = asyncio.get_running_loop()
+    for _ in range(_MAX_SECOND_CHANCE_ROUNDS):
+        pending = [
+            i for i, (_company, _result, error) in enumerate(results)
+            if net_turned_away(error)
+        ]
+        if not pending:
+            return
+        wait = limiter.next_resume() or 0.0
+        if loop.time() + wait >= deadline:
+            print(f"Fetch budget spent: {len(pending)} boards still turned away",
+                  flush=True)
+            return
+        print(f"{len(pending)} boards turned away by a paused provider; "
+              f"asking again in {wait:.0f}s", flush=True)
+        if wait:
+            await asyncio.sleep(wait)
+        retried = await asyncio.gather(*(refetch(results[i][0]) for i in pending))
+        for i, result in zip(pending, retried, strict=True):
+            results[i] = result
+
+
 async def _fetch_all(companies: list[dict], enrich_after):
     """Fetch every company, then run `enrich_after(results, net)` on the same
     client session so enrichment reuses connections instead of reopening them."""
+    deadline = asyncio.get_running_loop().time() + FETCH_BUDGET_SECONDS
     limiter = HostLimiter(
         PER_HOST_CONCURRENCY, per_provider=PER_PROVIDER_CONCURRENCY,
     )
@@ -167,27 +206,31 @@ async def _fetch_all(companies: list[dict], enrich_after):
         workday_net = Net(workday_client, limiter) if workday_client else default_net
         completed = 0
 
-        async def worker(company: dict):
+        async def worker(company: dict, first_pass: bool = True):
             nonlocal completed
             net = workday_net if company.get("ats") in ("workday", "oracle") else default_net
             async with gate:
                 result = await _fetch_bounded(company, net)
-            completed += 1
-            if completed % 250 == 0 or completed == len(companies):
-                print(
-                    f"Fetched boards: {completed}/{len(companies)}",
-                    flush=True,
-                )
+            if first_pass:
+                completed += 1
+                if completed % 250 == 0 or completed == len(companies):
+                    print(
+                        f"Fetched boards: {completed}/{len(companies)}",
+                        flush=True,
+                    )
             return result
 
         try:
-            results = await asyncio.gather(*(worker(c) for c in companies))
+            results = list(await asyncio.gather(*(worker(c) for c in companies)))
+            await _second_chances(
+                results, lambda c: worker(c, first_pass=False), limiter, deadline,
+            )
             enrich_result = await enrich_after(results, default_net, workday_net)
             for provider, seen in limiter.pushback().items():
                 print(
                     f"Pushback from {provider}: {seen['signals']} throttled "
-                    f"answers, concurrency cut {seen['cuts']}x "
-                    f"(lowest {seen['lowest']})",
+                    f"answers, concurrency cut {seen['cuts']}x, paused "
+                    f"{seen['pauses']}x (lowest {seen['lowest']})",
                     flush=True,
                 )
             return results, enrich_result
@@ -804,6 +847,10 @@ def run_update() -> tuple[dict, dict, list[str]]:
         existing, new_ids, len(enriched_ids), detail_fetches, purged,
         round(time.monotonic() - started, 1), no_year, offcycle,
         partial_by_reason,
+        turned_away=Counter(
+            company["ats"] for company, _result, error in results
+            if net_turned_away(error)
+        ),
     )
     write_stats(stats)
     _append_history(stats)
@@ -882,7 +929,8 @@ def _detection_latency(existing: dict, window_days: int = 7,
 def _build_stats(companies, benched, succeeded, complete_keys, errors, errors_by_ats,
                  kept, existing, new_ids, enriched, detail_fetches, purged, duration,
                  dropped_no_year=0, dropped_offcycle=0,
-                 partial_by_reason: Counter | None = None) -> dict:
+                 partial_by_reason: Counter | None = None,
+                 turned_away: Counter | None = None) -> dict:
     open_records = [r for r in existing.values() if r.get("is_open")]
     attempted = len(companies) - len(benched)
     dated = sum(1 for r in open_records if r.get("posted_at"))
@@ -898,6 +946,10 @@ def _build_stats(companies, benched, succeeded, complete_keys, errors, errors_by
         "fetched_ok": len(succeeded),
         "fetch_errors": errors,
         "errors_by_source": dict(errors_by_ats),
+        # The part of those errors that is a provider refusing us (a bot
+        # challenge or its pause), not a board failing. Kept apart because the
+        # breaker ignores it and the fix is never on the board.
+        "turned_away_by_source": dict(turned_away or {}),
         # Two rates, because they answer different questions and only quoting
         # the first one overstates coverage: "of the boards we attempted this
         # run" vs "of every board on the registry" (quarantined ones included).

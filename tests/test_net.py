@@ -284,7 +284,7 @@ class TestProviderBrake:
         workday, greenhouse, report = asyncio.run(go())
         assert workday == 16
         assert greenhouse == 32
-        assert report == {"workday": {"signals": 1, "cuts": 1, "lowest": 16}}
+        assert report == {"workday": {"signals": 1, "cuts": 1, "pauses": 0, "lowest": 16}}
 
     def test_a_bot_wall_is_pushback_and_a_404_is_not(self):
         async def go():
@@ -357,19 +357,107 @@ class TestBotChallenge:
             _run(handler, retries=3)
         assert len(attempts) == 1
 
-    def test_a_challenge_slows_the_provider_down(self, monkeypatch):
-        monkeypatch.setattr(net_module, "_CUT_SPACING_SECONDS", 0.0)
+    def test_a_challenge_pauses_the_whole_provider(self):
+        """2026-11-22: failing fast without pausing burned all 1,900 Workday
+        boards through one flag in ~80 seconds. Now nothing more is sent."""
+        sent = []
+
+        def handler(request):
+            sent.append(request.url.host)
+            if request.url.host.endswith("myworkdayjobs.com"):
+                return self._challenge()
+            return httpx.Response(200, json={"jobs": []})
 
         async def go():
             limiter = HostLimiter(per_host=8, per_provider=32)
-            client = httpx.AsyncClient(
-                transport=httpx.MockTransport(lambda _request: self._challenge()))
+            client = httpx.AsyncClient(transport=httpx.MockTransport(handler))
+            net = Net(client, limiter)
             try:
                 with pytest.raises(net_module.BotChallenge):
-                    await Net(client, limiter).post_json(
-                        "https://acme.wd12.myworkdayjobs.com/wday/cxs/acme/Site/jobs")
-                return limiter.pushback()
+                    await net.post_json("https://acme.wd12.myworkdayjobs.com/wday/cxs/acme/S/jobs")
+                with pytest.raises(net_module.ProviderPaused):
+                    await net.post_json("https://other.wd1.myworkdayjobs.com/wday/cxs/other/S/jobs")
+                await net.get_json("https://boards-api.greenhouse.io/v1/boards/a/jobs")
+                return limiter.pushback(), limiter.next_resume()
             finally:
                 await client.aclose()
 
-        assert asyncio.run(go()) == {"workday": {"signals": 1, "cuts": 1, "lowest": 16}}
+        report, resume = asyncio.run(go())
+        # the second Workday tenant was never asked; Greenhouse still was
+        assert sent == ["acme.wd12.myworkdayjobs.com", "boards-api.greenhouse.io"]
+        assert report == {"workday": {"signals": 1, "cuts": 0, "pauses": 1, "lowest": 1}}
+        assert 55 < resume <= 60
+
+
+class TestPause:
+    """What a challenge does to its provider, and how the provider comes back."""
+
+    @pytest.fixture
+    def clock(self, monkeypatch):
+        now = [1000.0]
+        monkeypatch.setattr(net_module, "_clock", lambda: now[0])
+        return now
+
+    def test_paused_providers_refuse_without_queueing(self, clock):
+        brake = _Brake(32, floor=8)
+        brake.challenged()
+
+        async def go():
+            await brake.acquire()
+
+        with pytest.raises(net_module.ProviderPaused):
+            asyncio.run(go())
+        assert brake._in_flight == 0
+
+    def test_the_pause_doubles_while_challenges_continue_and_resets_on_success(self, clock):
+        brake = _Brake(32, floor=8)
+        lengths = []
+        for _ in range(5):
+            brake.challenged()
+            lengths.append(round(brake.paused_for()))
+            clock[0] += brake.paused_for()
+        assert lengths == [60, 120, 240, 300, 300]
+        brake.succeeded()
+        brake.challenged()
+        assert round(brake.paused_for()) == 60
+
+    def test_challenges_from_one_flag_are_one_pause(self, clock):
+        brake = _Brake(32, floor=8)
+        for _ in range(20):  # every request in flight met the same flag
+            brake.challenged()
+        assert (brake.pauses, brake.signals, round(brake.paused_for())) == (1, 20, 60)
+
+    def test_after_the_pause_it_restarts_at_one_and_ramps_on_clean_answers(self, clock):
+        brake = _Brake(32, floor=8)
+        brake.challenged()
+        clock[0] += 61
+        assert brake.paused_for() == 0 and brake.limit == 1
+        for _ in range(1 + 2 + 3):
+            brake.succeeded()
+        assert brake.limit == 4
+
+    def test_a_request_queued_when_the_pause_starts_is_refused(self, clock):
+        async def go():
+            brake = _Brake(1, floor=1)
+            await brake.acquire()                      # the only slot
+            queued = asyncio.create_task(brake.acquire())
+            await _tick()
+            brake.challenged()                         # the holder met the flag
+            brake.release()                            # ...and gives its slot back
+            with pytest.raises(net_module.ProviderPaused):
+                await queued
+            return brake._in_flight, len(brake._waiters)
+
+        assert asyncio.run(go()) == (0, 0)
+
+
+class TestTurnedAway:
+    def test_provider_refusals_are_recognised_by_their_formatted_error(self):
+        assert net_module.turned_away("BotChallenge: bot challenge (429, cf-mitigated) from x")
+        assert net_module.turned_away("ProviderPaused: provider paused after a bot challenge")
+
+    def test_board_faults_are_not(self):
+        for error in (None, "", "HTTPStatusError: Client error '404 Not Found'",
+                      "HTTPStatusError: Client error '429 Too Many Requests'",
+                      "malformed-response", "board deadline exceeded (180s)"):
+            assert not net_module.turned_away(error)

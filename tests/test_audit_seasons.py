@@ -7,6 +7,7 @@ import sys
 import pytest
 
 import tools.audit_seasons as audit
+from intern_engine import net
 
 
 def _record(jid: str = "greenhouse:acme:1") -> dict:
@@ -93,6 +94,29 @@ def test_fetch_outage_fails_coverage_guard_without_saving(monkeypatch, tmp_path)
     with pytest.raises(SystemExit, match="2"):
         audit.main()
     assert saved == {}
+
+
+def test_roles_a_provider_turned_away_do_not_abort_the_audit(monkeypatch, tmp_path, capsys):
+    """2026-11-19 and 11-26: Workday's Cloudflare turned away ~60% of the
+    backlog and the coverage floor aborted the whole audit with exit 2."""
+    checked = _record("greenhouse:acme:checked")
+    refused = [_record(f"workday:acme:refused-{i}") for i in range(3)]
+    data = {r["id"]: r for r in (checked, *refused)}
+    texts = {checked["id"]: audit.TextResult("OK", "This is a Fall 2026 internship.")}
+    texts.update({r["id"]: audit.TextResult("TURNED-AWAY", error="ProviderPaused")
+                  for r in refused})
+    saved = _setup(monkeypatch, tmp_path, data, texts)
+    monkeypatch.setattr(sys, "argv", ["audit_seasons.py", "--apply"])
+    audit.main()
+    output = capsys.readouterr().out
+    assert "TURNED-AWAY (3)" in output
+    assert "Fetch coverage: 1/1 (100.0%); 3 turned away" in output
+    assert saved  # the role we could read was still audited and saved
+
+
+def test_the_provider_refusal_is_told_apart_from_a_failure():
+    assert audit._failure(net.ProviderPaused("paused")) == "TURNED-AWAY"
+    assert audit._failure(TimeoutError()) == "FETCH-FAILED"
 
 
 def test_no_text_and_no_signal_are_distinct_verdicts(monkeypatch, tmp_path, capsys):

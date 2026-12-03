@@ -479,3 +479,78 @@ class TestRetireGuessedCycles:
                                   "seasons": ["Summer 2027", "Fall 2026"]}})
         assert n == 1
         assert "seasons" not in out["a"]
+
+
+class TestSecondChances:
+    """Boards a paused provider turned away are asked again, within budget.
+
+    From 2026-11-22, failing them instead burned all ~1,900 Workday boards
+    through one Cloudflare flag per run.
+    """
+
+    GOOD = {"ats": "greenhouse", "slug": "fine", "name": "Fine"}
+    WD = {"ats": "workday", "slug": "acme", "site": "Careers", "name": "Acme"}
+
+    class _Limiter:
+        def __init__(self, waits):
+            self.waits = list(waits)
+
+        def next_resume(self):
+            return self.waits.pop(0) if self.waits else None
+
+    @staticmethod
+    def _results():
+        return [
+            (TestSecondChances.GOOD, pipeline.models.Fetch([], complete=True), None),
+            (TestSecondChances.WD, pipeline.models.Fetch(complete=False),
+             "ProviderPaused: provider paused after a bot challenge (40s left)"),
+        ]
+
+    @pytest.fixture
+    def slept(self, monkeypatch):
+        naps = []
+
+        async def nap(seconds):
+            naps.append(seconds)
+
+        monkeypatch.setattr(pipeline.asyncio, "sleep", nap)
+        return naps
+
+    def test_turned_away_boards_are_asked_again_once_the_pause_ends(self, slept):
+        results, asked = self._results(), []
+
+        async def refetch(company):
+            asked.append(company["slug"])
+            return company, pipeline.models.Fetch([], complete=True), None
+
+        asyncio.run(pipeline._second_chances(results, refetch, self._Limiter([40.0]), float("inf")))
+        assert asked == ["acme"]  # the healthy board is not refetched
+        assert slept == [40.0]
+        assert results[1][2] is None
+
+    def test_it_keeps_trying_through_repeated_pauses(self, slept):
+        results, outcomes = self._results(), iter([
+            "BotChallenge: bot challenge (429, cf-mitigated) from acme.wd1", None,
+        ])
+
+        async def refetch(company):
+            return company, pipeline.models.Fetch([], complete=True), next(outcomes)
+
+        asyncio.run(pipeline._second_chances(
+            results, refetch, self._Limiter([60.0, 120.0]), float("inf")))
+        assert slept == [60.0, 120.0]
+        assert results[1][2] is None
+
+    def test_it_stops_when_the_budget_cannot_cover_the_pause(self, slept):
+        results = self._results()
+
+        async def refetch(company):  # pragma: no cover - must not be called
+            raise AssertionError("asked past the budget")
+
+        async def go():
+            deadline = asyncio.get_running_loop().time() + 30
+            await pipeline._second_chances(results, refetch, self._Limiter([300.0]), deadline)
+
+        asyncio.run(go())
+        assert slept == []
+        assert pipeline.net_turned_away(results[1][2])  # still reported as turned away

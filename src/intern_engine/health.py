@@ -9,7 +9,13 @@ exponential backoff window:
 
 A quarantined company is still retried once its window expires, so boards that
 come back (rate-limit storms, Workday bot walls) recover on their own — and one
-success resets the count to zero. State lives in data/health.json, committed by
+success resets the count to zero.
+
+A provider refusing US is not a board failing, and never counts: a bot
+challenge, or the provider-wide pause that follows one (see net.turned_away).
+From 2026-11-22 Workday's Cloudflare challenged every board a run; counting
+those quarantined ~1,900 healthy boards within three runs, and the
+registry-decay gate held the site for days. State lives in data/health.json, committed by
 CI, so the breaker's decisions are auditable in git history like everything else.
 """
 
@@ -20,6 +26,7 @@ import os
 from datetime import UTC, datetime, timedelta
 
 from . import paths, registry
+from .net import turned_away
 
 _THRESHOLD = 3          # consecutive failures before quarantine kicks in
 _BASE_HOURS = 6         # first quarantine window
@@ -94,6 +101,8 @@ def is_quarantined(entry: dict | None, now: datetime) -> bool:
     failures = entry.get("consecutive_failures", 0)
     if failures < _THRESHOLD:
         return False
+    if turned_away(entry.get("last_error")):
+        return False  # benched by an older engine for the provider's refusal
     last = entry.get("last_attempt_at")
     if not last:
         return False
@@ -133,6 +142,8 @@ def migrate_legacy_keys(companies: list[dict], data: dict) -> int:
 
 def record(data: dict, company: dict, error: str | None, now: datetime | None = None) -> None:
     """Update one company's entry after a fetch attempt."""
+    if turned_away(error):
+        return  # the provider said no, not the board: nothing to hold against it
     now = now or datetime.now(UTC)
     ts = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     k = key(company)
