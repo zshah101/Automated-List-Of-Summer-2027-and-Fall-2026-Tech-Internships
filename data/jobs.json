@@ -39941,9 +39941,13 @@
     "posted_at_source": "exact",
     "requisition_id": "REF65259Y",
     "salary": null,
-    "season": "Not stated",
-    "season_inferred": true,
-    "seasons": null,
+    "season": "Summer 2027",
+    "season_audit_verdict": "moved",
+    "season_audited_at": "2026-12-04T06:58:27Z",
+    "season_inferred": false,
+    "seasons": [
+      "Summer 2027"
+    ],
     "skills": [
       "Python",
       "Java",
@@ -39976,9 +39980,13 @@
     "posted_at_source": "exact",
     "requisition_id": "REF65259Y",
     "salary": null,
-    "season": "Not stated",
-    "season_inferred": true,
-    "seasons": null,
+    "season": "Summer 2027",
+    "season_audit_verdict": "moved",
+    "season_audited_at": "2026-12-04T06:58:27Z",
+    "season_inferred": false,
+    "seasons": [
+      "Summer 2027"
+    ],
     "skills": [
       "Python",
       "Java",

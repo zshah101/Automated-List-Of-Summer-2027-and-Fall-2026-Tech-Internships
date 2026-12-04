@@ -584,14 +584,6 @@
     <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:VeoliaEnvironnementSA:744000163377969</id>
-    <title>Veolia: Manufacturing Software Engineer Intern 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163377969"/>
-    <updated>2026-11-25T04:10:48Z</updated>
-    <category term="Summer 2027"/>
-    <summary>2 openings · Summer 2027 · Hardware · Boulder, CO, United States · Python, Java, C#, SQL, Git · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:amazon:amazon:10606968</id>
     <title>Amazon: Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)</title>
     <link href="https://www.amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027"/>
@@ -806,5 +798,13 @@
     <updated>2026-11-22T01:19:01Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · San Francisco, California · Kubernetes, Docker, Linux</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:hexarmor:8206200003</id>
+    <title>HexArmor: Software Engineering Intern</title>
+    <link href="https://job-boards.greenhouse.io/hexarmor/jobs/8206200003"/>
+    <updated>2026-11-23T03:07:26Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Atlanta, Georgia, United States · JavaScript, SQL, Ruby, React, HTML/CSS · status: closed</summary>
   </entry>
 </feed>

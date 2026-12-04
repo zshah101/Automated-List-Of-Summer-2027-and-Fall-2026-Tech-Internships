@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-12-04T06:09:31Z",
  "data_as_of": "2026-12-04T06:09:31Z",
- "rendered_at": "2026-12-04T06:09:32Z",
+ "rendered_at": "2026-12-04T06:58:27Z",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "h1b_window": "FY2022–2023",
  "count": 1222,
@@ -2552,9 +2552,11 @@
    "id": "smartrecruiters:VeoliaEnvironnementSA:744000162593839",
    "company": "Veolia",
    "title": "Manufacturing Software Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
+   "season": "Summer 2027",
+   "seasons": [
+    "Summer 2027"
+   ],
+   "season_inferred": false,
    "category": "Hardware",
    "location": "Boulder, CO, United States",
    "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000162593839",
@@ -5063,9 +5065,11 @@
    "id": "smartrecruiters:VeoliaEnvironnementSA:744000160896184",
    "company": "Veolia",
    "title": "Manufacturing Software Engineer Intern",
-   "season": "Not stated",
-   "seasons": null,
-   "season_inferred": true,
+   "season": "Summer 2027",
+   "seasons": [
+    "Summer 2027"
+   ],
+   "season_inferred": false,
    "category": "Hardware",
    "location": "Boulder, CO, United States",
    "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000160896184",

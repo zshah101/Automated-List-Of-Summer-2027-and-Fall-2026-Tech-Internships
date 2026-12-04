@@ -41,7 +41,7 @@
   "roles_matched": 472,
   "dropped_no_year_in_title": 427,
   "dropped_offcycle_by_text": 64,
-  "roles_cycle_inferred": 258,
+  "roles_cycle_inferred": 256,
   "roles_by_source": {
     "amazon": 17,
     "ashby": 65,
@@ -56,8 +56,8 @@
     "workday": 691
   },
   "roles_by_cycle": {
-    "Summer 2027": 928,
-    "Not stated": 258,
+    "Summer 2027": 930,
+    "Not stated": 256,
     "Fall 2026": 36
   },
   "roles_by_region": {
@@ -86,5 +86,6 @@
     "median_days": 22,
     "sample_size": 635
   },
-  "rendered_at": "2026-12-04T06:09:32Z"
+  "rendered_at": "2026-12-04T06:58:27Z",
+  "stats_basis": "counts recomputed from the store; fetch metrics from the last run"
 }
