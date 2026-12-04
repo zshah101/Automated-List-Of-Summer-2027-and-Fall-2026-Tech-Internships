@@ -1,24 +1,8 @@
 {
-  "last_digest_at": "2026-12-03T19:03:28Z",
-  "last_digest_roles": 45,
-  "last_digest_sent": 252,
+  "last_digest_at": "2026-12-04T22:45:23Z",
+  "last_digest_roles": 16,
+  "last_digest_sent": 255,
   "sent_role_ids": [
-    "greenhouse:rocketlab:7989722003",
-    "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:db04c516-d21a-449c-8bfd-1cf830eafb5a",
-    "lever:shieldai:8c850c75-081d-4d09-bebf-096379a93010",
-    "ashby:sierra:34b31b67-268c-4270-b48f-72e59064c96e",
-    "workday:cigna:/job/TX-Austin-11501-Alterra-Pkwy-STE-500/The-Cigna-Group-s-Technology-Development-Program---AI-Engineering-Track-Summer-Internship_26009535",
-    "ashby:interplay:bdf67758-1f20-4a01-8bb3-ccebfa79e9ac",
-    "ashby:saronic:60afb634-5515-4347-824a-3816735541c2",
-    "lever:crestoperations:e012721c-e731-483d-a4e3-1a240c48bfbd",
-    "oracle:edbz.fa.us2.oraclecloud.com:25017573",
-    "workday:ag:/job/Herndon-Area-VA/Summer-Internship---Digital-AI-Transformation_JR10437881",
-    "workday:graco:/job/Dayton-Minnesota-USA-French-Lake/AI-Intern_R0023511-1",
-    "workday:graco:/job/Dayton-Minnesota-USA-French-Lake/AI-intern_R0023512",
-    "greenhouse:lexingtonmedical:5400236008",
-    "greenhouse:viamrobotics:6185046004",
-    "smartrecruiters:Eurofins:744000148531473",
-    "workable:coretek-services:8D69C6C871",
     "workable:syntiant:113F994B7B",
     "workday:aoins:/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471",
     "workday:aoins:/job/Lansing-MI/Intelligent-Automation-Developer-Internship---Summer-2027_R_14474",
@@ -2002,18 +1986,34 @@
     "smartrecruiters:Intuitive:744000164668929",
     "smartrecruiters:Solidigm:744000164417609",
     "smartrecruiters:Solidigm:744000165085689",
-    "workable:connectprep:9F465A2E1A"
+    "workable:connectprep:9F465A2E1A",
+    "amazon:amazon:10619681",
+    "amazon:amazon:10621262",
+    "amazon:amazon:10621263",
+    "amazon:amazon:10621264",
+    "amazon:amazon:10621265",
+    "amazon:amazon:10621266",
+    "amazon:amazon:10621267",
+    "ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
+    "greenhouse:dlhcorporation:5316431007",
+    "greenhouse:gelbergroup:4734092006",
+    "greenhouse:usafacts:4532708009",
+    "lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09",
+    "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
+    "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
+    "oracle:ibwujb.fa.ocs.oraclecloud.com:11383",
+    "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
   ],
   "last_digest_failed": 0,
-  "subscribers_total": 252,
+  "subscribers_total": 255,
   "send_attempts": [
-    {
-      "at": "2026-12-03T19:03:28Z",
-      "count": 254
-    },
     {
       "at": "2026-12-04T06:10:15Z",
       "count": 1
+    },
+    {
+      "at": "2026-12-04T22:45:23Z",
+      "count": 256
     }
   ]
 }

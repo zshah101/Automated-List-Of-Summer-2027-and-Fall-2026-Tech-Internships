@@ -1,36 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "amazon:amazon:10621267",
-      "amazon:amazon:10621266",
-      "amazon:amazon:10621265",
-      "amazon:amazon:10621264",
-      "amazon:amazon:10621263",
-      "amazon:amazon:10621262",
-      "lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
-      "ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11383",
-      "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
-      "greenhouse:dlhcorporation:5316431007",
-      "greenhouse:gelbergroup:4734092006",
-      "greenhouse:usafacts:4532708009"
-    ],
-    "telegram": [
-      "amazon:amazon:10621267",
-      "amazon:amazon:10621266",
-      "amazon:amazon:10621265",
-      "amazon:amazon:10621264",
-      "amazon:amazon:10621263",
-      "amazon:amazon:10621262",
-      "lever:chirprobotics:28bb278a-a1f9-4a90-899c-d46c13feff09",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
-      "ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
-      "oracle:ibwujb.fa.ocs.oraclecloud.com:11383",
-      "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
-      "greenhouse:dlhcorporation:5316431007",
-      "greenhouse:gelbergroup:4734092006",
-      "greenhouse:usafacts:4532708009"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
