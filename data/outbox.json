@@ -1,19 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
-    ],
-    "telegram": [
-      "greenhouse:robinhood:8142959",
-      "greenhouse:samsungsemiconductor:8221383003",
-      "greenhouse:samsungresearchamericainternship:8962812002",
-      "greenhouse:samsungresearchamericainternship:8969975002",
-      "greenhouse:sharkninjaoperatingllc:4730382006",
-      "greenhouse:snorkelai:6275141004",
-      "smartrecruiters:Solidigm:744000165085689",
-      "smartrecruiters:Solidigm:744000164417609",
-      "greenhouse:zyngaearlycareers:6255473004",
-      "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
