@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T15:00:08Z",
- "data_as_of": "2026-12-04T15:00:08Z",
- "rendered_at": "2026-12-04T15:00:08Z",
+ "generated_at": "2026-12-04T22:44:38Z",
+ "data_as_of": "2026-12-04T22:44:38Z",
+ "rendered_at": "2026-12-04T22:44:38Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -136,25 +136,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-05-29"
-   }
-  },
-  {
-   "company": "Walleye Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-06-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-06-01",
-   "days_until": -186,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/walleyecapital-external-students/jobs/4676334006",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-06-01"
    }
   },
   {
@@ -1029,25 +1010,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-08-24"
-   }
-  },
-  {
-   "company": "DTCC",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -101,
-   "status": "open",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214459",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
    }
   },
   {
@@ -3901,25 +3863,6 @@
    }
   },
   {
-   "company": "Pattern",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-14",
-   "days_until": -51,
-   "status": "open",
-   "url": "https://jobs.lever.co/pattern/ad978732-7171-473d-9400-0a6fc9e23cf7",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-14"
-   }
-  },
-  {
    "company": "Inversion Space",
    "last_cycle_posted": "",
    "posted_on": "2026-10-15",
@@ -5399,6 +5342,63 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "Podium Automation",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "Sonatype",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-03",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-03"
+   }
+  },
+  {
+   "company": "Gelber Group",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-04",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-04"
    }
   },
   {
@@ -7470,6 +7470,25 @@
    }
   },
   {
+   "company": "Walleye Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-01",
+   "days_until": -186,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-06-01"
+   }
+  },
+  {
    "company": "Northrop Grumman",
    "last_cycle_posted": "",
    "posted_on": "2026-07-08",
@@ -8022,6 +8041,25 @@
   },
   {
    "company": "Brunswick",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -101,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
+   "company": "DTCC",
    "last_cycle_posted": "",
    "posted_on": "2026-08-25",
    "precision": "day",
@@ -9902,6 +9940,25 @@
    }
   },
   {
+   "company": "Pattern",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-14",
+   "days_until": -51,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-14"
+   }
+  },
+  {
    "company": "Jasperholdings",
    "last_cycle_posted": "",
    "posted_on": "2026-10-16",
@@ -10529,5 +10586,5 @@
    }
   }
  ],
- "count": 554
+ "count": 557
 }
