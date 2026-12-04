@@ -6904,10 +6904,12 @@
      "first_posted": "2026-09-18",
      "role_ids": [
       "smartrecruiters:VeoliaEnvironnementSA:744000150460339",
+      "smartrecruiters:VeoliaEnvironnementSA:744000160896184",
+      "smartrecruiters:VeoliaEnvironnementSA:744000162593839",
       "smartrecruiters:VeoliaEnvironnementSA:744000163377969",
       "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
      ],
-     "count": 3
+     "count": 5
     }
    }
   },
@@ -7444,5 +7446,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T06:09:31Z"
+ "updated_at": "2026-12-04T15:00:07Z"
 }

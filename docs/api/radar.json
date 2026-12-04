@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-04T06:09:31Z",
- "data_as_of": "2026-12-04T06:09:31Z",
- "rendered_at": "2026-12-04T06:58:27Z",
+ "generated_at": "2026-12-04T15:00:08Z",
+ "data_as_of": "2026-12-04T15:00:08Z",
+ "rendered_at": "2026-12-04T15:00:08Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -2279,25 +2279,6 @@
    "status": "open",
    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505668009",
    "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-09"
-   }
-  },
-  {
-   "company": "Rocket Lab",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -86,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/7989722003",
-   "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -4737,25 +4718,6 @@
    }
   },
   {
-   "company": "Lumbermen's",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-05",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-05",
-   "days_until": -29,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/lumbermens/jobs/5474346008",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-05"
-   }
-  },
-  {
    "company": "NBCUniversal",
    "last_cycle_posted": "",
    "posted_on": "2026-11-05",
@@ -5261,25 +5223,6 @@
    "days_until": -15,
    "status": "open",
    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-19"
-   }
-  },
-  {
-   "company": "Scout Space",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-19",
-   "days_until": -15,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/scoutspace/jobs/5489231008",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -8724,6 +8667,25 @@
    }
   },
   {
+   "company": "Rocket Lab",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -86,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-09"
+   }
+  },
+  {
    "company": "Hudl",
    "last_cycle_posted": "",
    "posted_on": "2026-09-10",
@@ -10358,6 +10320,25 @@
    }
   },
   {
+   "company": "Lumbermen's",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-05",
+   "days_until": -29,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-05"
+   }
+  },
+  {
    "company": "L.L.Bean",
    "last_cycle_posted": "",
    "posted_on": "2026-11-06",
@@ -10488,6 +10469,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-18"
+   }
+  },
+  {
+   "company": "Scout Space",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-19",
+   "days_until": -15,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-19"
    }
   },
   {
