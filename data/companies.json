@@ -229,6 +229,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Abaka AI",
+    "slug": "abaka",
+    "ats": "ashby"
+  },
+  {
     "name": "ABB",
     "slug": "abb",
     "ats": "workday",
@@ -1467,6 +1472,11 @@
     "name": "Ambi Robotics",
     "slug": "ambirobotics",
     "ats": "lever"
+  },
+  {
+    "name": "Ambiq",
+    "slug": "ambiqmicroinc",
+    "ats": "greenhouse"
   },
   {
     "name": "Ambral",
@@ -4241,6 +4251,13 @@
     "ats": "rippling"
   },
   {
+    "name": "Bloom Nutrition",
+    "slug": "nutrabolt",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "BloomNu_Careers"
+  },
+  {
     "name": "Bloomberg Industry Group",
     "slug": "bloomberg",
     "ats": "workday",
@@ -6908,6 +6925,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Code Metal",
+    "slug": "code-metal",
+    "ats": "ashby"
+  },
+  {
     "name": "Codeage",
     "slug": "Codeage",
     "ats": "smartrecruiters"
@@ -8208,6 +8230,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "Dalcour-Maclaren-Careers"
+  },
+  {
+    "name": "Dallas Behavioral Healthcare Hospital",
+    "slug": "dbhh",
+    "ats": "workable"
   },
   {
     "name": "Dallas College",
@@ -10391,6 +10418,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "ExternalSite"
+  },
+  {
+    "name": "Evio",
+    "slug": "evio",
+    "ats": "greenhouse"
   },
   {
     "name": "Evolent",
@@ -22951,6 +22983,13 @@
     "site": "US_Experienced_Careers"
   },
   {
+    "name": "PricewaterhouseCoopers (PwC)",
+    "slug": "pwc",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "crm_experienced_careers_site"
+  },
+  {
     "name": "Prime Intellect",
     "slug": "primeintellect",
     "ats": "ashby"
@@ -24159,6 +24198,11 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "Republic"
+  },
+  {
+    "name": "Rescale",
+    "slug": "rescale",
+    "ats": "ashby"
   },
   {
     "name": "Research Innovations",
@@ -26271,6 +26315,13 @@
     "ats": "workable"
   },
   {
+    "name": "SLR Consulting",
+    "slug": "slrconsulting",
+    "ats": "workday",
+    "wd": "wd103",
+    "site": "SLRCareers"
+  },
+  {
     "name": "Smarkets",
     "slug": "smarkets",
     "ats": "ashby"
@@ -26710,6 +26761,11 @@
   {
     "name": "Spacial AI",
     "slug": "spacial",
+    "ats": "ashby"
+  },
+  {
+    "name": "Spade",
+    "slug": "spade",
     "ats": "ashby"
   },
   {
@@ -27789,6 +27845,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Tactile Medical",
+    "slug": "tactilemedical",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Tahoe Therapeutics",
     "slug": "tahoebio-ai",
     "ats": "lever"
@@ -28233,6 +28294,11 @@
     "name": "Terranova",
     "slug": "terranova",
     "ats": "ashby"
+  },
+  {
+    "name": "TerraPower",
+    "slug": "terrapowerllc",
+    "ats": "greenhouse"
   },
   {
     "name": "Teserac",
