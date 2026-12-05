@@ -1,22 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
-      "ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912",
-      "greenhouse:tactilemedical:4533268009",
-      "greenhouse:tactilemedical:4530529009",
-      "greenhouse:terrapowerllc:4535287009",
-      "greenhouse:terrapowerllc:4535157009",
-      "greenhouse:terrapowerllc:4535321009"
-    ],
-    "telegram": [
-      "ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
-      "ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912",
-      "greenhouse:tactilemedical:4533268009",
-      "greenhouse:tactilemedical:4530529009",
-      "greenhouse:terrapowerllc:4535287009",
-      "greenhouse:terrapowerllc:4535157009",
-      "greenhouse:terrapowerllc:4535321009"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
