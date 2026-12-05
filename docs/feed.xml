@@ -5,8 +5,64 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-05T13:32:49Z</updated>
+  <updated>2026-12-05T21:48:14Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
+    <title>Rescale: Intern - Agentic AI Solutions</title>
+    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
+    <title>Rescale: Intern - Software Engineer, AI</title>
+    <link href="https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
+    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4530529009</id>
+    <title>Tactile Medical: Salesforce Software Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
+    <title>TerraPower: AI Developer Intern - Finance</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
+    <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535321009</id>
+    <title>TerraPower: Digital Twin Developer Intern</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Bellevue, WA · Python, React</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
     <title>Seven Research: Machine Learning Engineer - Summer Intern</title>
@@ -750,61 +806,5 @@
     <updated>2026-11-24T00:21:45Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Hardware · Needham, MA, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:sharkninjaoperatingllc:4725867006</id>
-    <title>SharkNinja: Summer 2027: Software Development Test Engineering Co-op(May to August)</title>
-    <link href="https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4725867006"/>
-    <updated>2026-11-24T00:21:45Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Needham, MA, United States · $30/hr · Python, Java, JavaScript, Node.js, Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:86589116-72a5-44f1-893a-1c688d15f2cf</id>
-    <title>Exowatt: Software &amp; AI Spring Intern (Austin, TX)</title>
-    <link href="https://jobs.lever.co/exowatt/86589116-72a5-44f1-893a-1c688d15f2cf"/>
-    <updated>2026-11-24T00:21:45Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Data &amp; ML/AI · Austin, TX · LLMs · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:hdhl.fa.us6.oraclecloud.com:1009005</id>
-    <title>Stantec: Data Scientist Intern - Water (Summer 2027)</title>
-    <link href="https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009005"/>
-    <updated>2026-11-24T00:21:45Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Diego, CA, United States; Boston, MA, United States; Denver, CO, United States · Python, SQL, PyTorch, TensorFlow, scikit-learn</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:artefactlinkedin:8958071002</id>
-    <title>Artefact: AI Strategy Intern</title>
-    <link href="https://job-boards.greenhouse.io/artefactnoram/jobs/8958073002"/>
-    <updated>2026-11-25T04:10:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · 135 W 26th Street, New York, NY 10001 · $45k–$55k/yr · Python · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:artefactlinkedin:8958074002</id>
-    <title>Artefact: AI Engineering Intern</title>
-    <link href="https://job-boards.greenhouse.io/artefactnoram/jobs/8958076002"/>
-    <updated>2026-11-25T04:10:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · 135 W 26th Street, New York, NY 10001 · $45k–$55k/yr · Python, LLMs, Git · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:artefactlinkedin:8958079002</id>
-    <title>Artefact: AI Adoption Intern</title>
-    <link href="https://job-boards.greenhouse.io/artefactnoram/jobs/8958081002"/>
-    <updated>2026-11-25T04:10:48Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · 135 W 26th Street, New York, NY 10001 · $45k–$55k/yr · Python, SQL · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:cmu:/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1</id>
-    <title>Cmu: AI Engineer Intern - Mission Innovation Lab (Summer 2027) 🛂</title>
-    <link href="https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1"/>
-    <updated>2026-11-22T17:07:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA · Python, Java, C++, PyTorch, TensorFlow · sponsorship: no-sponsorship</summary>
   </entry>
 </feed>

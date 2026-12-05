@@ -6512,6 +6512,19 @@
     }
    }
   },
+  "tactile medical": {
+   "name": "Tactile Medical",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-04",
+     "role_ids": [
+      "greenhouse:tactilemedical:4530529009",
+      "greenhouse:tactilemedical:4533268009"
+     ],
+     "count": 2
+    }
+   }
+  },
   "talos": {
    "name": "Talos",
    "cycles": {
@@ -7495,5 +7508,5 @@
    }
   }
  },
- "updated_at": "2026-12-05T13:32:49Z"
+ "updated_at": "2026-12-05T21:48:14Z"
 }
