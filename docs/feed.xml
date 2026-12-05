@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-05T04:05:21Z</updated>
+  <updated>2026-12-05T13:32:49Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:workable:pacific-defense:C5EDC22A89</id>
-    <title>Pacific Defense: Software Engineering Intern- Mukilteo, WA</title>
-    <link href="https://apply.workable.com/pacific-defense/j/C5EDC22A89/"/>
-    <updated>2026-12-05T04:05:21Z</updated>
+    <id>urn:intern-engine:greenhouse:sevenresearch:5503416008</id>
+    <title>Seven Research: Machine Learning Engineer - Summer Intern</title>
+    <link href="https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008"/>
+    <updated>2026-12-05T13:32:48Z</updated>
     <category term="Not stated"/>
-    <summary>Not stated · Software · Mukilteo, Washington, United States</summary>
+    <summary>Not stated · Data &amp; ML/AI · New York</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e</id>
@@ -22,6 +22,14 @@
     <updated>2026-12-05T04:05:21Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Tukwila, Washington · $1.2K – $1.4K per week • Multiple Ranges · Python, C++ · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:pacific-defense:C5EDC22A89</id>
+    <title>Pacific Defense: Software Engineering Intern- Mukilteo, WA</title>
+    <link href="https://apply.workable.com/pacific-defense/j/C5EDC22A89/"/>
+    <updated>2026-12-05T04:05:21Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Mukilteo, Washington, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:podium-automation:6dc6b245-29ff-4ba5-97b9-c7c535426aa8</id>
@@ -798,13 +806,5 @@
     <updated>2026-11-22T17:07:13Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA · Python, Java, C++, PyTorch, TensorFlow · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:workday:jasperholdings:/job/Jasper-IN/IT-Full-Stack-Developer-Internship--Summer-2027_R-100857</id>
-    <title>Jasperholdings: IT Full Stack Developer Internship: Summer 2027</title>
-    <link href="https://jasperholdings.wd504.myworkdayjobs.com/jet_careers/job/Jasper-IN/IT-Full-Stack-Developer-Internship--Summer-2027_R-100857"/>
-    <updated>2026-11-30T16:10:53Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Jasper, IN · C#, JavaScript, HTML/CSS · status: closed</summary>
   </entry>
 </feed>
