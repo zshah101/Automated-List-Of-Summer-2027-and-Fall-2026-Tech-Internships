@@ -1,6 +1,12 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "workable:pacific-defense:C5EDC22A89",
+      "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e"
+    ],
+    "telegram": [
+      "workable:pacific-defense:C5EDC22A89",
+      "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e"
+    ]
   }
 }

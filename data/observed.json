@@ -6379,6 +6379,18 @@
     }
    }
   },
+  "starfish space": {
+   "name": "Starfish Space",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-05",
+     "role_ids": [
+      "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e"
+     ],
+     "count": 1
+    }
+   }
+  },
   "state affairs": {
    "name": "State Affairs",
    "cycles": {
@@ -7483,5 +7495,5 @@
    }
   }
  },
- "updated_at": "2026-12-04T22:44:38Z"
+ "updated_at": "2026-12-05T04:05:21Z"
 }
