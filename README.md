@@ -8,7 +8,7 @@
 
 ### 1208 open roles (560 listed below) · 72 new this week
 
-5,280 employers tracked · data as of Dec 06, 2026 at 12:04 UTC
+5,280 employers tracked · data as of Dec 06, 2026 at 20:41 UTC
 
 _956 have a cycle the employer stated · 252 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -729,7 +729,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,235 of 5,632 registered boards returned successfully across 12 ATS platforms (61% of boards attempted, 57% of the full registry) · completed in 1176.3s · 78 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,235 of 5,632 registered boards returned successfully across 12 ATS platforms (57% of boards attempted, 57% of the full registry) · completed in 1095.0s · 79 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
