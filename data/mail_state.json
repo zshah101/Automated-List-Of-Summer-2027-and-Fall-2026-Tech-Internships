@@ -1,18 +1,8 @@
 {
-  "last_digest_at": "2026-12-04T22:45:23Z",
-  "last_digest_roles": 16,
-  "last_digest_sent": 255,
+  "last_digest_at": "2026-12-06T03:03:54Z",
+  "last_digest_roles": 10,
+  "last_digest_sent": 254,
   "sent_role_ids": [
-    "workable:syntiant:113F994B7B",
-    "workday:aoins:/job/Lansing-MI/IT-Document-Automation-Developer-Internship---Summer-2027_R_14471",
-    "workday:aoins:/job/Lansing-MI/Intelligent-Automation-Developer-Internship---Summer-2027_R_14474",
-    "workday:buildertrend:/job/Omaha-NE/Software-Engineering-Inter_JR-000467",
-    "workday:cox:/job/Atlanta-GA/Data-Scientist-Intern---Summer-2027--Atlanta--GA-_R202682164",
-    "workday:cox:/job/Atlanta-GA/Software-Engineering-Intern---Summer-2027--Atlanta--GA-_R202682166",
-    "workday:cox:/job/Austin-TX/Software-Engineering-Intern---Summer-2027--Austin--TX-_R202682168",
-    "workday:cox:/job/Burlington-VT/Software-Engineering-Intern---Summer-2027--Burlington--VT-_R202682172-1",
-    "workday:cox:/job/Draper-UT/Software-Engineering-Intern---Summer-2027--Draper-UT-_R202682169",
-    "workday:cox:/job/Irvine-CA/Software-Engineering-Intern---Summer-2027--Irvine--CA-_R202682173",
     "workday:cox:/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1",
     "workday:globalhr:/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Software-Engineering-Intern--Summer-2027-_01872878",
     "workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00191713",
@@ -2002,18 +1992,28 @@
     "lever:sonatype:304ed253-5aa5-446d-b644-491cf80d28eb",
     "oracle:ibqbjb.fa.ocs.oraclecloud.com:159301",
     "oracle:ibwujb.fa.ocs.oraclecloud.com:11383",
-    "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
+    "smartrecruiters:VeoliaEnvironnementSA:744000165163229",
+    "ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912",
+    "ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3",
+    "greenhouse:tactilemedical:4530529009",
+    "greenhouse:tactilemedical:4533268009",
+    "greenhouse:terrapowerllc:4535157009",
+    "greenhouse:terrapowerllc:4535287009",
+    "greenhouse:terrapowerllc:4535321009",
+    "greenhouse:sevenresearch:5503416008",
+    "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e",
+    "workable:pacific-defense:C5EDC22A89"
   ],
   "last_digest_failed": 0,
-  "subscribers_total": 255,
+  "subscribers_total": 254,
   "send_attempts": [
-    {
-      "at": "2026-12-04T22:45:23Z",
-      "count": 256
-    },
     {
       "at": "2026-12-05T04:06:06Z",
       "count": 2
+    },
+    {
+      "at": "2026-12-06T03:03:54Z",
+      "count": 254
     }
   ]
 }
