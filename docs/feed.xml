@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-05T21:48:14Z</updated>
+  <updated>2026-12-06T03:03:10Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
-    <title>Rescale: Intern - Agentic AI Solutions</title>
-    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
-    <updated>2026-12-05T21:48:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:ashby:rescale:bd05ed91-5452-4e83-8698-f1445aa50912</id>
     <title>Rescale: Intern - Software Engineer, AI</title>
@@ -24,12 +16,12 @@
     <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $48.45 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
-    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
-    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
+    <id>urn:intern-engine:ashby:rescale:c89075b5-eee3-4fbd-b104-ac25ae26e4d3</id>
+    <title>Rescale: Intern - Agentic AI Solutions</title>
+    <link href="https://jobs.ashbyhq.com/rescale/c89075b5-eee3-4fbd-b104-ac25ae26e4d3"/>
     <updated>2026-12-05T21:48:13Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Remote (United States) · $41.73 per hour · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:tactilemedical:4530529009</id>
@@ -40,17 +32,25 @@
     <summary>Summer 2027 · Software · Minneapolis, Minnesota · $24/hr · Python, Java, C#, JavaScript, SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
-    <title>TerraPower: AI Developer Intern - Finance</title>
-    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
+    <id>urn:intern-engine:greenhouse:tactilemedical:4533268009</id>
+    <title>Tactile Medical: Digital Firmware Engineer Intern</title>
+    <link href="https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009"/>
     <updated>2026-12-05T21:48:13Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Hardware · Minneapolis, Minnesota · $24/hr · Python, C++</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:terrapowerllc:4535157009</id>
     <title>TerraPower: AI Developer Intern - HR Technology &amp; Workforce Intelligence</title>
     <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009"/>
+    <updated>2026-12-05T21:48:13Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:terrapowerllc:4535287009</id>
+    <title>TerraPower: AI Developer Intern - Finance</title>
+    <link href="https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009"/>
     <updated>2026-12-05T21:48:13Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Bellevue, WA · Python, React</summary>
