@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fzshah101.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)
 
-### 1208 open roles (560 listed below) · 72 new this week
+### 1201 open roles (554 listed below) · 72 new this week
 
-5,280 employers tracked · data as of Dec 06, 2026 at 20:41 UTC
+5,280 employers tracked · data as of Dec 07, 2026 at 02:22 UTC
 
-_956 have a cycle the employer stated · 252 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_956 have a cycle the employer stated · 245 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)** · **[📡 RSS](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)** · **[⚙️ JSON API](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json)** · **[✉️ Email alerts](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/#subscribe)**
 
@@ -93,9 +93,9 @@ If it helps you, a star means a lot and tells me to keep going.
 | Starfish Space | Software Engineering Intern 🇺🇸 🆕 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e) | Tukwila, Washington | Python, C++ | Dec 05, 2026 |
 | Tactile Medical | Salesforce Software Engineer Intern 🆕 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | Minneapolis, Minnesota | Python, Java, C#, JavaScript | Dec 04, 2026 |
 | Tactile Medical | Digital Firmware Engineer Intern 🆕 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | Minneapolis, Minnesota | Python, C++ | Dec 04, 2026 |
-| Gelber Group | Infrastruc​ture Internship (Part-Time School Year / 2027 Graduation) 🆕 | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | Chicago, IL | Linux | Dec 04, 2026 |
-| Podium Automation | Software Engineer Intern (Summer 2027) 🆕 | [Apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) | New York City | TypeScript, SQL, AWS, Docker | Dec 03, 2026 |
-| Sonatype | Software Engineer Intern - 2027 Summer 🛂 🆕 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) | Atlanta, GA - Hybrid | Python, Java, JavaScript, SQL | Dec 03, 2026 |
+| Gelber Group | Infrastruc​ture Internship (Part-Time School Year / 2027 Graduation) | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | Chicago, IL | Linux | Dec 04, 2026 |
+| Podium Automation | Software Engineer Intern (Summer 2027) | [Apply](https://jobs.ashbyhq.com/podium-automation/6dc6b245-29ff-4ba5-97b9-c7c535426aa8) | New York City | TypeScript, SQL, AWS, Docker | Dec 03, 2026 |
+| Sonatype | Software Engineer Intern - 2027 Summer 🛂 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) | Atlanta, GA - Hybrid | Python, Java, JavaScript, SQL | Dec 03, 2026 |
 | Oracle | OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027 | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642) | Nashville, TN, United States | Kubernetes | Dec 03, 2026 |
 | GoFundMe ✓ | Software Engineer Intern, Summer 2027 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | San Francisco, CA | Python, Java, TypeScript, JavaScript | Dec 02, 2026 |
 | GoFundMe ✓ | Machine Learning Engineer Intern, Summer 2027 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) | San Francisco, CA | SQL, PyTorch, scikit-learn, LLMs | Dec 02, 2026 |
@@ -429,7 +429,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | onsemi | Fall 2026 - AI & Data Analytics Intern | [Apply](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2505878) | Scottsdale, AZ, United States | Python, SQL, LLMs, Tableau | Jul 15, 2026 |
 | NVIDIA ✓ | Applied Research Intern, NLP - Fall 2026 | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Intern--NLP---Fall-2026_JR2010488) | US, CA, Santa Clara | Python, PyTorch | Jul 01, 2026 |
 
-## Recently posted — cycle not stated  (196 roles)
+## Recently posted — cycle not stated  (190 roles)
 
 These postings never name a cycle — not in the title, not in the posting text — so neither do we. They're recent tech internships (posted within the last few weeks), often exactly the early drops worth applying to first; we just can't tell you which cycle they're for, and we'd rather say so than guess. The moment a posting's own text states a cycle, the role moves up into that section automatically.
 
@@ -441,12 +441,12 @@ These postings never name a cycle — not in the title, not in the posting text 
 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence 🆕 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) | Bellevue, WA | Python, React | Dec 04, 2026 |
 | TerraPower | AI Developer Intern - Finance 🆕 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) | Bellevue, WA | Python, React | Dec 04, 2026 |
 | TerraPower | Digital Twin Developer Intern 🆕 | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) | Bellevue, WA | Python, React | Dec 04, 2026 |
-| DLH 🆁 | AI & Technology Support Intern (Job 1552) 🆕 | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | United States - Remote | Python, Java, JavaScript, LLMs | Dec 04, 2026 |
-| USAFacts | Graduate Research & Data Analyst Intern 🆕 | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA | Python, SQL | Dec 04, 2026 |
-| Honeywell | Full Stack Data Engineer (Masters Coop) 🆕 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301) | Atlanta, GA, United States | Python, Java, C++ | Dec 04, 2026 |
-| Amazon ✓ | Software Engineering Intern 🆕 _(7 openings)_ | [Apply](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) [#2](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) [#3](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) [#4](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) [#5](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern) [#6](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) [#7](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) | San Francisco, California, USA | No skills listed | Dec 04, 2026 |
+| DLH 🆁 | AI & Technology Support Intern (Job 1552) | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | United States - Remote | Python, Java, JavaScript, LLMs | Dec 04, 2026 |
+| USAFacts | Graduate Research & Data Analyst Intern | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA | Python, SQL | Dec 04, 2026 |
+| Honeywell | Full Stack Data Engineer (Masters Coop) | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301) | Atlanta, GA, United States | Python, Java, C++ | Dec 04, 2026 |
+| Amazon ✓ | Software Engineering Intern _(7 openings)_ | [Apply](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) [#2](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) [#3](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) [#4](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) [#5](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern) [#6](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) [#7](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) | San Francisco, California, USA | No skills listed | Dec 04, 2026 |
 | Pacific Defense | Software Engineering Intern- Mukilteo, WA 🆕 | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/) | Mukilteo, Washington, United States | No skills listed | Dec 03, 2026 |
-| CHIRP Robotics | Hardware Intern – Electrical / Embedded Systems 🇺🇸 🆕 | [Apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09) | Torrance, CA | Python, C++, Git | Dec 03, 2026 |
+| CHIRP Robotics | Hardware Intern – Electrical / Embedded Systems 🇺🇸 | [Apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09) | Torrance, CA | Python, C++, Git | Dec 03, 2026 |
 | CARIAD | Contract - Intern Engineer I, VLA Triage &  Infrastruc​ture Optimization / ​No Relocation Assistance, Must Be Able To Start Right Away | [Apply](https://job-boards.greenhouse.io/cariadinc/jobs/5500796008) | Mountain View, CA | Python, C++, PyTorch, Linux | Dec 03, 2026 |
 | Solidigm ✓ | AI Software Engineer Intern | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) | Longmont, , United States | Python, C++, Rust, PyTorch | Dec 03, 2026 |
 | Minitab | DevOps Software Engineering Intern | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College +2 more | Python, Bash, Azure, Kubernetes | Dec 02, 2026 |
@@ -620,12 +620,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Koppers | Financial Data Analyst Intern | [Apply](https://koppers.wd5.myworkdayjobs.com/Koppers/job/Peachtree-City-GA/Financial-Data-Analyst-Intern_REQ03221) | Peachtree City, GA | No skills listed | Oct 23, 2026 |
 | Nike ✓ | Converse AI Enablement Graduate Internship | [Apply](https://nike.wd1.myworkdayjobs.com/nke/job/Boston-Massachusetts/Converse-AI-Enablement-Graduate-Internship_R-96256) | Boston, Massachuse​tts | LLMs | Oct 23, 2026 |
 | Copart ✓ | Software Engineering Intern | [Apply](https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111861) | Dallas, TX - Headquarters | Python, Java, C#, TypeScript | Oct 23, 2026 |
-| Auto-Owners Insurance | Software Engineer Intern | [Apply](https://aoins.wd5.myworkdayjobs.com/concord/job/Bedford-NH/Software-Engineer-Intern_R_14465) | Bedford, NH | C#, JavaScript, SQL | Oct 22, 2026 |
-| FedEx Freight ✓ | Intern-Data Scientist | [Apply](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMHQMemphis-Headquarters/Intern-Data-Scientist_RC5660) | FXF-US/USA/FXFMHQ/Memphis Headquarters | No skills listed | Oct 22, 2026 |
-| Aptiv ✓ | Software Development Intern | [Apply](https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Troy-MI---USA/Software-Development-Intern_J000704861) | Troy, MI - USA | Python, Java, C++, C# | Oct 22, 2026 |
-| Insperity ✓ | Rotational AI Intern | [Apply](https://insperity.wd12.myworkdayjobs.com/NSP/job/Kingwood-TX/Rotational-AI-Intern_JR103460) | Kingwood, TX | Python, SQL, LLMs, Computer Vision | Oct 22, 2026 |
-| KION Group | Software Analytics Co-op | [Apply](https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Software-Analytics-Co-op_JR-0096723-1) | Grand Rapids, MI, United States | Python, SQL, Tableau | Oct 22, 2026 |
-| Trimble ✓ | People Development AI & Digital Learning Intern | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/People-Development-AI---Digital-Learning-Intern_R57819) | US - CO, Westminster | No skills listed | Oct 22, 2026 |
 | National Information Solutions Cooperative (NISC) | Intern - Technical Application Analyst (Financials Software, SQL) | [Apply](https://job-boards.greenhouse.io/nisc/jobs/8430969) | Mandan, ND | Git | Oct 19, 2026 |
 | Ninjaholdi​ngs | Data Science Intern | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern) | Chicago, IL | No skills listed | Sep 17, 2026 |
 | Base Power | Quantitative Developer Intern | [Apply](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e) | Austin, TX | Python, SQL | Sep 14, 2026 |
@@ -729,7 +723,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,235 of 5,632 registered boards returned successfully across 12 ATS platforms (57% of boards attempted, 57% of the full registry) · completed in 1095.0s · 79 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,235 of 5,632 registered boards returned successfully across 12 ATS platforms (61% of boards attempted, 57% of the full registry) · completed in 1149.7s · 81 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
