@@ -2006,10 +2006,5 @@
   ],
   "last_digest_failed": 0,
   "subscribers_total": 254,
-  "send_attempts": [
-    {
-      "at": "2026-12-06T03:03:54Z",
-      "count": 254
-    }
-  ]
+  "send_attempts": []
 }
