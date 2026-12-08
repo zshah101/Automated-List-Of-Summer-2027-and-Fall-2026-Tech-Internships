@@ -3,7 +3,6 @@
   "last_digest_roles": 11,
   "last_digest_sent": 254,
   "sent_role_ids": [
-    "greenhouse:coinbase:8168315",
     "greenhouse:coinbase:8175441",
     "greenhouse:coinbase:8175459",
     "greenhouse:coinbase:8175462",
@@ -1834,6 +1833,7 @@
     "greenhouse:lucidmotors:5290947007",
     "greenhouse:minitab:8200708003",
     "greenhouse:mongodb:8346138",
+    "greenhouse:mongodb:8462940",
     "greenhouse:pacificfusion:4505668009",
     "greenhouse:samsungsemiconductor:8208494003",
     "greenhouse:samsungsemiconductor:8208600003",
