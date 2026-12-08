@@ -2997,9 +2997,11 @@
     "Summer 2027": {
      "first_posted": "2026-11-19",
      "role_ids": [
-      "greenhouse:heartflowinc:6263395004"
+      "greenhouse:heartflowinc:6263395004",
+      "greenhouse:heartflowinc:6279609004",
+      "greenhouse:heartflowinc:6282222004"
      ],
-     "count": 1
+     "count": 3
     }
    }
   },
@@ -3290,6 +3292,18 @@
      "first_posted": "2026-09-11",
      "role_ids": [
       "ashby:ibotta:3130669e-16aa-4f63-834d-b83571c8d269"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "icapital network": {
+   "name": "iCapital Network",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-07",
+     "role_ids": [
+      "greenhouse:icapitalnetwork:8958678002"
      ],
      "count": 1
     }
@@ -5192,9 +5206,10 @@
      "role_ids": [
       "greenhouse:pinterest:7838577",
       "greenhouse:pinterest:8138090",
-      "greenhouse:pinterest:8138097"
+      "greenhouse:pinterest:8138097",
+      "greenhouse:pinterest:8443043"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -6969,9 +6984,10 @@
       "smartrecruiters:VeoliaEnvironnementSA:744000160896184",
       "smartrecruiters:VeoliaEnvironnementSA:744000162593839",
       "smartrecruiters:VeoliaEnvironnementSA:744000163377969",
-      "smartrecruiters:VeoliaEnvironnementSA:744000165163229"
+      "smartrecruiters:VeoliaEnvironnementSA:744000165163229",
+      "smartrecruiters:VeoliaEnvironnementSA:744000165849499"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -7508,5 +7524,5 @@
    }
   }
  },
- "updated_at": "2026-12-07T11:45:56Z"
+ "updated_at": "2026-12-08T01:03:57Z"
 }
