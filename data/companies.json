@@ -1274,6 +1274,13 @@
     "ats": "lever"
   },
   {
+    "name": "Ally Financial",
+    "slug": "ally",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "Ally"
+  },
+  {
     "name": "Alma",
     "slug": "alma",
     "ats": "greenhouse"
@@ -3043,6 +3050,11 @@
     "site": "external"
   },
   {
+    "name": "Austin Sensing Company",
+    "slug": "austinsensing",
+    "ats": "ashby"
+  },
+  {
     "name": "Authentic",
     "slug": "authenticbrandsgroup",
     "ats": "greenhouse"
@@ -3401,6 +3413,11 @@
     "site": "Aegion_Careers"
   },
   {
+    "name": "Baba",
+    "slug": "baba",
+    "ats": "ashby"
+  },
+  {
     "name": "Babel Street",
     "slug": "babelstreet",
     "ats": "greenhouse"
@@ -3478,6 +3495,11 @@
     "name": "Ballotpedia",
     "slug": "ballotpedia",
     "ats": "workable"
+  },
+  {
+    "name": "Bally's Intralot",
+    "slug": "ballysintralotsa",
+    "ats": "recruitee"
   },
   {
     "name": "BambooHR",
@@ -7959,6 +7981,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Cryptic Vector",
+    "slug": "crypticvector",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Crystal Dynamics",
     "slug": "crystaldynamics",
     "ats": "greenhouse"
@@ -8738,6 +8765,11 @@
   {
     "name": "DH Pace",
     "slug": "dhpace",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "DHI Group",
+    "slug": "dhigroupinc",
     "ats": "greenhouse"
   },
   {
@@ -17699,6 +17731,13 @@
     "site": "maersk_careers"
   },
   {
+    "name": "Maersk",
+    "slug": "maersk",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "Maersk_Manual"
+  },
+  {
     "name": "Magellan Health",
     "slug": "magellanhealth",
     "ats": "workday",
@@ -20465,6 +20504,11 @@
     "site": "northerntrust"
   },
   {
+    "name": "Northmarq",
+    "slug": "northmarq",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Northrop Grumman",
     "slug": "ngc",
     "ats": "workday",
@@ -21434,6 +21478,13 @@
     "name": "Order.co",
     "slug": "orderco",
     "ats": "rippling"
+  },
+  {
+    "name": "Ordnance Survey",
+    "slug": "ordnancesurvey",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "OS_Careers"
   },
   {
     "name": "Oregon State Government",
@@ -26366,6 +26417,16 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Smartsheet",
+    "slug": "smartsheetur",
+    "ats": "greenhouse"
+  },
+  {
+    "name": "Smartsheet",
+    "slug": "smartsheetjobads",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Smarty",
     "slug": "smarty",
     "ats": "rippling"
@@ -26818,6 +26879,11 @@
     "name": "SpawGlass",
     "slug": "spawglass",
     "ats": "lever"
+  },
+  {
+    "name": "Spear AI",
+    "slug": "spear-ai",
+    "ats": "ashby"
   },
   {
     "name": "Specialized",
@@ -29957,6 +30023,11 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "External"
+  },
+  {
+    "name": "Unit21",
+    "slug": "unit21",
+    "ats": "rippling"
   },
   {
     "name": "United Franchise Group",
