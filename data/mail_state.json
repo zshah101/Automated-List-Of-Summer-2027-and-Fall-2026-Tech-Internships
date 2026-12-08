@@ -1,19 +1,8 @@
 {
-  "last_digest_at": "2026-12-06T03:03:54Z",
-  "last_digest_roles": 10,
+  "last_digest_at": "2026-12-08T01:04:43Z",
+  "last_digest_roles": 11,
   "last_digest_sent": 254,
   "sent_role_ids": [
-    "workday:cox:/job/Long-Island-NY/Software-Engineering-Intern---Summer-2027--North-Hills--NY-_R202682171-1",
-    "workday:globalhr:/job/US-IA-CEDAR-RAPIDS-166--855-35Th-St-NE--BLDG-166/Software-Engineering-Intern--Summer-2027-_01872878",
-    "workday:leidos:/job/Annapolis-Junction-MD/Software-Developer-Intern_R-00191713",
-    "workday:myhrhome:/job/Evansville-IN/Software-Developer-Intern---Document-Shared-Services--Part-Time-_R2608-52284",
-    "workday:verizon:/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-ML-Engineering-Summer-2027-Internship_R-1100605",
-    "oracle:fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com:15624",
-    "workday:aoins:/job/Lansing-MI/IT-Security-Engineer-Internship---Summer-2027_R_14477",
-    "workday:moog:/job/Mineral-Wells-TX/Intern--Software-Engineering_R-26-19888-1",
-    "ashby:allen-control-systems:ed5c58a7-6a3c-474b-aa07-43ff2051cb5c",
-    "workday:cisco:/job/USA-RESEARCH-TRIANGLE-PARK/Software-Consulting-Engineer-I--Intern--United-States_2025180",
-    "ashby:allen-control-systems:a7831fef-7125-4c03-b828-5f0472989037",
     "greenhouse:coinbase:8168315",
     "greenhouse:coinbase:8175441",
     "greenhouse:coinbase:8175459",
@@ -2002,9 +1991,25 @@
     "greenhouse:terrapowerllc:4535321009",
     "greenhouse:sevenresearch:5503416008",
     "ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e",
-    "workable:pacific-defense:C5EDC22A89"
+    "workable:pacific-defense:C5EDC22A89",
+    "greenhouse:grvty:4538647009",
+    "greenhouse:heartflowinc:6279609004",
+    "greenhouse:heartflowinc:6282222004",
+    "greenhouse:icapitalnetwork:8958678002",
+    "greenhouse:pinterest:8443043",
+    "greenhouse:trace3:8460690",
+    "greenhouse:xpengmotors:8975276002",
+    "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
+    "smartrecruiters:BoschGroup:744000165828909",
+    "smartrecruiters:Intuitive:744000165830379",
+    "smartrecruiters:VeoliaEnvironnementSA:744000165849499"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 254,
-  "send_attempts": []
+  "send_attempts": [
+    {
+      "at": "2026-12-08T01:04:43Z",
+      "count": 254
+    }
+  ]
 }

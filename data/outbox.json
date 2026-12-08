@@ -1,30 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "smartrecruiters:BoschGroup:744000165828909",
-      "greenhouse:grvty:4538647009",
-      "greenhouse:heartflowinc:6279609004",
-      "greenhouse:heartflowinc:6282222004",
-      "greenhouse:icapitalnetwork:8958678002",
-      "smartrecruiters:Intuitive:744000165830379",
-      "greenhouse:pinterest:8443043",
-      "greenhouse:trace3:8460690",
-      "smartrecruiters:VeoliaEnvironnementSA:744000165849499",
-      "greenhouse:xpengmotors:8975276002"
-    ],
-    "telegram": [
-      "lever:woven-by-toyota:11749443-9b77-4ab9-8f88-3a60a73fcbcd",
-      "smartrecruiters:BoschGroup:744000165828909",
-      "greenhouse:grvty:4538647009",
-      "greenhouse:heartflowinc:6279609004",
-      "greenhouse:heartflowinc:6282222004",
-      "greenhouse:icapitalnetwork:8958678002",
-      "smartrecruiters:Intuitive:744000165830379",
-      "greenhouse:pinterest:8443043",
-      "greenhouse:trace3:8460690",
-      "smartrecruiters:VeoliaEnvironnementSA:744000165849499",
-      "greenhouse:xpengmotors:8975276002"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
