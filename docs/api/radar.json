@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T01:03:57Z",
- "data_as_of": "2026-12-08T01:03:57Z",
- "rendered_at": "2026-12-08T01:03:57Z",
+ "generated_at": "2026-12-08T12:07:42Z",
+ "data_as_of": "2026-12-08T12:07:42Z",
+ "rendered_at": "2026-12-08T12:07:42Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -1423,25 +1423,6 @@
    "days_until": -98,
    "status": "open",
    "url": "https://fnbcorp.wd501.myworkdayjobs.com/FNBCORP/job/Pittsburgh-PA/Summer-2027-AI-ML-Modeler-Intern_2026-01851",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-01"
-   }
-  },
-  {
-   "company": "FOTH",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-01",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-01",
-   "days_until": -98,
-   "status": "open",
-   "url": "https://jobs.lever.co/foth/072d5e17-c095-49bc-ac02-4cd558bb5d64",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3521,25 +3502,6 @@
    }
   },
   {
-   "company": "Sigma Computing",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-06",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-06",
-   "days_until": -63,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8001295003",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-06"
-   }
-  },
-  {
    "company": "Apple Bank",
    "last_cycle_posted": "",
    "posted_on": "2026-10-07",
@@ -5166,25 +5128,6 @@
    "days_until": -8,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-30"
-   }
-  },
-  {
-   "company": "Gusto",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-30",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-30",
-   "days_until": -8,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -8249,6 +8192,25 @@
    }
   },
   {
+   "company": "FOTH",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-01",
+   "days_until": -98,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-01"
+   }
+  },
+  {
    "company": "K2 Space",
    "last_cycle_posted": "",
    "posted_on": "2026-09-01",
@@ -9845,6 +9807,25 @@
    }
   },
   {
+   "company": "Sigma Computing",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-06",
+   "days_until": -63,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-06"
+   }
+  },
+  {
    "company": "S&C Electric Company",
    "last_cycle_posted": "",
    "posted_on": "2026-10-07",
@@ -10640,6 +10621,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-25"
+   }
+  },
+  {
+   "company": "Gusto",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-30",
+   "days_until": -8,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-30"
    }
   }
  ],
