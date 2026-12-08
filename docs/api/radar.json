@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-08T12:07:42Z",
- "data_as_of": "2026-12-08T12:07:42Z",
- "rendered_at": "2026-12-08T12:07:42Z",
+ "generated_at": "2026-12-08T23:46:34Z",
+ "data_as_of": "2026-12-08T23:46:34Z",
+ "rendered_at": "2026-12-08T23:46:34Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -1954,7 +1954,7 @@
    "expected": "2026-09-04",
    "days_until": -95,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171692",
+   "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171696",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3171,6 +3171,25 @@
    "days_until": -70,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/muonspace/jobs/5247725007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-29"
+   }
+  },
+  {
+   "company": "National Life",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-29",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-29",
+   "days_until": -70,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5304,6 +5323,44 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-07"
+   }
+  },
+  {
+   "company": "Smartsheet",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-07",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-07",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-07"
+   }
+  },
+  {
+   "company": "Mercury",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-08",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-08"
    }
   },
   {
@@ -9560,25 +9617,6 @@
    }
   },
   {
-   "company": "National Life",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-29",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-29",
-   "days_until": -70,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-29"
-   }
-  },
-  {
    "company": "Perchwell",
    "last_cycle_posted": "",
    "posted_on": "2026-09-29",
@@ -10643,5 +10681,5 @@
    }
   }
  ],
- "count": 560
+ "count": 562
 }
