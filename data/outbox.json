@@ -1,10 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:samsungsemiconductor:8227801003"
-    ],
-    "telegram": [
-      "greenhouse:samsungsemiconductor:8227801003"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
