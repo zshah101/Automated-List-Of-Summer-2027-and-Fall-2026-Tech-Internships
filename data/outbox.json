@@ -1,6 +1,20 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
+      "smartrecruiters:BoschGroup:744000166268159",
+      "greenhouse:icapitalnetwork:8958792002",
+      "greenhouse:samsungresearchamericainternship:8971836002",
+      "greenhouse:smartsheetjobads:8469895",
+      "greenhouse:waymo:8465430"
+    ],
+    "telegram": [
+      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db",
+      "smartrecruiters:BoschGroup:744000166268159",
+      "greenhouse:icapitalnetwork:8958792002",
+      "greenhouse:samsungresearchamericainternship:8971836002",
+      "greenhouse:smartsheetjobads:8469895",
+      "greenhouse:waymo:8465430"
+    ]
   }
 }

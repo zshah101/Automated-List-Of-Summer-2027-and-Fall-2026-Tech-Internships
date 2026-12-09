@@ -2830,6 +2830,18 @@
     }
    }
   },
+  "goaly": {
+   "name": "Goaly",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-09",
+     "role_ids": [
+      "ashby:goaly:6839db90-003c-4d0c-811a-f1bfebca53db"
+     ],
+     "count": 1
+    }
+   }
+  },
   "gofundme": {
    "name": "GoFundMe",
    "cycles": {
@@ -3305,9 +3317,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-07",
      "role_ids": [
-      "greenhouse:icapitalnetwork:8958678002"
+      "greenhouse:icapitalnetwork:8958678002",
+      "greenhouse:icapitalnetwork:8958792002"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -5931,9 +5944,10 @@
       "greenhouse:samsungresearchamericainternship:8927216002",
       "greenhouse:samsungresearchamericainternship:8962812002",
       "greenhouse:samsungresearchamericainternship:8969975002",
-      "greenhouse:samsungresearchamericainternship:8971522002"
+      "greenhouse:samsungresearchamericainternship:8971522002",
+      "greenhouse:samsungresearchamericainternship:8971836002"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -6276,9 +6290,10 @@
       "greenhouse:smartsheetjobads:8460665",
       "greenhouse:smartsheetjobads:8460760",
       "greenhouse:smartsheetjobads:8464329",
+      "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -7325,9 +7340,10 @@
       "greenhouse:waymo:8257237",
       "greenhouse:waymo:8257660",
       "greenhouse:waymo:8350832",
-      "greenhouse:waymo:8464008"
+      "greenhouse:waymo:8464008",
+      "greenhouse:waymo:8465430"
      ],
-     "count": 12
+     "count": 13
     }
    }
   },
@@ -7562,5 +7578,5 @@
    }
   }
  },
- "updated_at": "2026-12-09T08:12:53Z"
+ "updated_at": "2026-12-09T23:40:05Z"
 }
