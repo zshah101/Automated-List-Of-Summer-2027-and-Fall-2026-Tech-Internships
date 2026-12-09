@@ -1,6 +1,14 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "amazon:amazon:10623992",
+      "oracle:hdjq.fa.us2.oraclecloud.com:26008995",
+      "greenhouse:samsungresearchamericainternship:8971522002"
+    ],
+    "telegram": [
+      "amazon:amazon:10623992",
+      "oracle:hdjq.fa.us2.oraclecloud.com:26008995",
+      "greenhouse:samsungresearchamericainternship:8971522002"
+    ]
   }
 }

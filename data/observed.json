@@ -5930,9 +5930,10 @@
      "role_ids": [
       "greenhouse:samsungresearchamericainternship:8927216002",
       "greenhouse:samsungresearchamericainternship:8962812002",
-      "greenhouse:samsungresearchamericainternship:8969975002"
+      "greenhouse:samsungresearchamericainternship:8969975002",
+      "greenhouse:samsungresearchamericainternship:8971522002"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -7561,5 +7562,5 @@
    }
   }
  },
- "updated_at": "2026-12-08T23:46:34Z"
+ "updated_at": "2026-12-09T08:12:53Z"
 }
