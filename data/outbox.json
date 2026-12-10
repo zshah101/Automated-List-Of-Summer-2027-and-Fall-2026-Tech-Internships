@@ -1,10 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "workable:geoprobe:C17B5D6E69"
-    ],
-    "telegram": [
-      "workable:geoprobe:C17B5D6E69"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
