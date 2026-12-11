@@ -5,39 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-11T05:01:56Z</updated>
+  <updated>2026-12-11T22:11:47Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353626</id>
-    <title>Oracle: Intern Conversion - Applied Scientist</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353626"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Data &amp; ML/AI · United States · $91.4k–$187k/yr · status: closed</summary>
+    <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
+    <title>Rescale: Intern - Software Engineer, Agent Platform</title>
+    <link href="https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f"/>
+    <updated>2026-12-11T22:11:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9</id>
-    <title>Emerson Collective: Summer Intern, Technology: CRM AI Enablement</title>
-    <link href="https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY · $25/hr</summary>
+    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
+    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
+    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
+    <updated>2026-12-11T22:11:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
-    <title>Emerson Collective: Summer Intern, Technology: Cyber Operations</title>
-    <link href="https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Washington, D.C. · $25/hr</summary>
+    <id>urn:intern-engine:greenhouse:blueskyinnovators:5509134008</id>
+    <title>Blue Sky Innovators: DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008"/>
+    <updated>2026-12-11T22:11:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Reston, VA · LLMs · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e</id>
-    <title>Emerson Collective: Summer Intern, XQ Institute: Education Programming</title>
-    <link href="https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e"/>
-    <updated>2026-12-11T05:01:56Z</updated>
+    <id>urn:intern-engine:greenhouse:smartsheetjobads:8477285</id>
+    <title>Smartsheet: Software Engineering Internship - AI Experience Team</title>
+    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"/>
+    <updated>2026-12-11T22:11:47Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Oakland, CA · $25/hr</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28</id>
@@ -64,20 +64,20 @@
     <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:legendcareers:4762662005</id>
-    <title>Legend Biotech: Process Data Analyst Intern</title>
-    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762662005"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:legendcareers:4762580005</id>
     <title>Legend Biotech: Translational Data Science Intern</title>
     <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762580005"/>
     <updated>2026-12-11T05:01:56Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States · Python, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:legendcareers:4762662005</id>
+    <title>Legend Biotech: Process Data Analyst Intern</title>
+    <link href="https://job-boards.greenhouse.io/legendcareers/jobs/4762662005"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Somerset, New Jersey, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8448489</id>
@@ -110,6 +110,38 @@
     <updated>2026-12-11T05:01:56Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
+    <title>Emerson Collective: Summer Intern, Technology: Cyber Operations</title>
+    <link href="https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Washington, D.C. · $25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e</id>
+    <title>Emerson Collective: Summer Intern, XQ Institute: Education Programming</title>
+    <link href="https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Oakland, CA · $25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9</id>
+    <title>Emerson Collective: Summer Intern, Technology: CRM AI Enablement</title>
+    <link href="https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY · $25/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353626</id>
+    <title>Oracle: Intern Conversion - Applied Scientist</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353626"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Data &amp; ML/AI · United States · $91.4k–$187k/yr · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workable:geoprobe:C17B5D6E69</id>
@@ -305,7 +337,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
-    <title>HRL Laboratories: GNC Embedded Software Engineer Co-Op/Intern</title>
+    <title>HRL Laboratories: GNC Embedded Software Engineer - Co-Op</title>
     <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
     <updated>2026-12-08T23:46:34Z</updated>
     <category term="Not stated"/>
@@ -774,37 +806,5 @@
     <updated>2026-12-03T19:02:30Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · New York, New York, United States · 22 USD/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25016332</id>
-    <title>Texas Instruments: Systems Engineering Intern - Edge AI</title>
-    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332"/>
-    <updated>2026-12-03T19:02:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX, United States · Python, MATLAB · H-1B track record: ~234 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:edbz.fa.us2.oraclecloud.com:25020328</id>
-    <title>Texas Instruments: Machine Learning Research Engineering Intern - Kilby Labs</title>
-    <link href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328"/>
-    <updated>2026-12-03T19:02:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Dallas, TX, United States · Python, C++, PyTorch, LLMs · H-1B track record: ~234 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:352642</id>
-    <title>Oracle: OCI Intern Conversion - Undergrad Software Engineer Full-Time  - Nashville, TN - Summer 2027</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352642"/>
-    <updated>2026-12-03T19:02:30Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Nashville, TN, United States · $74.1k–$148.3k/yr · Kubernetes</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:396828</id>
-    <title>Mayo Clinic: Intern- Computational Pathology and AI 🛂</title>
-    <link href="https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828"/>
-    <updated>2026-12-03T19:02:30Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Rochester, MN, United States · Java, C++, SQL, Angular · sponsorship: no-sponsorship · H-1B track record: ~585 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

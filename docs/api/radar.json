@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T05:01:56Z",
- "data_as_of": "2026-12-11T05:01:56Z",
- "rendered_at": "2026-12-11T05:01:56Z",
+ "generated_at": "2026-12-11T22:11:47Z",
+ "data_as_of": "2026-12-11T22:11:47Z",
+ "rendered_at": "2026-12-11T22:11:47Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -2153,6 +2153,25 @@
    }
   },
   {
+   "company": "Rocket Lab",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-09",
+   "days_until": -93,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-09"
+   }
+  },
+  {
    "company": "Saronic",
    "last_cycle_posted": "",
    "posted_on": "2026-09-09",
@@ -3122,25 +3141,6 @@
    }
   },
   {
-   "company": "Dandy",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-30",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-30",
-   "days_until": -72,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/dandy/d43558e9-8e51-4980-b00d-39275063f099",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-30"
-   }
-  },
-  {
    "company": "Datacor",
    "last_cycle_posted": "",
    "posted_on": "2026-10-01",
@@ -3570,25 +3570,6 @@
    "days_until": -63,
    "status": "open",
    "url": "https://cmu.wd115.myworkdayjobs.com/sei/job/Pittsburgh-PA/AI-Engineer-Intern---Mission-Innovation-Lab--Summer-2027-_2025364-1",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-09"
-   }
-  },
-  {
-   "company": "GCM Grosvenor",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-09",
-   "days_until": -63,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8015792003",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4918,7 +4899,7 @@
    "expected": "2026-11-19",
    "days_until": -22,
    "status": "open",
-   "url": "https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+   "url": "https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -8743,25 +8724,6 @@
    }
   },
   {
-   "company": "Rocket Lab",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-09",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-09",
-   "days_until": -93,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-09"
-   }
-  },
-  {
    "company": "Hudl",
    "last_cycle_posted": "",
    "posted_on": "2026-09-10",
@@ -9693,6 +9655,25 @@
    }
   },
   {
+   "company": "Dandy",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-30",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-30",
+   "days_until": -72,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-30"
+   }
+  },
+  {
    "company": "ATC",
    "last_cycle_posted": "",
    "posted_on": "2026-10-01",
@@ -9975,6 +9956,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-08"
+   }
+  },
+  {
+   "company": "GCM Grosvenor",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-09",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-09",
+   "days_until": -63,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-09"
    }
   },
   {
