@@ -1,6 +1,32 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+      "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28",
+      "greenhouse:celonis:8225282003",
+      "greenhouse:legendcareers:4762567005",
+      "greenhouse:legendcareers:4762662005",
+      "greenhouse:legendcareers:4762580005",
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:redapt:5507059008",
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:smartsheetjobads:8473930"
+    ],
+    "telegram": [
+      "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+      "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28",
+      "greenhouse:celonis:8225282003",
+      "greenhouse:legendcareers:4762567005",
+      "greenhouse:legendcareers:4762662005",
+      "greenhouse:legendcareers:4762580005",
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:redapt:5507059008",
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:smartsheetjobads:8473930"
+    ]
   }
 }

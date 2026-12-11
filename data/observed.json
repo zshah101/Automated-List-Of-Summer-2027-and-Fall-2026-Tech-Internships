@@ -2188,6 +2188,20 @@
     }
    }
   },
+  "emerson collective": {
+   "name": "Emerson Collective",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-11-19",
+     "role_ids": [
+      "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
+      "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
+      "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9"
+     ],
+     "count": 3
+    }
+   }
+  },
   "emerson electric": {
    "name": "Emerson Electric",
    "cycles": {
@@ -5257,6 +5271,18 @@
     }
    }
   },
+  "planet": {
+   "name": "Planet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "greenhouse:planetlabs:8448489"
+     ],
+     "count": 1
+    }
+   }
+  },
   "plastipak": {
    "name": "Plastipak",
    "cycles": {
@@ -5945,9 +5971,10 @@
       "greenhouse:samsungresearchamericainternship:8962812002",
       "greenhouse:samsungresearchamericainternship:8969975002",
       "greenhouse:samsungresearchamericainternship:8971522002",
-      "greenhouse:samsungresearchamericainternship:8971836002"
+      "greenhouse:samsungresearchamericainternship:8971836002",
+      "greenhouse:samsungresearchamericainternship:8976875002"
      ],
-     "count": 5
+     "count": 6
     }
    }
   },
@@ -6291,9 +6318,10 @@
       "greenhouse:smartsheetjobads:8460760",
       "greenhouse:smartsheetjobads:8464329",
       "greenhouse:smartsheetjobads:8469895",
+      "greenhouse:smartsheetjobads:8473930",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -7391,6 +7419,18 @@
     }
    }
   },
+  "winklevoss capital": {
+   "name": "Winklevoss Capital",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-10",
+     "role_ids": [
+      "ashby:winklevosscapital:993a02c3-0169-40e9-90d9-89ab73a4ec28"
+     ],
+     "count": 1
+    }
+   }
+  },
   "workday": {
    "name": "Workday",
    "cycles": {
@@ -7578,5 +7618,5 @@
    }
   }
  },
- "updated_at": "2026-12-10T11:51:23Z"
+ "updated_at": "2026-12-11T05:01:56Z"
 }
