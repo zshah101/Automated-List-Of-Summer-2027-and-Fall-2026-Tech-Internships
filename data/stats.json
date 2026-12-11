@@ -76,9 +76,9 @@
   "new_this_run": 1,
   "open_total": 1211,
   "detection_latency": {
-    "median_minutes": 304.9,
-    "p95_minutes": 1751.7,
-    "sample_size": 55,
+    "median_minutes": 303.0,
+    "p95_minutes": 1698.3,
+    "sample_size": 50,
     "window_days": 7,
     "basis": "roles published in the window with an exact source timestamp"
   },
@@ -86,5 +86,6 @@
     "median_days": 23,
     "sample_size": 665
   },
-  "rendered_at": "2026-12-10T11:51:23Z"
+  "rendered_at": "2026-12-11T02:36:51Z",
+  "stats_basis": "counts recomputed from the store; fetch metrics from the last run"
 }
