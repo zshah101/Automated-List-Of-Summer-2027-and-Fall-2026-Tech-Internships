@@ -1,16 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:eeho.fa.us2.oraclecloud.com:353768",
-      "oracle:eeho.fa.us2.oraclecloud.com:353769",
-      "greenhouse:cssmerge:8982023002",
-      "greenhouse:echodyneinternships:4734264006"
-    ],
-    "telegram": [
-      "oracle:eeho.fa.us2.oraclecloud.com:353768",
-      "oracle:eeho.fa.us2.oraclecloud.com:353769",
-      "greenhouse:cssmerge:8982023002",
-      "greenhouse:echodyneinternships:4734264006"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
