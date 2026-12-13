@@ -5,24 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-12T12:08:07Z</updated>
+  <updated>2026-12-13T04:35:05Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
-    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
-    <updated>2026-12-12T12:08:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
-    <title>Oracle: Intern Conversion - Application Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
-    <updated>2026-12-12T12:08:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
     <title>Atoms: AI Research Intern  (BS/MS)</title>
@@ -38,6 +22,22 @@
     <updated>2026-12-12T12:08:07Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Kirkland, WA · $38/hr · Python, Java, JavaScript, Git · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
+    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
+    <updated>2026-12-12T12:08:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
+    <title>Oracle: Intern Conversion - Application Software Engineer</title>
+    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
+    <updated>2026-12-12T12:08:07Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f</id>
