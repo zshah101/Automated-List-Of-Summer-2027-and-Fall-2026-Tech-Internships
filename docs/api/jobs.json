@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-13T04:35:05Z",
- "data_as_of": "2026-12-13T04:35:05Z",
- "rendered_at": "2026-12-13T04:35:06Z",
+ "generated_at": "2026-12-13T19:48:10Z",
+ "data_as_of": "2026-12-13T19:48:10Z",
+ "rendered_at": "2026-12-13T19:48:10Z",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1184,
+ "count": 1183,
  "jobs": [
   {
    "id": "oracle:eeho.fa.us2.oraclecloud.com:353768",
@@ -283,34 +283,6 @@
    "skills": [],
    "source": "greenhouse",
    "h1b_approvals": 9,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:planetlabs:8448489",
-   "company": "Planet",
-   "title": "Intern, Software Engineer - Enterprise AI",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "San Francisco, CA",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-   "posted_at": "2026-12-10T20:14:30-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-12-11T05:01:56Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "Python",
-    "SQL",
-    "LLMs",
-    "AWS",
-    "GCP",
-    "Git"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": null,
    "program": "Internship",
    "remote": false
   },

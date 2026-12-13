@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-13T04:35:05Z",
- "data_as_of": "2026-12-13T04:35:05Z",
- "rendered_at": "2026-12-13T04:35:06Z",
+ "generated_at": "2026-12-13T19:48:10Z",
+ "data_as_of": "2026-12-13T19:48:10Z",
+ "rendered_at": "2026-12-13T19:48:10Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -5266,25 +5266,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-09"
-   }
-  },
-  {
-   "company": "Planet",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-10",
-   "days_until": -3,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-10"
    }
   },
   {
@@ -10754,6 +10735,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-30"
+   }
+  },
+  {
+   "company": "Planet",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": -3,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-10"
    }
   }
  ],
