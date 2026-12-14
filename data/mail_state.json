@@ -1,10 +1,8 @@
 {
-  "last_digest_at": "2026-12-12T12:08:52Z",
-  "last_digest_roles": 20,
+  "last_digest_at": "2026-12-14T09:04:15Z",
+  "last_digest_roles": 2,
   "last_digest_sent": 254,
   "sent_role_ids": [
-    "workday:bah:/job/Honolulu-HI/University---2027-Summer-Games-Cyber-Security-Intern---Honolulu--HI_R0248411",
-    "workday:bah:/job/Honolulu-HI/University---2027-Summer-Games-Software-Developer-Intern---Honolulu--HI_R0248393",
     "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Cyber-Security-Intern---Huntsville--AL_R0248412",
     "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Data-Scientist-Intern---Huntsville--AL_R0248407",
     "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394",
@@ -2002,9 +2000,16 @@
     "greenhouse:smartsheetjobads:8473930",
     "lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27",
     "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
-    "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9"
+    "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
+    "breezy:beli:2fc40eefdc15",
+    "breezy:beli:7faefc00059e"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 254,
-  "send_attempts": []
+  "send_attempts": [
+    {
+      "at": "2026-12-14T09:04:15Z",
+      "count": 255
+    }
+  ]
 }
