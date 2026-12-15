@@ -1,20 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:elvp.fa.us2.oraclecloud.com:2857",
-      "recruitee:guardify:2467795",
-      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
-      "greenhouse:farmcreditbankoftexas:4551802009",
-      "greenhouse:planetlabs:8448489",
-      "smartrecruiters:RedBull:744000167090889"
-    ],
-    "telegram": [
-      "oracle:elvp.fa.us2.oraclecloud.com:2857",
-      "recruitee:guardify:2467795",
-      "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
-      "greenhouse:farmcreditbankoftexas:4551802009",
-      "greenhouse:planetlabs:8448489",
-      "smartrecruiters:RedBull:744000167090889"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
