@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T02:55:59Z",
- "data_as_of": "2026-12-16T02:55:59Z",
- "rendered_at": "2026-12-16T02:55:59Z",
+ "generated_at": "2026-12-16T14:32:05Z",
+ "data_as_of": "2026-12-16T14:32:05Z",
+ "rendered_at": "2026-12-16T14:32:06Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -231,25 +231,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-07-05"
-   }
-  },
-  {
-   "company": "Akuna Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-07-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-07-13",
-   "days_until": -156,
-   "status": "open",
-   "url": "https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614",
-   "note": "opens ~Aug-Sep",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-07-13"
    }
   },
   {
@@ -2875,25 +2856,6 @@
    }
   },
   {
-   "company": "Veolia",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-18",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-18",
-   "days_until": -89,
-   "status": "open",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000150460339",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-18"
-   }
-  },
-  {
    "company": "Cowboy Space",
    "last_cycle_posted": "",
    "posted_on": "2026-09-21",
@@ -3190,25 +3152,6 @@
    "days_until": -75,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008645003",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-02"
-   }
-  },
-  {
-   "company": "Arc",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-02",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-02",
-   "days_until": -75,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/arcboatcompany/jobs/5442881008",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3664,7 +3607,7 @@
    "expected": "2026-10-15",
    "days_until": -62,
    "status": "open",
-   "url": "https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f",
+   "url": "https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3708,25 +3651,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-16"
-   }
-  },
-  {
-   "company": "Amplify",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-19",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-19",
-   "days_until": -58,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-19"
    }
   },
   {
@@ -3977,6 +3901,25 @@
    }
   },
   {
+   "company": "MongoDB",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-23",
+   "days_until": -54,
+   "status": "open",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-23"
+   }
+  },
+  {
    "company": "Scout AI",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -4007,25 +3950,6 @@
    "days_until": -51,
    "status": "open",
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -51,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4775,25 +4699,6 @@
    }
   },
   {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -33,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
-   }
-  },
-  {
    "company": "Reliable Robotics",
    "last_cycle_posted": "",
    "posted_on": "2026-11-13",
@@ -5190,25 +5095,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-07"
-   }
-  },
-  {
-   "company": "Mercury",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-08",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-08",
-   "days_until": -8,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-08"
    }
   },
   {
@@ -7432,6 +7318,25 @@
    }
   },
   {
+   "company": "Akuna Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-07-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-07-13",
+   "days_until": -156,
+   "status": "dropped",
+   "url": "",
+   "note": "opens ~Aug-Sep",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-07-13"
+   }
+  },
+  {
    "company": "Old Mission",
    "last_cycle_posted": "",
    "posted_on": "2026-07-15",
@@ -9275,6 +9180,25 @@
    }
   },
   {
+   "company": "Veolia",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-18",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-18",
+   "days_until": -89,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-18"
+   }
+  },
+  {
    "company": "Brown Brothers Harriman",
    "last_cycle_posted": "",
    "posted_on": "2026-09-19",
@@ -9731,6 +9655,25 @@
    }
   },
   {
+   "company": "Arc",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-02",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-02",
+   "days_until": -75,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-02"
+   }
+  },
+  {
    "company": "Harvey",
    "last_cycle_posted": "",
    "posted_on": "2026-10-02",
@@ -10092,6 +10035,25 @@
    }
   },
   {
+   "company": "Amplify",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-19",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-19",
+   "days_until": -58,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-19"
+   }
+  },
+  {
    "company": "Graviton",
    "last_cycle_posted": "",
    "posted_on": "2026-10-19",
@@ -10282,25 +10244,6 @@
    }
   },
   {
-   "company": "MongoDB",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-23",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-23",
-   "days_until": -54,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-23"
-   }
-  },
-  {
    "company": "Sun Life",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -10317,6 +10260,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-23"
+   }
+  },
+  {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -51,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
    }
   },
   {
@@ -10681,6 +10643,25 @@
    }
   },
   {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -33,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
+   }
+  },
+  {
    "company": "Airbnb",
    "last_cycle_posted": "",
    "posted_on": "2026-11-18",
@@ -10792,6 +10773,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-30"
+   }
+  },
+  {
+   "company": "Mercury",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-08",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-08",
+   "days_until": -8,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-08"
    }
   }
  ],
