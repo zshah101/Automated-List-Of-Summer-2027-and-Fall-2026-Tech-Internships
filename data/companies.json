@@ -1892,6 +1892,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Angi",
+    "slug": "angi",
+    "ats": "ashby"
+  },
+  {
     "name": "Angle Health",
     "slug": "anglehealth",
     "ats": "ashby"
@@ -7838,6 +7843,11 @@
     "site": "cov_external"
   },
   {
+    "name": "CoW DAO",
+    "slug": "cow-dao",
+    "ats": "ashby"
+  },
+  {
     "name": "Cowboy Space",
     "slug": "cowboyspace",
     "ats": "ashby"
@@ -13729,6 +13739,11 @@
     "site": "HMSCareers"
   },
   {
+    "name": "Henry Ford Health",
+    "slug": "HenryFordHealth1",
+    "ats": "smartrecruiters"
+  },
+  {
     "name": "Henry Schein",
     "slug": "henryschein",
     "ats": "workday",
@@ -13787,6 +13802,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "acjobsite"
+  },
+  {
+    "name": "Hewlett Packard Enterprise",
+    "slug": "hpe",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "WFMathpe"
   },
   {
     "name": "Hex",
@@ -18161,6 +18183,13 @@
     "site": "Marmon_MSIP_Internships"
   },
   {
+    "name": "Marmon Holdings",
+    "slug": "marmon",
+    "ats": "workday",
+    "wd": "wd501",
+    "site": "Marmon_Internships"
+  },
+  {
     "name": "Marqeta",
     "slug": "marqeta",
     "ats": "greenhouse"
@@ -19395,6 +19424,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Monaco",
+    "slug": "monaco",
+    "ats": "ashby"
+  },
+  {
     "name": "Monarch Money",
     "slug": "monarchmoney",
     "ats": "ashby"
@@ -20140,6 +20174,11 @@
     "name": "NeoSigma",
     "slug": "neosigma",
     "ats": "rippling"
+  },
+  {
+    "name": "Neptune Medical",
+    "slug": "neptunemedical",
+    "ats": "greenhouse"
   },
   {
     "name": "Nerdio",
@@ -22226,6 +22265,13 @@
     "site": "CapMan"
   },
   {
+    "name": "PEAK6",
+    "slug": "peak6group",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "PEAK6"
+  },
+  {
     "name": "Peakhealth AI Inc",
     "slug": "peakhealth-ai",
     "ats": "rippling"
@@ -23895,6 +23941,11 @@
     "name": "RadiantSecurity",
     "slug": "radiantsecurity",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Radical Health",
+    "slug": "radical-health",
+    "ats": "ashby"
   },
   {
     "name": "Radius Limited",
@@ -26645,6 +26696,13 @@
     "wd": "wd1",
     "site": "snap",
     "host": "wd1.myworkdaysite.com"
+  },
+  {
+    "name": "Snap",
+    "slug": "snapchat",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "sourced"
   },
   {
     "name": "Snap Finance",
@@ -29482,6 +29540,13 @@
     "ats": "lever"
   },
   {
+    "name": "TP-ICAP",
+    "slug": "tp",
+    "ats": "workday",
+    "wd": "wd107",
+    "site": "TP-ICAP"
+  },
+  {
     "name": "TP-Link Systems",
     "slug": "tp-link-usa-corp",
     "ats": "workable"
@@ -31505,6 +31570,11 @@
     "name": "Waggoner Financial",
     "slug": "waggoner-financial",
     "ats": "workable"
+  },
+  {
+    "name": "Walden Robotics",
+    "slug": "walden-robotics",
+    "ats": "rippling"
   },
   {
     "name": "Walker & Dunlop",
