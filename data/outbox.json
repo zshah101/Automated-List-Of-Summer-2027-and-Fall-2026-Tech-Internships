@@ -1,6 +1,34 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "amazon:amazon:10622146",
+      "lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+      "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
+      "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+      "smartrecruiters:AbbVie:3743990017463056",
+      "greenhouse:corcepttherapeutics:6290310004",
+      "greenhouse:corcepttherapeutics:6290315004",
+      "smartrecruiters:Intuitive:744000167342199",
+      "greenhouse:knowbe4:8919280002",
+      "greenhouse:robinhood:8142961"
+    ],
+    "telegram": [
+      "amazon:amazon:10622146",
+      "lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
+      "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+      "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
+      "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+      "smartrecruiters:AbbVie:3743990017463056",
+      "greenhouse:corcepttherapeutics:6290310004",
+      "greenhouse:corcepttherapeutics:6290315004",
+      "smartrecruiters:Intuitive:744000167342199",
+      "greenhouse:knowbe4:8919280002",
+      "greenhouse:robinhood:8142961"
+    ]
   }
 }

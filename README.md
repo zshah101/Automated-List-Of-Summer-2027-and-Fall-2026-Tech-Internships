@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fzshah101.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)
 
-### 1167 open roles (533 listed below) · 64 new this week
+### 1169 open roles (534 listed below) · 47 new this week
 
-5,333 employers tracked · data as of Dec 15, 2026 at 06:50 UTC
+5,333 employers tracked · data as of Dec 16, 2026 at 02:55 UTC
 
-_962 have a cycle the employer stated · 205 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_966 have a cycle the employer stated · 203 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)** · **[📡 RSS](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)** · **[⚙️ JSON API](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json)** · **[✉️ Email alerts](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/#subscribe)**
 
@@ -90,6 +90,9 @@ If it helps you, a star means a lot and tells me to keep going.
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
+| Ralliant | AI Product Quality & Innovation Intern (Summer 2027) 🆕 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333) | Beaverton, OR, United States | Python | Dec 15, 2026 |
+| Shield AI | June 2027 Co-Op Software Engineer - Hardware Test - 6381 🆕 | [Apply](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333) | Seattle, WA, US | Python, SQL, Bash, Linux | Dec 15, 2026 |
+| AbbVie ✓ | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017463056) | North Chicago +2 more | Python, HTML/CSS | Dec 15, 2026 |
 | Red Bull | 2027 Internship, Summer - Data Science 🆕 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000167090889) | Morristown, NJ, United States | SQL | Dec 15, 2026 |
 | Skydio ✓ | Wireless Software Engineer Intern - Summer 2027 🆕 | [Apply](https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639) | San Mateo, California, United States | Python, C++, SQL | Dec 14, 2026 |
 | Smartsheet ✓ | Software Engineering Internship - AI Experience Team | [Apply](https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285) | Bellevue, WA, USA | Python, Java, C#, TypeScript | Dec 11, 2026 |
@@ -110,7 +113,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Lucid Motors | Intern, AI Strategy and Value Realization, Summer 2027 | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | Newark, CA | Python, LLMs | Dec 08, 2026 |
 | National Life | Data Science Intern – Summer 2027 🛂 | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) | Addison, TX; Montpelier, VT | Python, SQL, PyTorch, TensorFlow | Dec 08, 2026 |
 | Waymo ✓ | 2027 Summer Intern, BS/MS, Machine Learning Engineer | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) | Mountain View, California | Python, C++ | Dec 08, 2026 |
-| AbbVie ✓ | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319524) | North Chicago +2 more | Python, HTML/CSS | Dec 08, 2026 |
 | AbbVie ✓ | 2027 RDQA AI Tools Intern | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017319561) | North Chicago +2 more | LLMs, HTML/CSS | Dec 08, 2026 |
 | LinkedIn ✓ | Information Security Engineering Intern (Detection & Response), Summer 2027 | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000166069249) | Sunnyvale, CA, United States (Hybrid) | Python, Java, SQL, Bash | Dec 08, 2026 |
 | Pinterest ✓ | Software Engineer Intern, AI Enablement (USA) 🛂 | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8443043) | San Francisco, CA, US; Seattle, WA, US | Python, Java, C++, TypeScript | Dec 07, 2026 |
@@ -132,13 +134,12 @@ If it helps you, a star means a lot and tells me to keep going.
 | Bandwidth ✓ | Data Platform Engineer Intern - Summer 2027 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) | Raleigh, NC | Python, Java, SQL | Dec 01, 2026 |
 | Moloco ✓ | Software Engineer Intern (2027 Summer U.S.) | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | Menlo Park +5 more | Java, C++, Rust | Dec 01, 2026 |
 | Moloco ✓ | Machine Learning Engineer Intern (2027 Summer U.S.) | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) | Menlo Park +5 more | TensorFlow, GCP, Kubernetes | Dec 01, 2026 |
-| Ralliant | Software Architecture Intern (Summer 2027) | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11150) | Beaverton, OR, United States | C++, Linux, Git | Dec 01, 2026 |
+| SharkNinja | Summer 2027: AI Sharks Applied AI & Analytics Intern (May to August) | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | Python, SQL, LLMs, AWS | Dec 01, 2026 |
 | Honeywell | Intern Software Engineer (Summer 2027) 🇺🇸 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158336) | Des Moines, IA, United States | C# | Nov 30, 2026 |
 | Ralliant | Software Platform Engineering Intern (Summer 2027) 🇺🇸 | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321) | Beaverton, OR, United States | Python, Java, C++, C# | Nov 30, 2026 |
 | Bosch ✓ | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164346496) | Atlanta, GA, United States | Python, JavaScript, LLMs | Nov 30, 2026 |
 | Bosch ✓ | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164349935) | Atlanta, GA, United States | Python, JavaScript, LLMs | Nov 30, 2026 |
 | Bosch ✓ | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164350259) | Atlanta, GA, United States | LLMs | Nov 30, 2026 |
-| Intuitive Surgical ✓ | AI/ML Engineer Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164381059) | Sunnyvale, CA, United States | Python, SQL, scikit-learn, LLMs | Nov 30, 2026 |
 | Atoms | Software Engineering Intern - 2027 Summer Term | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8963704002) | San Francisco, CA | Python, Java, C++, Kotlin | Nov 26, 2026 |
 | Coinbase ✓ | Security Engineer Intern | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Hybrid - New York, NY | Python, LLMs, AWS, Git | Nov 25, 2026 |
 | Emerson Collective | Summer Intern, Technology: Cyber Operations | [Apply](https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27) | Washington, D.C. | No skills listed | Nov 24, 2026 |
@@ -155,7 +156,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Ralliant | Software Design Engineer Intern (Summer 2027) | [Apply](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154) | Beaverton, OR, United States | C++, Linux | Nov 20, 2026 |
 | Lawrence Livermore National Laboratory (LLNL) | Computing Undergradu​ate Student Intern: DevOps Internship Program - Summer 2027 | [Apply](https://jobs.smartrecruiters.com/LLNL/3743990016985486) | Livermore, CA, United States | LLMs, Kubernetes, Git | Nov 20, 2026 |
 | LinkedIn ✓ | AI/ML Engineer Intern, Master's - Summer 2027 (Mountain View, CA) | [Apply](https://jobs.smartrecruiters.com/LinkedIn3/744000162628808) | Mountain View +2 more | Hadoop | Nov 20, 2026 |
-| MongoDB ✓ | 2027 - AI and People Transforma​tion Intern, NYC | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940) | New York City | AWS, GCP, Azure, MongoDB | Nov 19, 2026 |
 | Emerson Collective | Summer Intern, Technology: CRM AI Enablement | [Apply](https://jobs.lever.co/emersoncollective/1e5ff080-8cf0-44e8-99cc-5beffd70daa9) | New York, NY | No skills listed | Nov 19, 2026 |
 | Pebl | ENGINTS1 - DevSecOps Intern | [Apply](https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0) | Palo Alto, CA | AWS, GCP, Azure, Terraform | Nov 19, 2026 |
 | HeartFlow | Platform Engineering Intern (Summer 2027) | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6263395004) | San Francisco, California | Kubernetes, Docker, Linux | Nov 19, 2026 |
@@ -179,7 +179,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | CACI | Embedded Software Development Intern - Summer 2027 | [Apply](https://caci.wd1.myworkdayjobs.com/external/job/Denver-CO-US/Embedded-Software-Development-Intern---Summer-2027_333147) | Denver, CO, US | Python, C++, Rust, MATLAB | Nov 12, 2026 |
 | Entegris ✓ | Power Platform / Copilot Studio Intern – AI - Summer Intern | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Aurora-IL/Power-Platform---Copilot-Studio-Intern---AI---Summer-Intern_REQ-15841) | Aurora, IL | No skills listed | Nov 12, 2026 |
 | Stanley Black & Decker ✓ | Intern, Data Analyst & BI, Summer 2027 🛂 | [Apply](https://sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site/job/Towson-MD-United-States/Intern--Data-Analyst---BI--Summer-2027_REQ-1000052481) | Towson, MD, United States | Python, SQL, PostgreSQL, Tableau | Nov 12, 2026 |
-| SharkNinja | Summer 2027: Data Science Intern (May to August) | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4727539006) | Needham, MA, United States | Python, SQL, Tableau | Nov 12, 2026 |
 | Entegris ✓ | Embedded Software Engineering Intern | [Apply](https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Bloomington-MN/Embedded-Software-Engineering-Intern_REQ-15870) | Bloomington, MN | Python, C++, Git | Nov 12, 2026 |
 | Highmark Health ✓ | Summer 2027 Business Analysis and AI enGen Undergradu​ate Intern 🛂 | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/Summer-2027-Business-Analysis-and-AI-enGen-Undergraduate-Intern_J291552) | Pittsburgh PA +3 more | No skills listed | Nov 12, 2026 |
 | Johnson Controls ✓ | Computer Science/CAD Intern | [Apply](https://jci.wd5.myworkdayjobs.com/JCI/job/Waynesboro-Pennsylvania-United-States-of-America/Computer-Science-CAD-Intern_WD30285046) | Waynesboro-Pennsylvania-United States o… | Python, C++, C#, SQL | Nov 12, 2026 |
@@ -212,7 +211,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Zoox ✓ | AI Engineering Intern, Operational Safety [Summer 2027] | [Apply](https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1) | Foster City, CA | Python, SQL, LLMs, Git | Nov 07, 2026 |
 | Notion | Software Engineering Intern, iOS (Summer 2027) | [Apply](https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947) | New York, New York | Python, Rust, TypeScript, Swift | Nov 06, 2026 |
 | Notion | Software Engineering Intern, Frontend (Summer 2027) | [Apply](https://jobs.ashbyhq.com/notion/43ffba97-b64a-4c6a-ac13-c803253c9413) | New York, New York | TypeScript, LLMs, React | Nov 06, 2026 |
-| Shield AI | 2027 Summer Intern - Hardware Test, Software Engineering #6342 | [Apply](https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29) | Seattle, WA, US | Python, SQL, Bash, Linux | Nov 06, 2026 |
 | Waymo ✓ | 2027 Summer Intern, BS/MS, Software Engineer, Multiverse | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8350832) | San Francisco, California, USA | Python, C++, SQL | Nov 06, 2026 |
 | Varda Space | Site Reliability Internship - Summer 2027 🇺🇸 | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8198267003) | El Segundo, California, United States | Python, AWS, GCP, Azure | Nov 06, 2026 |
 | Zoox ✓ | Data Science Intern [Summer 2027] | [Apply](https://jobs.lever.co/zoox/85c6aec7-8da2-445d-9c4d-812365dbce97) | Foster City, CA | Python, SQL, LLMs, Computer Vision | Nov 06, 2026 |
@@ -255,6 +253,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Sierra Nevada Corporation | Software Engineer Intern (Summer 2027) 🇺🇸 _(2 openings)_ | [Apply](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031229) [#2](https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Southern-Pines-NC/Software-Engineer-Intern--Summer-2027-_R0031230) | Southern Pines, NC | Java, C#, TypeScript, JavaScript | Nov 02, 2026 |
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Software/AI Engineer (Handheld Mobile Computers) 🛂 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-AI-Engineer--Handheld-Mobile-Computers-_JR103632) | Holtsville, New York | Python, Java, C++, Kotlin | Nov 02, 2026 |
 | Zebra Technologies ✓ | 2027 Summer Internship (US) - Data Scientist 🛂 | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610) | Lincolnshi​re, Illinois | PyTorch, TensorFlow, scikit-learn, AWS | Nov 02, 2026 |
+| KnowBe4 | Software Engineer Summer Internship | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8919280002) | Clearwater, Florida | Python, SQL | Nov 01, 2026 |
 | Tevora | Cybersecur​ity Internship Summer 2027 - Systems and Organizati​ons Controls (SOC) | [Apply](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) | Irvine, CA | No skills listed | Oct 31, 2026 |
 | Tevora | Cybersecur​ity Internship Summer 2027 - Threat | [Apply](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) | Irvine, CA | No skills listed | Oct 31, 2026 |
 | Tevora | Cybersecur​ity Internship Summer 2027 - Internatio​nal Organization for Standardiz​ation (ISO) | [Apply](https://jobs.lever.co/tevora/648630ae-0dce-4b80-af2b-911c2c8f159c) | Irvine, CA | No skills listed | Oct 31, 2026 |
@@ -288,7 +287,6 @@ If it helps you, a star means a lot and tells me to keep going.
 | Highmark Health ✓ | Summer 2027 Software Engineer enGen Undergradu​ate Intern 🛂 _(2 openings)_ | [Apply](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Undergraduate-Intern_J289812) [#2](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Software-Engineer-enGen-Undergraduate-Intern_J290027) | PA, Working at Home - Pennsylvania | No skills listed | Oct 26, 2026 |
 | Hive Financial Systems | Software Internship-2027 | [Apply](https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007) | Atlanta, Georgia | Python, C#, TypeScript, JavaScript | Oct 26, 2026 |
 | PTC ✓ | Onshape Software Engineer Intern (Summer 2027) | [Apply](https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943) | Boston, MA, USA | Java, C++, TypeScript, JavaScript | Oct 26, 2026 |
-| MongoDB ✓ | 2027 - Software Engineering Intern, AMER | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8209134) | Austin; New York City; San Francisco | Python, Java, C++, JavaScript | Oct 23, 2026 |
 | Scout AI | AI Engineer Intern - Fury Team (Summer 2027) | [Apply](https://jobs.ashbyhq.com/scout-ai/3b639e39-abd7-4a0c-9bea-e1cd0a72db99) | Sunnyvale, CA | Python, PyTorch, TensorFlow | Oct 23, 2026 |
 | ID.me | Summer Intern 2027 - Analytics Engineer Intern | [Apply](https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/8041991003) | Mountain View, CA | LLMs, dbt, Snowflake | Oct 23, 2026 |
 | KLA ✓ | Software Engineer Intern (C++, Linux) – Summer 2027 | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineer-Intern--C----Linux----Summer-2027_2641878) | Milpitas, CA | C++, Linux, Python, JavaScript | Oct 23, 2026 |
@@ -308,6 +306,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Smith+Nephew ✓ | Intern Computer Vision Software Engineering | [Apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Computer-Vision-Software-Engineering_R92964) | Andover, MA | Computer Vision, Python, C++, MATLAB | Oct 21, 2026 |
 | Smith+Nephew ✓ | Intern Agentic AI Software Engineering | [Apply](https://smithnephew.wd5.myworkdayjobs.com/External/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953) | Andover, MA | Python, LLMs | Oct 21, 2026 |
 | Salesforce ✓ | Summer 2027 Intern - AI Research | [Apply](https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111) | California - Palo Alto | Python, PyTorch, LLMs, Computer Vision | Oct 20, 2026 |
+| Quest Analytics | Data Engineer Intern - Summer 2027 🛂 🆕 | [Apply](https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0) | Overland Park, KS | Python, SQL | Oct 20, 2026 |
 | Greystone | Salesforce Developer Intern - Summer 2027 | [Apply](https://greyco.wd108.myworkdayjobs.com/GTI/job/New-York-NY/Summer-2027---Salesforce-Developer-Intern_JR0000144) | New York, NY | Java, C#, JavaScript, SQL | Oct 20, 2026 |
 | Integrate | Software Engineering Intern (Summer 2027) | [Apply](https://jobs.ashbyhq.com/integrate/7681f59b-70c0-414b-96d9-ae8925cc2ed3) | Seattle, WA | Python, Rust, TypeScript, JavaScript | Oct 20, 2026 |
 | TruStage 🆁 | Information Technology - Development and Infrastruc​ture Internship (hybrid) | [Apply](https://trustage.wd1.myworkdayjobs.com/TruStage/job/Wisconsin---Remote/Enterprise-Information---Technology-Internship--Hybrid-_R-012155) | Wisconsin - Remote | C#, JavaScript, React, Angular | Oct 20, 2026 |
@@ -377,6 +376,7 @@ If it helps you, a star means a lot and tells me to keep going.
 | Pinterest ✓ | Master's Data Science Internship 2027 (USA) | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8138097) | San Francisco +11 more | Python, SQL | Oct 01, 2026 |
 | DoorDash ✓ | Machine Learning Intern (Masters) - Summer 2027 | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8204111) | San Francisco +7 more | Python, Java, C++, Go | Sep 23, 2026 |
 | Robinhood | Software Engineering Intern, iOS (Summer 2027) | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | Menlo Park, CA | Swift | Sep 14, 2026 |
+| Robinhood | Software Engineering Intern, Android (Summer 2027) | [Apply](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961) | Menlo Park, CA; New York, NY | Kotlin | Sep 14, 2026 |
 | Figma ✓ | Software Engineer Intern (Summer 2027) | [Apply](https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004) | San Francisco, CA • New York, NY | Python, Java, C++, JavaScript | Sep 14, 2026 |
 | DoorDash ✓ | Software Engineer, Intern (Summer 2027) - US | [Apply](https://job-boards.greenhouse.io/doordashusa/jobs/8171041) | New York +9 more | Python, Java, SQL, Kotlin | Sep 14, 2026 |
 | Lyft ✓ | Data Science Intern, Algorithms (Summer 2027 - SF/NYC) | [Apply](https://app.careerpuck.com/job-board/lyft/job/8796124002?gh_jid=8796124002) | New York, NY | Python, SQL, PyTorch, TensorFlow | Sep 11, 2026 |
@@ -435,12 +435,17 @@ These postings never name a cycle — not in the title, not in the posting text 
 
 | Company | Role | Apply | Location | Skills | Posted |
 |---|---|---|---|---|---|
+| Intuitive Surgical ✓ | Manufactur​ing Software Engineering Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167342199) | Sunnyvale, CA, United States | Python, C# | Dec 16, 2026 |
+| Empire State Realty Trust | AI Intern 🆕 | [Apply](https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d) | New York, New York, United States | Python, Java, JavaScript, LLMs | Dec 15, 2026 |
+| Savannah River National Laboratory | ASPIRE Software Developer Undergradu​ate Intern 🇺🇸 🆕 | [Apply](https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164) | Aiken, SC, United States | Python, C#, SQL, Linux | Dec 15, 2026 |
+| Woven | Machine Learning Platform Engineer (Internship) 🆕 | [Apply](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) | Palo Alto, CA | Python, Go, AWS, GCP | Dec 15, 2026 |
+| Corcept Therapeutics | Data Science & Engineering Intern (Market Planning & Operations) 🆕 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | Redwood City, California, United States | Python, SQL, Pandas, LLMs | Dec 15, 2026 |
+| Corcept Therapeutics | Oncology Data Strategy, Digital & Infrastruc​ture Intern 🆕 | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | Redwood City, California, United States | SQL | Dec 15, 2026 |
+| Farm Credit Bank of Texas ✓ | Data Engineer Intern - Cloud Data Platform, ML & AI 🆕 | [Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) | Austin, TX | Python, SQL, LLMs, AWS | Dec 14, 2026 |
 | City of Greeley | Intern (II-III) - AI Development and Testing 🆕 | [Apply](https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857) | Greeley, CO, United States | Python, JavaScript | Dec 14, 2026 |
 | Guardify | Software Engineering Intern 🆕 | [Apply](https://guardify.recruitee.com/o/software-engineering-intern-1) | Omaha, Nebraska, United States | No skills listed | Dec 14, 2026 |
-| Farm Credit Bank of Texas ✓ | Data Engineer Intern - Cloud Data Platform, ML & AI 🆕 | [Apply](https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009) | Austin, TX | Python, SQL, LLMs, AWS | Dec 14, 2026 |
 | Oracle | Intern Conversion - Platform Software Engineer | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768) | United States | No skills listed | Dec 12, 2026 |
 | Oracle | Intern Conversion - Application Software Engineer | [Apply](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769) | United States | No skills listed | Dec 12, 2026 |
-| Atoms | AI Research Intern  (BS/MS) | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) | Mountain View, CA | Python, C++, PyTorch | Dec 11, 2026 |
 | Rescale ✓ 🆁 | Intern - Software Engineer, Agent Platform | [Apply](https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f) | Remote (United States) | Python, Java | Dec 11, 2026 |
 | Blue Sky Innovators | DevSecOps and Cybersecur​ity Intern CCI, Secret Clearance Eligible 🇺🇸 | [Apply](https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008) | Reston, VA | LLMs | Dec 11, 2026 |
 | Toyota Research Institute ✓ | Human-Centered AI Research Intern, Human Computer Interaction | [Apply](https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e) | Los Altos, CA | Git | Dec 11, 2026 |
@@ -473,18 +478,15 @@ These postings never name a cycle — not in the title, not in the posting text 
 | TerraPower | Digital Twin Developer Intern | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) | Bellevue, WA | Python, React | Dec 04, 2026 |
 | USAFacts | Graduate Research & Data Analyst Intern | [Apply](https://job-boards.greenhouse.io/usafacts/jobs/4532708009) | Bellevue, WA | Python, SQL | Dec 04, 2026 |
 | Honeywell | Full Stack Data Engineer (Masters Coop) | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159301) | Atlanta, GA, United States | Python, Java, C++ | Dec 04, 2026 |
-| Amazon ✓ | Software Engineering Intern _(14 openings)_ | [Apply](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) [#2](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) [#3](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) [#4](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) [#5](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern) [#6](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) [#7](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) | San Francisco, California, USA | No skills listed | Dec 04, 2026 |
+| Amazon ✓ | Software Engineering Intern 🆕 _(15 openings)_ | [Apply](https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern) [#2](https://www.amazon.jobs/en/jobs/10621262/software-engineering-intern) [#3](https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern) [#4](https://www.amazon.jobs/en/jobs/10621264/software-engineering-intern) [#5](https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern) [#6](https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern) [#7](https://www.amazon.jobs/en/jobs/10621267/software-engineering-intern) | San Francisco, California, USA | No skills listed | Dec 04, 2026 |
 | Pacific Defense | Software Engineering Intern- Mukilteo, WA | [Apply](https://apply.workable.com/pacific-defense/j/C5EDC22A89/) | Mukilteo, Washington, United States | No skills listed | Dec 03, 2026 |
 | Solidigm ✓ | AI Software Engineer Intern | [Apply](https://jobs.smartrecruiters.com/Solidigm/744000165085689) | Longmont, CO, United States | Python, C++, Rust, PyTorch | Dec 03, 2026 |
 | Minitab | DevOps Software Engineering Intern | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | State College +2 more | Python, Bash, Azure, Kubernetes | Dec 02, 2026 |
 | Empire State Realty Trust | Network & Infrastruc​ture Intern | [Apply](https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340) | New York, New York, United States | No skills listed | Dec 02, 2026 |
 | Mayo Clinic ✓ | Intern- Computatio​nal Pathology and AI 🛂 | [Apply](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828) | Rochester, MN, United States | Java, C++, SQL, Angular | Dec 02, 2026 |
 | Bosch ✓ | AI Research Intern | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164843655) | Pittsburgh, PA, United States | Python, PyTorch, Computer Vision | Dec 02, 2026 |
-| Intuitive Surgical ✓ | AI Solutions Engineering Intern, Global Operations | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668000) | Sunnyvale, CA, United States | Python, SQL, LLMs, Flask | Dec 02, 2026 |
-| Intuitive Surgical ✓ | Data Science & Analytics Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668224) | Sunnyvale, CA, United States | Python, SQL, scikit-learn, Pandas | Dec 02, 2026 |
 | Cryptic Vector | Cyber Engineering Intern 🇺🇸 | [Apply](https://job-boards.greenhouse.io/crypticvector/jobs/4529162009) | Boston +7 more | Python, C++ | Dec 01, 2026 |
 | Samsung | Intern, AI Storage Systems Engineering | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | San Jose, California, United States | Python, C++, Bash, LLMs | Dec 01, 2026 |
-| SharkNinja | Applied AI & Analytics Intern | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | Needham, MA, United States | Python, SQL, LLMs, AWS | Dec 01, 2026 |
 | Texas Instruments ✓ | Machine Learning Research Engineering Intern - Kilby Labs | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328) | Dallas, TX, United States | Python, C++, PyTorch, LLMs | Dec 01, 2026 |
 | Blacksmith | Software Engineering Intern | [Apply](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) | New York City | Python, C++, Rust, TypeScript | Nov 30, 2026 |
 | Coco Robotics | ML Engineer Internship | [Apply](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) | LA | C++, PyTorch, Computer Vision | Nov 30, 2026 |
@@ -595,8 +597,6 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Entrust | AI Developer Intern | [Apply](https://entrust.wd1.myworkdayjobs.com/entrustcareers/job/United-States---Shakopee-MN-GHQ/AI-Developer-Intern_R004397) | United States - Shakopee, MN (GHQ) | LLMs, React, Node.js, Vue | Nov 02, 2026 |
 | KLA ✓ | Software Engineer Intern | [Apply](https://kla.wd1.myworkdayjobs.com/UR/job/Totowa-NJ/Software-Engineer-Intern_2642151) | Totowa, NJ | C++, SQL | Nov 02, 2026 |
 | Northrop Grumman | Engineering Software and Analysis Intern 🇺🇸 | [Apply](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/Engineering-Software-and-Analysis-Intern_R10258772) | United States-California-Sunnyvale | Python, MATLAB, Linux, Git | Nov 02, 2026 |
-| Firework | Data Engineer Intern | [Apply](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) | San Mateo, California | Python, SQL, Spark, Airflow | Oct 31, 2026 |
-| Tevora | Cybersecur​ity Internship Summer2027 - Federal | [Apply](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) | Fairfax, VA | No skills listed | Oct 31, 2026 |
 | Ninjaholdi​ngs | Data Science Intern | [Apply](https://ninjaholdings.breezy.hr/p/85be8c78a2ba-data-science-intern) | Chicago, IL | No skills listed | Sep 17, 2026 |
 | Base Power | Quantitative Developer Intern | [Apply](https://jobs.ashbyhq.com/base-power/b6b2332e-1226-4575-b2c9-9e5258f2540e) | Austin, TX | Python, SQL | Sep 14, 2026 |
 | Base Power | Software Engineering Intern | [Apply](https://jobs.ashbyhq.com/base-power/5353ea33-57d4-46fa-9a96-e392a3f841bc) | Austin, TX | TypeScript, React | Sep 14, 2026 |
@@ -643,12 +643,15 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
+| Ralliant | Software Architecture Intern (Summer 2027) | Summer 2027 | 2026-12-16 | gone from feed |
+| Intuitive Surgical | AI/ML Engineer Intern | Summer 2027 | 2026-12-16 | gone from feed |
+| ENFOS | Software Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-16 | gone from feed |
+| MongoDB | 2027 - Software Engineering Intern, AMER | Summer 2027 | 2026-12-16 | out of scope |
+| MongoDB | 2027 - AI and People Transformation Intern, NYC | Summer 2027 | 2026-12-16 | out of scope |
+| Qube Research & Technologies | 2027 Internship – Security Engineer | Summer 2027 | 2026-12-16 | out of scope |
+| AbbVie | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | Summer 2027 | 2026-12-16 | out of scope |
 | Intuitive Surgical | AI/ML Engineer Intern | Summer 2027 | 2026-12-15 | gone from feed |
 | Bedrock Robotics | 2027 Internship Onboard Infrastructure Engineer, ML Inference | Summer 2027 | 2026-12-15 | out of scope |
-| Schonfeld | 2027 Cybersecurity Operations Intern | Summer 2027 | 2026-12-15 | out of scope |
-| Schonfeld | 2027 Platform Engineering Intern | Summer 2027 | 2026-12-15 | out of scope |
-| SingleStore | Software Engineer Intern- Engine-2027 | Summer 2027 | 2026-12-15 | out of scope |
-| SingleStore | Software Engineer Intern- Helios- 2027 | Summer 2027 | 2026-12-15 | out of scope |
 | The Voleon Group | Software Engineer Intern - (Summer 2027) | Summer 2027 | 2026-12-13 | gone from feed |
 | Amazon | Software Development Engineer Intern - Artificial General Intelligence (Summer 2027) | Summer 2027 | 2026-12-12 | gone from feed |
 | Dandy | Summer 2027 Internship - Software Engineering Intern | Summer 2027 | 2026-12-11 | gone from feed |
@@ -680,9 +683,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 | AutoZone | AutoZone 2027 Summer Internship – Data Science | Summer 2027 | 2026-12-05 | gone from feed |
 | NBCUniversal | Advertising & Partnerships: Data Science Internship – Summer 2027 | Summer 2027 | 2026-12-05 | gone from feed |
 | Formlabsinternships | Embedded Software Intern (Summer 2027) | Summer 2027 | 2026-12-05 | gone from feed |
-| National Information Solutions Cooperative (NISC) | Intern - Database Conversion Programming | Summer 2027 | 2026-12-05 | gone from feed |
-| Cantor Fitzgerald | BGC’s 2027 US Technology Summer Internship – Infrastructure | Summer 2027 | 2026-12-05 | gone from feed |
-| Ralliant | Software Engineering Intern (Summer 2027) | Summer 2027 | 2026-12-05 | gone from feed |
 
 </details>
 
@@ -701,7 +701,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,177 of 5,691 registered boards returned successfully across 12 ATS platforms (60% of boards attempted, 55% of the full registry) · completed in 1145.1s · 82 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,158 of 5,691 registered boards returned successfully across 12 ATS platforms (59% of boards attempted, 55% of the full registry) · completed in 1085.6s · 78 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

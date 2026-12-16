@@ -62,9 +62,10 @@
       "smartrecruiters:AbbVie:3743990016414086",
       "smartrecruiters:AbbVie:3743990017189496",
       "smartrecruiters:AbbVie:3743990017319524",
-      "smartrecruiters:AbbVie:3743990017319561"
+      "smartrecruiters:AbbVie:3743990017319561",
+      "smartrecruiters:AbbVie:3743990017463056"
      ],
-     "count": 20
+     "count": 21
     }
    }
   },
@@ -5490,9 +5491,10 @@
     "Summer 2027": {
      "first_posted": "2026-10-15",
      "role_ids": [
+      "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
       "lever:questanalytics:8e5758b7-6945-4c22-9f89-3d029ca9716f"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -5525,9 +5527,10 @@
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11320",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11321",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11324",
+      "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
       "oracle:ibwujb.fa.ocs.oraclecloud.com:11383"
      ],
-     "count": 10
+     "count": 11
     }
    }
   },
@@ -6153,9 +6156,10 @@
       "greenhouse:sharkninjaoperatingllc:4713808006",
       "greenhouse:sharkninjaoperatingllc:4721682006",
       "greenhouse:sharkninjaoperatingllc:4725867006",
-      "greenhouse:sharkninjaoperatingllc:4727539006"
+      "greenhouse:sharkninjaoperatingllc:4727539006",
+      "greenhouse:sharkninjaoperatingllc:4730382006"
      ],
-     "count": 4
+     "count": 5
     }
    }
   },
@@ -6180,6 +6184,7 @@
       "ashby:f7d8749a-72d6-407c-bf98-292ea630c73a:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:2d4c1eef-2569-46e1-9924-23588d5c5e86",
       "ashby:shield:35c4e10c-ec77-46dd-b587-e847c9618a29",
+      "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
       "ashby:shield:661d7ac4-51df-454d-82c8-2a0d94852036",
       "ashby:shield:a28e047a-ee12-452c-883b-ecd995d1b6b2",
       "ashby:shield:db04c516-d21a-449c-8bfd-1cf830eafb5a",
@@ -6189,7 +6194,7 @@
       "lever:shieldai:ac38d092-f435-4301-880b-48d0e92679a4",
       "lever:shieldai:db8fc063-8856-4404-991c-f287712de949"
      ],
-     "count": 11
+     "count": 12
     }
    }
   },
@@ -7640,5 +7645,5 @@
    }
   }
  },
- "updated_at": "2026-12-15T06:50:45Z"
+ "updated_at": "2026-12-16T02:55:59Z"
 }
