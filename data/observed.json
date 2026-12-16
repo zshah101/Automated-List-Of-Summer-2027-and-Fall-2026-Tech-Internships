@@ -346,7 +346,7 @@
     },
     "Summer 2027": {
      "first_posted": "2026-05-13",
-     "count": 25,
+     "count": 26,
      "role_ids": [
       "amazon:amazon:10418355",
       "amazon:amazon:10456239",
@@ -372,7 +372,8 @@
       "amazon:amazon:10605132",
       "amazon:amazon:10605141",
       "amazon:amazon:10606968",
-      "amazon:amazon:10609992"
+      "amazon:amazon:10609992",
+      "amazon:amazon:10631376"
      ]
     }
    }
@@ -551,13 +552,14 @@
    "cycles": {
     "Summer 2027": {
      "first_posted": "2026-06-10",
-     "count": 5,
+     "count": 6,
      "role_ids": [
       "greenhouse:andurilindustries:5148079007",
       "greenhouse:andurilindustries:5239083007",
       "greenhouse:andurilindustries:5265158007",
       "greenhouse:andurilindustries:5269977007",
-      "greenhouse:andurilindustries:5274037007"
+      "greenhouse:andurilindustries:5274037007",
+      "greenhouse:andurilindustries:5275839007"
      ]
     }
    }
@@ -7645,5 +7647,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T14:32:05Z"
+ "updated_at": "2026-12-16T22:37:52Z"
 }

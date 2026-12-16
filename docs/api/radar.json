@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-16T14:32:05Z",
- "data_as_of": "2026-12-16T14:32:05Z",
- "rendered_at": "2026-12-16T14:32:06Z",
+ "generated_at": "2026-12-16T22:37:52Z",
+ "data_as_of": "2026-12-16T22:37:52Z",
+ "rendered_at": "2026-12-16T22:37:52Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -3094,7 +3094,7 @@
    "expected": "2026-10-01",
    "days_until": -76,
    "status": "open",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
    "note": "opens late summer for next year",
    "provenance": {
     "type": "engine-observed",
@@ -3132,7 +3132,7 @@
    "expected": "2026-10-01",
    "days_until": -76,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003",
+   "url": "https://job-boards.greenhouse.io/vardaspace/jobs/8005821003?gh_jid=8005821003",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3911,7 +3911,7 @@
    "expected": "2026-10-23",
    "days_until": -54,
    "status": "open",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8209134",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -3950,6 +3950,25 @@
    "days_until": -51,
    "status": "open",
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -51,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4696,6 +4715,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-12"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -33,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {
@@ -10263,25 +10301,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -51,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10640,25 +10659,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
-   }
-  },
-  {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -33,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
    }
   },
   {
