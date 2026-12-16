@@ -1,24 +1,8 @@
 {
-  "last_digest_at": "2026-12-14T09:04:15Z",
-  "last_digest_roles": 2,
-  "last_digest_sent": 254,
+  "last_digest_at": "2026-12-16T02:56:44Z",
+  "last_digest_roles": 16,
+  "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Cyber-Security-Intern---Huntsville--AL_R0248412",
-    "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Data-Scientist-Intern---Huntsville--AL_R0248407",
-    "workday:bah:/job/Huntsville-AL/University---2027-Summer-Games-Software-Developer-Intern---Huntsville--AL_R0248394",
-    "greenhouse:harbingermotors:5231842007",
-    "workday:amat:/job/AlbanyNY/Summer-2027-Global-Technical-Learning-Center-Data-Analyst-Intern--Bachelor-s-Master-s--Albany--NY-_R2627551",
-    "workday:simon:/job/Indianapolis-IN/Intern---Data-Engineering--Data-Analytics--Information-Sciences--Computer-Science-Majors-_R13976",
-    "workday:simon:/job/Indianapolis-IN/Intern---Front-End-Developer--Computer-Science--Web-Development--or-Information-Sciences-Majors-_R13975",
-    "workday:simon:/job/Indianapolis-IN/Intern---Project-Delivery--Information-Services---Computer-Science-Majors-_R13947",
-    "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--AI-Engineering-_R-8126",
-    "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--AI-Strategy-_R-8127-1",
-    "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--Cybersecurity-_R-8130-1",
-    "greenhouse:garnerhealth:6164698004",
-    "workday:caci:/job/Ypsilanti-MI-US/Software-Engineer-Intern---Summer-2027_331648",
-    "workday:cna:/job/Chicago-IL-USA/Technology-Internship-Program--Software-Engineering-_R-8107",
-    "workday:hyvee:/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Cyber-Security-Intern--Summer-2027_R250153",
-    "workday:hyvee:/job/Corporate-Office-Westown-Pkwy-West-Des-Moines-IA/Digital-Software-Engineering-Intern---Summer-2027_R250133",
     "workday:marvell:/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513",
     "workday:marvell:/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
     "workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
@@ -2002,14 +1986,30 @@
     "lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e",
     "lever:emersoncollective:1e5ff080-8cf0-44e8-99cc-5beffd70daa9",
     "breezy:beli:2fc40eefdc15",
-    "breezy:beli:7faefc00059e"
+    "breezy:beli:7faefc00059e",
+    "amazon:amazon:10622146",
+    "ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333",
+    "greenhouse:corcepttherapeutics:6290310004",
+    "greenhouse:corcepttherapeutics:6290315004",
+    "lever:esrtreit:86ac6ccc-33d8-4130-8cf2-969a9a78c18d",
+    "lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0",
+    "lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c",
+    "oracle:ewvl.fa.us8.oraclecloud.com:2164",
+    "oracle:ibwujb.fa.ocs.oraclecloud.com:11333",
+    "smartrecruiters:AbbVie:3743990017463056",
+    "smartrecruiters:Intuitive:744000167342199",
+    "ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639",
+    "greenhouse:farmcreditbankoftexas:4551802009",
+    "oracle:elvp.fa.us2.oraclecloud.com:2857",
+    "recruitee:guardify:2467795",
+    "smartrecruiters:RedBull:744000167090889"
   ],
   "last_digest_failed": 0,
-  "subscribers_total": 254,
+  "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-14T09:04:15Z",
-      "count": 255
+      "at": "2026-12-16T02:56:44Z",
+      "count": 256
     }
   ]
 }
