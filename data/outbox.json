@@ -1,18 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "amazon:amazon:10631376",
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-      "greenhouse:andurilindustries:5275839007",
-      "greenhouse:keyfactorinccampusrecruiting:6290647004",
-      "greenhouse:terrapowerllc:4557005009"
-    ],
-    "telegram": [
-      "amazon:amazon:10631376",
-      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
-      "greenhouse:andurilindustries:5275839007",
-      "greenhouse:keyfactorinccampusrecruiting:6290647004",
-      "greenhouse:terrapowerllc:4557005009"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
