@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-17T09:59:02Z",
- "data_as_of": "2026-12-17T09:59:02Z",
- "rendered_at": "2026-12-17T15:48:52Z",
+ "generated_at": "2026-12-17T16:47:30Z",
+ "data_as_of": "2026-12-17T16:47:30Z",
+ "rendered_at": "2026-12-17T16:47:30Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -3901,6 +3901,25 @@
    }
   },
   {
+   "company": "MongoDB",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-23",
+   "days_until": -55,
+   "status": "open",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-23"
+   }
+  },
+  {
    "company": "Scout AI",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -3931,25 +3950,6 @@
    "days_until": -52,
    "status": "open",
    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Santa-Clara-CA---USA-Office/Software-Engineering-Intern--Summer-2027-_R04791-2",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -52,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -5226,6 +5226,24 @@
    "provenance": {
     "type": "live-role",
     "url": "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395"
+   }
+  },
+  {
+   "company": "GreenLancer",
+   "last_cycle_posted": "",
+   "posted_on": "",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "",
+   "days_until": null,
+   "status": "open",
+   "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+   "note": "",
+   "provenance": {
+    "type": "live-role",
+    "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
    }
   },
   {
@@ -10263,25 +10281,6 @@
    }
   },
   {
-   "company": "MongoDB",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-23",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-23",
-   "days_until": -55,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-23"
-   }
-  },
-  {
    "company": "Sun Life",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -10298,6 +10297,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-10-23"
+   }
+  },
+  {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -52,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
    }
   },
   {
@@ -10833,5 +10851,5 @@
    }
   }
  ],
- "count": 570
+ "count": 571
 }
