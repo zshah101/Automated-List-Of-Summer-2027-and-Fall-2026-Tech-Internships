@@ -1,18 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
-      "greenhouse:figureai:4736955006",
-      "greenhouse:figureai:4736969006",
-      "greenhouse:planetlabs:8458657",
-      "greenhouse:smartsheetjobads:8497149"
-    ],
-    "telegram": [
-      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
-      "greenhouse:figureai:4736955006",
-      "greenhouse:figureai:4736969006",
-      "greenhouse:planetlabs:8458657",
-      "greenhouse:smartsheetjobads:8497149"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }

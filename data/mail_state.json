@@ -1,18 +1,8 @@
 {
-  "last_digest_at": "2026-12-16T02:56:44Z",
-  "last_digest_roles": 16,
+  "last_digest_at": "2026-12-17T03:03:18Z",
+  "last_digest_roles": 10,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:marvell:/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513",
-    "workday:marvell:/job/Santa-Clara-CA/Firmware-Engineer-Intern--MS---Summer-2027_2604513-1",
-    "workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322",
-    "workday:cibc:/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Software-Engineering_2618322-1",
-    "workday:ingredion:/job/Westchester-IL/AI---Data-Scientist-Intern_Req-40220",
-    "workday:saabusa:/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Spring---Summer-2027-_R-03240-1",
-    "greenhouse:idmeuniversityrecruiting:7980429003",
-    "greenhouse:scaleai:4730845005",
-    "greenhouse:schonfeld:8171692",
-    "greenhouse:schonfeld:8171696",
     "greenhouse:schonfeld:8180089",
     "oracle:edbz.fa.us2.oraclecloud.com:25017705",
     "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:39978",
@@ -2002,14 +1992,24 @@
     "greenhouse:farmcreditbankoftexas:4551802009",
     "oracle:elvp.fa.us2.oraclecloud.com:2857",
     "recruitee:guardify:2467795",
-    "smartrecruiters:RedBull:744000167090889"
+    "smartrecruiters:RedBull:744000167090889",
+    "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774",
+    "greenhouse:figureai:4736955006",
+    "greenhouse:figureai:4736969006",
+    "greenhouse:planetlabs:8458657",
+    "greenhouse:smartsheetjobads:8497149",
+    "amazon:amazon:10631376",
+    "greenhouse:andurilindustries:5275839007",
+    "greenhouse:keyfactorinccampusrecruiting:6290647004",
+    "greenhouse:terrapowerllc:4557005009",
+    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-16T02:56:44Z",
-      "count": 256
+      "at": "2026-12-17T03:03:18Z",
+      "count": 255
     }
   ]
 }
