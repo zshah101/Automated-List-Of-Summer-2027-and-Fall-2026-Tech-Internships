@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306"
-    ],
-    "telegram": [
-      "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc",
-      "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
