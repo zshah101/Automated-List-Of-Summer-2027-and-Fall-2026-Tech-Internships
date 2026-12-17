@@ -4774,6 +4774,18 @@
     }
    }
   },
+  "nokia": {
+   "name": "Nokia",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-17",
+     "role_ids": [
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891"
+     ],
+     "count": 1
+    }
+   }
+  },
   "northrop grumman": {
    "name": "Northrop Grumman",
    "cycles": {
@@ -5314,9 +5326,12 @@
      "first_posted": "2026-12-10",
      "role_ids": [
       "greenhouse:planetlabs:8448489",
-      "greenhouse:planetlabs:8458657"
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8458657",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:planetlabs:8496900"
      ],
-     "count": 2
+     "count": 5
     }
    }
   },
@@ -6070,9 +6085,11 @@
       "greenhouse:schonfeld:8171699",
       "greenhouse:schonfeld:8180089",
       "greenhouse:schonfeld:8267092",
-      "greenhouse:schonfeld:8267120"
+      "greenhouse:schonfeld:8267120",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389"
      ],
-     "count": 7
+     "count": 9
     }
    }
   },
@@ -7669,5 +7686,5 @@
    }
   }
  },
- "updated_at": "2026-12-17T16:47:30Z"
+ "updated_at": "2026-12-17T21:03:28Z"
 }

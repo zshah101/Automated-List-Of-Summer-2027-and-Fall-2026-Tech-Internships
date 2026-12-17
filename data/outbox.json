@@ -1,6 +1,28 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+      "greenhouse:formlabsinternships:8223362",
+      "smartrecruiters:Intuitive:744000167742699",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8496900",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389"
+    ],
+    "telegram": [
+      "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+      "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+      "greenhouse:formlabsinternships:8223362",
+      "smartrecruiters:Intuitive:744000167742699",
+      "greenhouse:planetlabs:8458821",
+      "greenhouse:planetlabs:8458485",
+      "greenhouse:planetlabs:8496900",
+      "greenhouse:schonfeld:8498386",
+      "greenhouse:schonfeld:8498389"
+    ]
   }
 }
