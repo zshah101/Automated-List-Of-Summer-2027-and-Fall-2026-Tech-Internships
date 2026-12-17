@@ -2450,6 +2450,14 @@
      "role_ids": [
       "greenhouse:figureai:4691070006"
      ]
+    },
+    "Summer 2027": {
+     "first_posted": "2026-12-16",
+     "role_ids": [
+      "greenhouse:figureai:4736955006",
+      "greenhouse:figureai:4736969006"
+     ],
+     "count": 2
     }
    }
   },
@@ -2990,6 +2998,18 @@
       "ashby:hadrian-automation:f718bcfe-3f5b-4682-a294-697499caf813"
      ],
      "count": 2
+    }
+   }
+  },
+  "handshake": {
+   "name": "Handshake",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-17",
+     "role_ids": [
+      "ashby:handshake:6741d7db-47e5-4ccf-835c-0abb2d03d774"
+     ],
+     "count": 1
     }
    }
   },
@@ -5293,9 +5313,10 @@
     "Summer 2027": {
      "first_posted": "2026-12-10",
      "role_ids": [
-      "greenhouse:planetlabs:8448489"
+      "greenhouse:planetlabs:8448489",
+      "greenhouse:planetlabs:8458657"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -6348,9 +6369,10 @@
       "greenhouse:smartsheetjobads:8469895",
       "greenhouse:smartsheetjobads:8473930",
       "greenhouse:smartsheetjobads:8477285",
+      "greenhouse:smartsheetjobads:8497149",
       "greenhouse:smartsheetur:8457811"
      ],
-     "count": 8
+     "count": 9
     }
    }
   },
@@ -7647,5 +7669,5 @@
    }
   }
  },
- "updated_at": "2026-12-16T22:37:52Z"
+ "updated_at": "2026-12-17T03:02:33Z"
 }
