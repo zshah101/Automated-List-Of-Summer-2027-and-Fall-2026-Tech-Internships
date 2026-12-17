@@ -90,5 +90,6 @@
     "median_days": 23,
     "sample_size": 687
   },
-  "rendered_at": "2026-12-17T09:59:02Z"
+  "rendered_at": "2026-12-17T15:48:52Z",
+  "stats_basis": "counts recomputed from the store; fetch metrics from the last run"
 }
