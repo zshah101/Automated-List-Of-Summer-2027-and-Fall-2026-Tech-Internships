@@ -1,6 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "workable:evolv-technology:164E81E772",
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
+      "greenhouse:ambiqmicroinc:4469944009",
+      "greenhouse:tanium:8176472"
+    ],
+    "telegram": [
+      "workable:evolv-technology:164E81E772",
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
+      "greenhouse:ambiqmicroinc:4469944009",
+      "greenhouse:tanium:8176472"
+    ]
   }
 }

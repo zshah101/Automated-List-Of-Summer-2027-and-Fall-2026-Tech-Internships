@@ -3814,6 +3814,18 @@
     }
    }
   },
+  "kira": {
+   "name": "Kira",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e"
+     ],
+     "count": 1
+    }
+   }
+  },
   "kla": {
    "name": "KLA",
    "cycles": {
@@ -6748,9 +6760,10 @@
     "Summer 2027": {
      "first_posted": "2026-09-10",
      "role_ids": [
+      "greenhouse:tanium:8176472",
       "greenhouse:tanium:8181017"
      ],
-     "count": 1
+     "count": 2
     }
    }
   },
@@ -7727,5 +7740,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T18:10:42Z"
+ "updated_at": "2026-12-18T22:12:09Z"
 }

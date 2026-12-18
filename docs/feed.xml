@@ -5,23 +5,39 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-18T18:10:42Z</updated>
+  <updated>2026-12-18T22:12:09Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
-    <title>GM financial: Intern - Software Development Engineer</title>
-    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
-    <updated>2026-12-18T18:10:42Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
+    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
+    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
+    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
+    <updated>2026-12-18T22:12:09Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488</id>
-    <title>GM financial: Intern - Data Engineer</title>
-    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"/>
-    <updated>2026-12-18T18:10:42Z</updated>
+    <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
+    <title>Kira: AI Research Engineering Intern (Summer '27)</title>
+    <link href="https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e"/>
+    <updated>2026-12-18T22:12:09Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Fort Worth, TX, United States · Python, Java, C++, Git</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York · Python, SQL, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:ambiqmicroinc:4469944009</id>
+    <title>Ambiq: MCU Software Security Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009"/>
+    <updated>2026-12-18T22:12:09Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Austin, Texas, United States · Python · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:tanium:8176472</id>
+    <title>Tanium: AI Data Scientist Intern - Summer 2027 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/tanium/jobs/8176472"/>
+    <updated>2026-12-18T22:12:09Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Durham, NC (Hybrid); Emeryville, CA (Hybrid) · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: citizens-only · H-1B track record: ~11 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:braze:8494675</id>
@@ -38,6 +54,22 @@
     <updated>2026-12-18T18:10:42Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · San Francisco, CA · Python, AWS, GCP, Azure, Linux · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488</id>
+    <title>GM financial: Intern - Data Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488"/>
+    <updated>2026-12-18T18:10:42Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Fort Worth, TX, United States · Python, Java, C++, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496</id>
+    <title>GM financial: Intern - Software Development Engineer</title>
+    <link href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496"/>
+    <updated>2026-12-18T18:10:42Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Irving, TX, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Veolia:744000167701749</id>
@@ -155,17 +187,17 @@
     <id>urn:intern-engine:greenhouse:schonfeld:8498386</id>
     <title>Schonfeld: 2027 Quantitative Research Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498386"/>
-    <updated>2026-12-18T17:52:32Z</updated>
+    <updated>2026-12-17T21:03:28Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States · status: closed</summary>
+    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:schonfeld:8498389</id>
     <title>Schonfeld: 2027 Software Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498389"/>
-    <updated>2026-12-18T17:52:32Z</updated>
+    <updated>2026-12-17T21:03:28Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL · status: closed</summary>
+    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
@@ -774,37 +806,5 @@
     <updated>2026-12-08T23:46:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8464329</id>
-    <title>Smartsheet: Software Engineering Internship - Knowledge Graph Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8464329"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, LLMs, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetur:8457811</id>
-    <title>Smartsheet: Software Engineering Internship - Subscriptions Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetur/jobs/8457811"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA USA · Python, Java, AWS, Terraform, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:waymo:8464008</id>
-    <title>Waymo: 2027 Summer Intern, BS/MS, Machine Learning Engineer</title>
-    <link href="https://careers.withwaymo.com/jobs?gh_jid=8464008"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Mountain View, California · Python, C++ · H-1B track record: ~284 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:dodmg:c83a4640-9804-4c03-9964-f148665318c4</id>
-    <title>HRL Laboratories: GNC Embedded Software Engineer - Co-Op</title>
-    <link href="https://jobs.lever.co/dodmg/c83a4640-9804-4c03-9964-f148665318c4"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Malibu, CA · $43–$48/hr · Python, C++, Rust, Git</summary>
   </entry>
 </feed>
