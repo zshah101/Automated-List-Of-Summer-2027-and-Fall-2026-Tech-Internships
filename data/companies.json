@@ -1440,6 +1440,13 @@
     "site": "AlteryxCareers"
   },
   {
+    "name": "Altium Packaging",
+    "slug": "ccc",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "ccc_External"
+  },
+  {
     "name": "Alto-Shaam",
     "slug": "Alto-Shaam",
     "ats": "smartrecruiters"
@@ -5477,6 +5484,11 @@
     "ats": "lever"
   },
   {
+    "name": "Canada Rocket Company",
+    "slug": "canada-rocket-company",
+    "ats": "rippling"
+  },
+  {
     "name": "Canadian Bank Note",
     "slug": "CanadianBankNoteCompany",
     "ats": "smartrecruiters"
@@ -7363,6 +7375,11 @@
     "name": "Composio",
     "slug": "composio",
     "ats": "ashby"
+  },
+  {
+    "name": "Computational Physics",
+    "slug": "cpi",
+    "ats": "rippling"
   },
   {
     "name": "Computer Services",
@@ -14959,6 +14976,11 @@
     "ats": "workable"
   },
   {
+    "name": "Infleqtion",
+    "slug": "infleqtion",
+    "ats": "workable"
+  },
+  {
     "name": "Infojini",
     "slug": "InfojiniInc1",
     "ats": "smartrecruiters"
@@ -17491,6 +17513,13 @@
     "site": "ls"
   },
   {
+    "name": "Lloyd's",
+    "slug": "lloyds",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "Lloyds-of-London"
+  },
+  {
     "name": "Lloyds Bank",
     "slug": "lbg",
     "ats": "workday",
@@ -17674,6 +17703,13 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "careers"
+  },
+  {
+    "name": "Lozier",
+    "slug": "lozier",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "lozier_careers"
   },
   {
     "name": "LPL Financial Holdings",
@@ -24810,6 +24846,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Ria Money Transfer",
+    "slug": "ria-money-transfer",
+    "ats": "ashby"
+  },
+  {
     "name": "RIB Software",
     "slug": "aveva",
     "ats": "workday",
@@ -25828,6 +25869,13 @@
     "name": "Sciforium",
     "slug": "sciforium",
     "ats": "ashby"
+  },
+  {
+    "name": "SciPlay",
+    "slug": "lnw",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "SciPlayExternalCareersSite"
   },
   {
     "name": "SciTec",
@@ -31122,6 +31170,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "VESCareers"
+  },
+  {
+    "name": "Veolia",
+    "slug": "Veolia",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Vera Bradley",
