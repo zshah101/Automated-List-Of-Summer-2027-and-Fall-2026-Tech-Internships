@@ -1,6 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "oracle:edix.fa.us2.oraclecloud.com:9061",
+      "lever:immuta:3c4cb235-6138-4a50-add2-666a5216427e",
+      "greenhouse:prophet:4765482005",
+      "greenhouse:terrapowerllc:4535287009"
+    ],
+    "telegram": [
+      "oracle:edix.fa.us2.oraclecloud.com:9061",
+      "lever:immuta:3c4cb235-6138-4a50-add2-666a5216427e",
+      "greenhouse:prophet:4765482005",
+      "greenhouse:terrapowerllc:4535287009"
+    ]
   }
 }

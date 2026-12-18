@@ -1777,6 +1777,18 @@
     }
    }
   },
+  "corsair": {
+   "name": "Corsair",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "oracle:edix.fa.us2.oraclecloud.com:9061"
+     ],
+     "count": 1
+    }
+   }
+  },
   "corteva": {
    "name": "Corteva",
    "cycles": {
@@ -7686,5 +7698,5 @@
    }
   }
  },
- "updated_at": "2026-12-17T21:03:28Z"
+ "updated_at": "2026-12-18T00:46:24Z"
 }
