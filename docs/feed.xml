@@ -5,8 +5,72 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-18T06:12:15Z</updated>
+  <updated>2026-12-18T12:52:34Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9069</id>
+    <title>Corsair: Software Engineering Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9069"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · C++, TypeScript</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
+    <title>Corsair: AI &amp; Automation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9045"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>2 openings · Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
+    <title>Corsair: AI Innovation Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9027</id>
+    <title>Corsair: FP&amp;A Data Scientist Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>2 openings · Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9064</id>
+    <title>Corsair: Site Reliability Engineering Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9064"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, SQL, Bash, LLMs, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9065</id>
+    <title>Corsair: Software Engineering: eCommerce Platform Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9065"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, TypeScript, JavaScript, LLMs, GraphQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9042</id>
+    <title>Corsair: Jr. Front-End Developer Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · TypeScript, JavaScript, React, Next.js, HTML/CSS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9067</id>
+    <title>Corsair: Software Engineering Intern: Web Platform</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067"/>
+    <updated>2026-12-18T12:52:34Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Milpitas, CA, United States · $30/hr · Python, TypeScript, JavaScript, SQL, Bash</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:prophet:4765482005</id>
     <title>Prophet: Software Engineer Intern — AI Foundry &amp; Digital Growth</title>
@@ -21,7 +85,7 @@
     <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
     <updated>2026-12-18T00:46:24Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
+    <summary>4 openings · Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
@@ -742,69 +806,5 @@
     <updated>2026-12-08T23:46:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · Sunnyvale, CA, United States (Hybrid) · $45/hr · Python, Java, SQL, Bash, AWS · H-1B track record: ~1.6k approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:samsungsemiconductor:8227801003</id>
-    <title>Samsung: Intern, Generative AI Software Engineer</title>
-    <link href="https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003"/>
-    <updated>2026-12-08T12:07:42Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · San Diego, California, United States (9868 Scranton) · LLMs, Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:g2:95a9509c-ef18-4386-af96-f9ba88eb8537</id>
-    <title>G2: AI Engineering Intern</title>
-    <link href="https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Winter 2027"/>
-    <summary>Winter 2027 · Data &amp; ML/AI · Chicago, IL · $24 per hour · Python, TypeScript, JavaScript, SQL, LLMs · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:grvty:4538647009</id>
-    <title>GRVTY: AI Scientist Intern</title>
-    <link href="https://job-boards.greenhouse.io/grvty/jobs/4538647009"/>
-    <updated>2026-12-16T22:37:52Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Cambridge, Massachusetts, United States · Python · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:heartflowinc:6279609004</id>
-    <title>HeartFlow: Information Security Analyst Intern (Summer 2027)</title>
-    <link href="https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · San Francisco, California · Linux</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:heartflowinc:6282222004</id>
-    <title>HeartFlow: Software Development Intern (Reporting and Visualization), Summer 2027</title>
-    <link href="https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Francisco, California · C++, TypeScript, JavaScript, AWS, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:icapitalnetwork:8958678002</id>
-    <title>iCapital Network: Platform Infrastructure - Summer 2027 Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, New York, United States · $55/hr · AWS, Kubernetes, Terraform, Git · sponsorship: no-sponsorship · H-1B track record: ~11 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:pinterest:8443043</id>
-    <title>Pinterest: Software Engineer Intern, AI Enablement (USA) 🛂</title>
-    <link href="https://www.pinterestcareers.com/jobs/?gh_jid=8443043"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA, US; Seattle, WA, US · Python, Java, C++, TypeScript, JavaScript · sponsorship: no-sponsorship · H-1B track record: ~343 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:trace3:8460690</id>
-    <title>Trace3: Software Engineer Intern 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690"/>
-    <updated>2026-12-08T01:03:57Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Colorado Springs, CO · sponsorship: citizens-only</summary>
   </entry>
 </feed>

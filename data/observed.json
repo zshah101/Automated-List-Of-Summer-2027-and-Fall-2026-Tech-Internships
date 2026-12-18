@@ -1783,9 +1783,22 @@
     "Summer 2027": {
      "first_posted": "2026-12-18",
      "role_ids": [
-      "oracle:edix.fa.us2.oraclecloud.com:9061"
+      "oracle:edix.fa.us2.oraclecloud.com:9027",
+      "oracle:edix.fa.us2.oraclecloud.com:9035",
+      "oracle:edix.fa.us2.oraclecloud.com:9042",
+      "oracle:edix.fa.us2.oraclecloud.com:9043",
+      "oracle:edix.fa.us2.oraclecloud.com:9045",
+      "oracle:edix.fa.us2.oraclecloud.com:9061",
+      "oracle:edix.fa.us2.oraclecloud.com:9062",
+      "oracle:edix.fa.us2.oraclecloud.com:9063",
+      "oracle:edix.fa.us2.oraclecloud.com:9064",
+      "oracle:edix.fa.us2.oraclecloud.com:9065",
+      "oracle:edix.fa.us2.oraclecloud.com:9067",
+      "oracle:edix.fa.us2.oraclecloud.com:9068",
+      "oracle:edix.fa.us2.oraclecloud.com:9069",
+      "oracle:edix.fa.us2.oraclecloud.com:9079"
      ],
-     "count": 1
+     "count": 14
     }
    }
   },
@@ -7698,5 +7711,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T06:12:15Z"
+ "updated_at": "2026-12-18T12:52:34Z"
 }
