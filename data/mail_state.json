@@ -1,21 +1,8 @@
 {
-  "last_digest_at": "2026-12-17T03:03:18Z",
-  "last_digest_roles": 10,
+  "last_digest_at": "2026-12-18T06:13:09Z",
+  "last_digest_roles": 13,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "greenhouse:schonfeld:8180089",
-    "oracle:edbz.fa.us2.oraclecloud.com:25017705",
-    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:39978",
-    "smartrecruiters:Loram1:3743990015082845",
-    "workable:enfos-inc:CA15908E0A",
-    "workday:directsupply:/job/Milwaukee-WI/AI-Engineer-Intern_REQ-2026-2553",
-    "workday:jci:/job/Salem-Virginia-United-States-of-America/Software-Controls-Engineering-Grad-Intern_WD30278205-1",
-    "oracle:hdhl.fa.us6.oraclecloud.com:1007589",
-    "workable:twgai:263B34D737",
-    "workable:twgai:772CD136FF",
-    "workable:twgai:AC536E5EE2",
-    "amazon:amazon:10529525",
-    "ashby:skydio:ae4a6f7d-a240-4fa2-8c8e-04cc906e4ef9",
     "workday:drivetime:/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Data-Engineer-Intern--Summer-2027-_R16300",
     "workday:drivetime:/job/1720-W-Rio-Salado-Pkwy-Tempe-AZ-85281/Software-Engineer-Intern--Summer-2027-_R16294",
     "ashby:the-exploration-company:86270058-8eec-4692-b49d-97ce59fd54ac",
@@ -2002,13 +1989,26 @@
     "greenhouse:andurilindustries:5275839007",
     "greenhouse:keyfactorinccampusrecruiting:6290647004",
     "greenhouse:terrapowerllc:4557005009",
-    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732"
+    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42732",
+    "greenhouse:prophet:4765482005",
+    "oracle:edix.fa.us2.oraclecloud.com:9061",
+    "greenhouse:planetlabs:8458485",
+    "greenhouse:planetlabs:8458821",
+    "greenhouse:planetlabs:8496900",
+    "greenhouse:schonfeld:8498386",
+    "greenhouse:schonfeld:8498389",
+    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891",
+    "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42941",
+    "oracle:ibqbjb.fa.ocs.oraclecloud.com:156200",
+    "smartrecruiters:Intuitive:744000167742699",
+    "oracle:ibqbjb.fa.ocs.oraclecloud.com:159306",
+    "rippling:greenlancer:2881d279-dd39-48d8-a046-e970829c6bdc"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-17T03:03:18Z",
+      "at": "2026-12-18T06:13:09Z",
       "count": 255
     }
   ]
