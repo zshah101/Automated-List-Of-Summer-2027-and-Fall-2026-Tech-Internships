@@ -1223,6 +1223,18 @@
     }
    }
   },
+  "braze": {
+   "name": "Braze",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-18",
+     "role_ids": [
+      "greenhouse:braze:8494675"
+     ],
+     "count": 1
+    }
+   }
+  },
   "brevan howard": {
    "name": "Brevan Howard",
    "cycles": {
@@ -2887,9 +2899,11 @@
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260839",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:260943",
       "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261197",
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261245"
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261245",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
+      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496"
      ],
-     "count": 8
+     "count": 10
     }
    }
   },
@@ -2913,9 +2927,10 @@
      "role_ids": [
       "greenhouse:gofundme:8380406",
       "greenhouse:gofundme:8380488",
+      "greenhouse:gofundme:8380612",
       "greenhouse:gofundme:8438752"
      ],
-     "count": 3
+     "count": 4
     }
    }
   },
@@ -7153,6 +7168,7 @@
     "Summer 2027": {
      "first_posted": "2026-09-18",
      "role_ids": [
+      "smartrecruiters:Veolia:744000167701749",
       "smartrecruiters:VeoliaEnvironnementSA:744000150460339",
       "smartrecruiters:VeoliaEnvironnementSA:744000160896184",
       "smartrecruiters:VeoliaEnvironnementSA:744000162593839",
@@ -7160,7 +7176,7 @@
       "smartrecruiters:VeoliaEnvironnementSA:744000165163229",
       "smartrecruiters:VeoliaEnvironnementSA:744000165849499"
      ],
-     "count": 6
+     "count": 7
     }
    }
   },
@@ -7711,5 +7727,5 @@
    }
   }
  },
- "updated_at": "2026-12-18T12:52:34Z"
+ "updated_at": "2026-12-18T18:10:42Z"
 }
