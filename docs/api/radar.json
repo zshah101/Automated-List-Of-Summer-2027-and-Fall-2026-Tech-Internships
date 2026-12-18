@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-18T00:46:24Z",
- "data_as_of": "2026-12-18T00:46:24Z",
- "rendered_at": "2026-12-18T00:46:24Z",
+ "generated_at": "2026-12-18T06:12:15Z",
+ "data_as_of": "2026-12-18T06:12:15Z",
+ "rendered_at": "2026-12-18T06:12:15Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -1783,7 +1783,7 @@
    "expected": "2026-09-04",
    "days_until": -105,
    "status": "open",
-   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4735665005",
    "note": "posts roles year-round",
    "provenance": {
     "type": "engine-observed",
@@ -4677,6 +4677,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-12"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -35,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {
@@ -10715,25 +10734,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
-   }
-  },
-  {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -35,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
    }
   },
   {

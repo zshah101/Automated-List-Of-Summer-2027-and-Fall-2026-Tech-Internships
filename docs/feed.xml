@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-18T00:46:24Z</updated>
+  <updated>2026-12-18T06:12:15Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
-    <title>Corsair: Data Scientist Intern</title>
-    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
-    <updated>2026-12-18T00:46:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:prophet:4765482005</id>
     <title>Prophet: Software Engineer Intern — AI Foundry &amp; Digital Growth</title>
@@ -22,6 +14,14 @@
     <updated>2026-12-18T00:46:24Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · New York · Python, TypeScript, SQL, LLMs, React</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9061</id>
+    <title>Corsair: Data Scientist Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9061"/>
+    <updated>2026-12-18T00:46:24Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL, Pandas, AWS, Azure</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:planetlabs:8458485</id>
