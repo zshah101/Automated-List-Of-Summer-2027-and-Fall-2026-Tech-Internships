@@ -1,18 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496",
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
-      "greenhouse:braze:8494675",
-      "greenhouse:gofundme:8380612",
-      "smartrecruiters:Veolia:744000167701749"
-    ],
-    "telegram": [
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261496",
-      "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com:261488",
-      "greenhouse:braze:8494675",
-      "greenhouse:gofundme:8380612",
-      "smartrecruiters:Veolia:744000167701749"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
