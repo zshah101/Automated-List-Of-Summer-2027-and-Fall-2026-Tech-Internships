@@ -1,34 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "oracle:edix.fa.us2.oraclecloud.com:9069",
-      "oracle:edix.fa.us2.oraclecloud.com:9068",
-      "oracle:edix.fa.us2.oraclecloud.com:9045",
-      "oracle:edix.fa.us2.oraclecloud.com:9062",
-      "oracle:edix.fa.us2.oraclecloud.com:9063",
-      "oracle:edix.fa.us2.oraclecloud.com:9079",
-      "oracle:edix.fa.us2.oraclecloud.com:9043",
-      "oracle:edix.fa.us2.oraclecloud.com:9027",
-      "oracle:edix.fa.us2.oraclecloud.com:9035",
-      "oracle:edix.fa.us2.oraclecloud.com:9064",
-      "oracle:edix.fa.us2.oraclecloud.com:9065",
-      "oracle:edix.fa.us2.oraclecloud.com:9042",
-      "oracle:edix.fa.us2.oraclecloud.com:9067"
-    ],
-    "telegram": [
-      "oracle:edix.fa.us2.oraclecloud.com:9069",
-      "oracle:edix.fa.us2.oraclecloud.com:9068",
-      "oracle:edix.fa.us2.oraclecloud.com:9045",
-      "oracle:edix.fa.us2.oraclecloud.com:9062",
-      "oracle:edix.fa.us2.oraclecloud.com:9063",
-      "oracle:edix.fa.us2.oraclecloud.com:9079",
-      "oracle:edix.fa.us2.oraclecloud.com:9043",
-      "oracle:edix.fa.us2.oraclecloud.com:9027",
-      "oracle:edix.fa.us2.oraclecloud.com:9035",
-      "oracle:edix.fa.us2.oraclecloud.com:9064",
-      "oracle:edix.fa.us2.oraclecloud.com:9065",
-      "oracle:edix.fa.us2.oraclecloud.com:9042",
-      "oracle:edix.fa.us2.oraclecloud.com:9067"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
