@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T13:27:26Z",
- "data_as_of": "2026-12-19T13:27:26Z",
- "rendered_at": "2026-12-19T13:27:26Z",
+ "generated_at": "2026-12-19T18:11:36Z",
+ "data_as_of": "2026-12-19T18:11:36Z",
+ "rendered_at": "2026-12-19T18:11:36Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -2495,25 +2495,6 @@
    }
   },
   {
-   "company": "SingleStore",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-14",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-14",
-   "days_until": -96,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-14"
-   }
-  },
-  {
    "company": "Workshop",
    "last_cycle_posted": "",
    "posted_on": "2026-09-14",
@@ -3977,6 +3958,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -54,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "onsemi",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4696,6 +4696,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-12"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -36,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {
@@ -9047,6 +9066,25 @@
    }
   },
   {
+   "company": "SingleStore",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-14",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-14",
+   "days_until": -96,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-14"
+   }
+  },
+  {
    "company": "CAI",
    "last_cycle_posted": "",
    "posted_on": "2026-09-15",
@@ -10320,25 +10358,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -54,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10716,25 +10735,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
-   }
-  },
-  {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -36,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
    }
   },
   {

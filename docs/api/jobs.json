@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T13:27:26Z",
- "data_as_of": "2026-12-19T13:27:26Z",
- "rendered_at": "2026-12-19T13:27:26Z",
+ "generated_at": "2026-12-19T18:11:36Z",
+ "data_as_of": "2026-12-19T18:11:36Z",
+ "rendered_at": "2026-12-19T18:11:36Z",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1161,
+ "count": 1162,
  "jobs": [
   {
    "id": "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
@@ -5664,6 +5664,30 @@
    ],
    "source": "amazon",
    "h1b_approvals": 23139,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:iconiqhandshake:8386455",
+   "company": "ICONIQ Capital",
+   "title": "2027 AI Engineering Intern",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "posted_at": "2026-11-13T15:23:39-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-11-30T16:10:53Z",
+   "sponsorship": "no-sponsorship",
+   "salary": "$50/hr",
+   "skills": [
+    "Python",
+    "LLMs"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 14,
    "program": "Internship",
    "remote": false
   },
@@ -12554,6 +12578,36 @@
    "remote": false
   },
   {
+   "id": "greenhouse:hivefinancialsystems:5274887007",
+   "company": "Hive Financial Systems",
+   "title": "Software Internship-2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Atlanta, Georgia",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "posted_at": "2026-10-26T10:48:00-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-10-26T15:25:10Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "C#",
+    "TypeScript",
+    "JavaScript",
+    "SQL",
+    "GraphQL",
+    "Azure",
+    "Kubernetes"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "workday:ptc:/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943",
    "company": "PTC",
    "title": "Onshape Software Engineer Intern (Summer 2027)",
@@ -15905,6 +15959,30 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:wehrtyou:8257369",
+   "company": "Hudson River Trading",
+   "title": "Data Scientist Intern - 2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "London, United Kingdom; New York, NY, United States",
+   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
+   "posted_at": "2026-10-05T17:26:10-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-10-05T23:29:15Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Pandas"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 29,
    "program": "Internship",
    "remote": false
   },
@@ -20312,32 +20390,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:singlestore:8205514",
-   "company": "SingleStore",
-   "title": "Software Engineer Intern- Helios- 2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "United States",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205514",
-   "posted_at": "2026-09-15T17:49:19-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-09-15T22:29:22Z",
-   "sponsorship": "offers",
-   "salary": null,
-   "skills": [
-    "Go",
-    "TypeScript",
-    "JavaScript",
-    "SQL"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 16,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "oracle:hdhl.fa.us6.oraclecloud.com:1007774",
    "company": "Stantec",
    "title": "Transportation Engineering Intern - Infrastructure (Summer 2027)",
@@ -20749,32 +20801,6 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": 39,
-   "program": "Internship",
-   "remote": false
-  },
-  {
-   "id": "greenhouse:singlestore:8154399",
-   "company": "SingleStore",
-   "title": "Software Engineer Intern- Engine-2027",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Software",
-   "location": "United States",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
-   "posted_at": "2026-09-14T14:21:07-04:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-09-14T21:08:51Z",
-   "sponsorship": "offers",
-   "salary": null,
-   "skills": [
-    "Go",
-    "TypeScript",
-    "JavaScript",
-    "SQL"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 16,
    "program": "Internship",
    "remote": false
   },
