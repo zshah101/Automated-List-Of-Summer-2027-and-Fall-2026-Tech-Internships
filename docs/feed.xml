@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-19T01:32:42Z</updated>
+  <updated>2026-12-19T07:14:50Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
@@ -195,17 +195,17 @@
     <id>urn:intern-engine:greenhouse:schonfeld:8498386</id>
     <title>Schonfeld: 2027 Quantitative Research Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498386"/>
-    <updated>2026-12-17T21:03:28Z</updated>
+    <updated>2026-12-19T06:55:43Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States</summary>
+    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:schonfeld:8498389</id>
     <title>Schonfeld: 2027 Software Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498389"/>
-    <updated>2026-12-17T21:03:28Z</updated>
+    <updated>2026-12-19T06:55:43Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL</summary>
+    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
@@ -691,9 +691,9 @@
     <id>urn:intern-engine:greenhouse:waymo:8465430</id>
     <title>Waymo: 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation</title>
     <link href="https://careers.withwaymo.com/jobs?gh_jid=8465430"/>
-    <updated>2026-12-09T23:40:04Z</updated>
+    <updated>2026-12-19T07:14:50Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · H-1B track record: ~284 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Mountain View, California, United States · Python, C++, LLMs · status: closed · H-1B track record: ~284 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:BoschGroup:744000166268159</id>
