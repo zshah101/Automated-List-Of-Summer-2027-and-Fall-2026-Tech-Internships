@@ -5,16 +5,8 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-18T22:12:09Z</updated>
+  <updated>2026-12-19T01:32:42Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
-  <entry>
-    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
-    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
-    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
-    <updated>2026-12-18T22:12:09Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
-  </entry>
   <entry>
     <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
     <title>Kira: AI Research Engineering Intern (Summer '27)</title>
@@ -38,6 +30,14 @@
     <updated>2026-12-18T22:12:09Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Durham, NC (Hybrid); Emeryville, CA (Hybrid) · Python, PyTorch, TensorFlow, scikit-learn, Pandas · sponsorship: citizens-only · H-1B track record: ~11 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:evolv-technology:164E81E772</id>
+    <title>Evolve Technology: Front-End Software Engineering Intern (Summer 27')</title>
+    <link href="https://apply.workable.com/evolv-technology/j/164E81E772/"/>
+    <updated>2026-12-18T22:12:09Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Waltham, Massachusetts, United States · $20–$27/hr · TypeScript, React, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:braze:8494675</id>
@@ -85,7 +85,15 @@
     <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027"/>
     <updated>2026-12-18T12:52:34Z</updated>
     <category term="Summer 2027"/>
-    <summary>2 openings · Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9035</id>
+    <title>Corsair: FP&amp;A Data Scientist Intern</title>
+    <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9035"/>
+    <updated>2026-12-19T01:32:41Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9042</id>
@@ -798,13 +806,5 @@
     <updated>2026-12-10T11:51:23Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8460760</id>
-    <title>Smartsheet: Software Engineering Internship - vsActual</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
