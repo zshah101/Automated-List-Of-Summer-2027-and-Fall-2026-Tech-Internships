@@ -5130,6 +5130,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "BTIG",
+    "slug": "btig27",
+    "ats": "greenhouse"
+  },
+  {
     "name": "Bugcrowd",
     "slug": "bugcrowd",
     "ats": "greenhouse"
@@ -5162,6 +5167,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "ext_career"
+  },
+  {
+    "name": "Burford Capital",
+    "slug": "burford-capital",
+    "ats": "workable"
   },
   {
     "name": "Burlington Stores",
@@ -11551,6 +11561,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "FLO EV Charging",
+    "slug": "flo-addenergie",
+    "ats": "workable"
+  },
+  {
     "name": "Flock Safety",
     "slug": "flock",
     "ats": "ashby"
@@ -12021,6 +12036,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Freetrade",
+    "slug": "freetrade",
+    "ats": "ashby"
+  },
+  {
     "name": "Fresenius Kabi",
     "slug": "freseniusglobal",
     "ats": "workday",
@@ -12233,6 +12253,13 @@
     "name": "Galaxy",
     "slug": "galaxydigitalservices",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Galderma",
+    "slug": "galderma",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "External"
   },
   {
     "name": "Galileo",
@@ -13745,6 +13772,11 @@
     "site": "CX_6005"
   },
   {
+    "name": "Hedge Specialty",
+    "slug": "hedge",
+    "ats": "ashby"
+  },
+  {
     "name": "Hedra",
     "slug": "hedra",
     "ats": "ashby"
@@ -14194,6 +14226,11 @@
     "name": "Horizon Industries",
     "slug": "horizonindustrieslimited",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Horizon Intelligence Labs",
+    "slug": "horizon-intelligence-labs",
+    "ats": "ashby"
   },
   {
     "name": "Horizon media",
@@ -23720,6 +23757,13 @@
     "site": "pgi"
   },
   {
+    "name": "Puma",
+    "slug": "puma",
+    "ats": "workday",
+    "wd": "wd502",
+    "site": "jobs_at_puma"
+  },
+  {
     "name": "Pure",
     "slug": "pureapp",
     "ats": "ashby"
@@ -24406,6 +24450,11 @@
     "name": "Redwood Materials",
     "slug": "redwoodmaterials",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Redwood Research",
+    "slug": "redwoodresearch",
+    "ats": "ashby"
   },
   {
     "name": "Reevo",
@@ -25203,6 +25252,13 @@
     "name": "RosaicLabs",
     "slug": "rosaiclabs",
     "ats": "lever"
+  },
+  {
+    "name": "Rosendin",
+    "slug": "rosendin",
+    "ats": "workday",
+    "wd": "wd1",
+    "site": "Careers"
   },
   {
     "name": "Roswell Park Comprehensive Cancer Center",
@@ -26406,6 +26462,13 @@
     "name": "Side",
     "slug": "sideinc",
     "ats": "lever"
+  },
+  {
+    "name": "SIDEARM Sports",
+    "slug": "learfield",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "SIDEARM"
   },
   {
     "name": "Sidley Austin",
@@ -29761,6 +29824,13 @@
     "name": "TradingHub",
     "slug": "tradinghub",
     "ats": "ashby"
+  },
+  {
+    "name": "Trafigura",
+    "slug": "trafigura",
+    "ats": "workday",
+    "wd": "wd3",
+    "site": "TrafiguraCareerSite"
   },
   {
     "name": "Trainline",
