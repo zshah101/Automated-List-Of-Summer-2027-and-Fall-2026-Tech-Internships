@@ -6,11 +6,11 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/ci.yml?branch=main&label=tests&style=flat-square&color=3fb950)](https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/actions/workflows/ci.yml)&nbsp;[![Open roles](https://img.shields.io/badge/dynamic/json?label=open%20roles&query=open_total&url=https%3A%2F%2Fzshah101.github.io%2FAutomated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships%2Fapi%2Fstats.json&color=2f81f7&style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)&nbsp;![Updates](https://img.shields.io/badge/updates-every%2030%20min-3fb950?style=flat-square)&nbsp;[![RSS](https://img.shields.io/badge/RSS-subscribe-e67e22?style=flat-square)](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)
 
-### 1162 open roles (520 listed below) · 62 new this week
+### 1164 open roles (520 listed below) · 62 new this week
 
-5,380 employers tracked · data as of Dec 19, 2026 at 18:11 UTC
+5,380 employers tracked · data as of Dec 19, 2026 at 21:30 UTC
 
-_969 have a cycle the employer stated · 193 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
+_971 have a cycle the employer stated · 193 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
 **[🖥️ Live dashboard](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/)** · **[📡 RSS](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml)** · **[⚙️ JSON API](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/api/jobs.json)** · **[✉️ Email alerts](https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/#subscribe)**
 
@@ -100,12 +100,12 @@ If it helps you, a star means a lot and tells me to keep going.
 | Corsair | Jr. Front-End Developer Intern 🆕 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA, United States | TypeScript, JavaScript, React, Next.js | Dec 18, 2026 |
 | Corsair | AI Innovation Intern 🆕 | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 |
 | Veolia | Manufactur​ing Software Engineer Intern 🛂 🆕 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) | Boulder, CO, United States | Python, Java, C#, SQL | Dec 17, 2026 |
-| Planet | Intern, Geometric Software Engineer 🆕 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA | Python, LLMs, AWS, GCP | Dec 17, 2026 |
-| Planet | Intern, Edge AI 🆕 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA | Python, LLMs, Computer Vision, Git | Dec 17, 2026 |
-| Planet | Intern, Radiometry Software Engineering - Calibration & Validation 🆕 | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA | Python, Rust, Pandas, LLMs | Dec 17, 2026 |
-| Schonfeld | 2027 Quantitative Research Intern 🆕 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, Connecticut, United States | No skills listed | Dec 17, 2026 |
-| Schonfeld | 2027 Software Engineering Intern 🆕 | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | Greenwich, Connecticut, United States | C#, SQL | Dec 17, 2026 |
-| Nokia | Bell Labs AI-RAN Systems Intern 🆕 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) | United States | Python, C++, Bash, MATLAB | Dec 17, 2026 |
+| Planet | Intern, Geometric Software Engineer | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA | Python, LLMs, AWS, GCP | Dec 17, 2026 |
+| Planet | Intern, Edge AI | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA | Python, LLMs, Computer Vision, Git | Dec 17, 2026 |
+| Planet | Intern, Radiometry Software Engineering - Calibration & Validation | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA | Python, Rust, Pandas, LLMs | Dec 17, 2026 |
+| Schonfeld | 2027 Quantitative Research Intern | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | Greenwich, Connecticut, United States | No skills listed | Dec 17, 2026 |
+| Schonfeld | 2027 Software Engineering Intern | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | Greenwich, Connecticut, United States | C#, SQL | Dec 17, 2026 |
+| Nokia | Bell Labs AI-RAN Systems Intern | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891) | United States | Python, C++, Bash, MATLAB | Dec 17, 2026 |
 | Handshake | Software Engineer Intern | [Apply](https://jobs.ashbyhq.com/handshake/6741d7db-47e5-4ccf-835c-0abb2d03d774) | San Francisco, CA | Python, TypeScript, JavaScript, Ruby | Dec 17, 2026 |
 | Amazon ✓ | NLP Engineer Intern - Summer 2027, Artificial General Intelligence | [Apply](https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence) | Boston, Massachuse​tts, USA | Python, PyTorch, TensorFlow, scikit-learn | Dec 16, 2026 |
 | Anduril | 2027 Software Engineer Intern - Connected Warfare | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | Washington +2 more | Python, Java, C++, Rust | Dec 16, 2026 |
@@ -438,9 +438,9 @@ These postings never name a cycle — not in the title, not in the posting text 
 | Ambiq | MCU Software Security Summer Intern 🛂 🆕 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | Austin, Texas, United States | Python | Dec 18, 2026 |
 | Evolve Technology | Front-End Software Engineering Intern (Summer 27') 🆕 | [Apply](https://apply.workable.com/evolv-technology/j/164E81E772/) | Waltham, Massachuse​tts, United States | TypeScript, React, Git | Dec 18, 2026 |
 | Prophet | Software Engineer Intern — AI Foundry & Digital Growth 🆕 | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4765482005) | New York | Python, TypeScript, SQL, LLMs | Dec 17, 2026 |
-| Nokia | Bell Labs Applied AI/ML Research Solutions Intern 🆕 | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) | United States | Python, PyTorch | Dec 17, 2026 |
-| Honeywell | Cybersecur​ity Data Engineering & AI/Analytics Intern 🇺🇸 🆕 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200) | Charlotte, NC, United States | Python, SQL, LLMs, Azure | Dec 17, 2026 |
-| Intuitive Surgical ✓ | Software Engineering Intern 🆕 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | Sunnyvale, CA, United States | Python, C++, Kubernetes, Docker | Dec 17, 2026 |
+| Nokia | Bell Labs Applied AI/ML Research Solutions Intern | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42941) | United States | Python, PyTorch | Dec 17, 2026 |
+| Honeywell | Cybersecur​ity Data Engineering & AI/Analytics Intern 🇺🇸 | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/156200) | Charlotte, NC, United States | Python, SQL, LLMs, Azure | Dec 17, 2026 |
+| Intuitive Surgical ✓ | Software Engineering Intern | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000167742699) | Sunnyvale, CA, United States | Python, C++, Kubernetes, Docker | Dec 17, 2026 |
 | Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306) | Atlanta, GA, United States | Python, Java, C++ | Dec 17, 2026 |
 | TerraPower | AI Developer Intern | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | Bellevue, WA | Python, LLMs, React, Azure | Dec 16, 2026 |
 | Nokia | Bell Labs Machine Learning & AI Intern | [Apply](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732) | United States | No skills listed | Dec 16, 2026 |
@@ -633,8 +633,6 @@ _Why each one left is in the last column, because the two reasons carry differen
 
 | Company | Role | Cycle | Closed | Why |
 |---|---|---|---|---|
-| SingleStore | Software Engineer Intern- Engine-2027 | Summer 2027 | 2026-12-19 | out of scope |
-| SingleStore | Software Engineer Intern- Helios- 2027 | Summer 2027 | 2026-12-19 | out of scope |
 | Waymo | 2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation | Summer 2027 | 2026-12-19 | gone from feed |
 | Sonatype | Software Engineer Intern - 2027 Summer | Summer 2027 | 2026-12-19 | gone from feed |
 | Ralliant | Software Design Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-19 | gone from feed |
@@ -673,6 +671,8 @@ _Why each one left is in the last column, because the two reasons carry differen
 | Intuitive Surgical | AI/ML Engineer Intern | Summer 2027 | 2026-12-16 | gone from feed |
 | ENFOS | Software Engineer Intern (Summer 2027) | Summer 2027 | 2026-12-16 | gone from feed |
 | Qube Research & Technologies | 2027 Internship – Security Engineer | Summer 2027 | 2026-12-16 | out of scope |
+| AbbVie | 2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern | Summer 2027 | 2026-12-16 | out of scope |
+| Intuitive Surgical | AI/ML Engineer Intern | Summer 2027 | 2026-12-15 | gone from feed |
 
 </details>
 
@@ -691,7 +691,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,181 of 5,746 registered boards returned successfully across 12 ATS platforms (56% of boards attempted, 55% of the full registry) · completed in 1145.1s · 78 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,208 of 5,746 registered boards returned successfully across 12 ATS platforms (60% of boards attempted, 55% of the full registry) · completed in 1152.4s · 79 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 

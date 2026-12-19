@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T18:11:36Z",
- "data_as_of": "2026-12-19T18:11:36Z",
- "rendered_at": "2026-12-19T18:11:36Z",
+ "generated_at": "2026-12-19T21:30:49Z",
+ "data_as_of": "2026-12-19T21:30:49Z",
+ "rendered_at": "2026-12-19T21:30:49Z",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1162,
+ "count": 1164,
  "jobs": [
   {
    "id": "ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e",
@@ -20390,6 +20390,32 @@
    "remote": false
   },
   {
+   "id": "greenhouse:singlestore:8205514",
+   "company": "SingleStore",
+   "title": "Software Engineer Intern- Helios- 2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Software",
+   "location": "United States",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8205514",
+   "posted_at": "2026-09-15T17:49:19-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-09-15T22:29:22Z",
+   "sponsorship": "offers",
+   "salary": null,
+   "skills": [
+    "Go",
+    "TypeScript",
+    "JavaScript",
+    "SQL"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 16,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "oracle:hdhl.fa.us6.oraclecloud.com:1007774",
    "company": "Stantec",
    "title": "Transportation Engineering Intern - Infrastructure (Summer 2027)",
@@ -20801,6 +20827,32 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": 39,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:singlestore:8154399",
+   "company": "SingleStore",
+   "title": "Software Engineer Intern- Engine-2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Software",
+   "location": "United States",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/8154399",
+   "posted_at": "2026-09-14T14:21:07-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-09-14T21:08:51Z",
+   "sponsorship": "offers",
+   "salary": null,
+   "skills": [
+    "Go",
+    "TypeScript",
+    "JavaScript",
+    "SQL"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 16,
    "program": "Internship",
    "remote": false
   },
