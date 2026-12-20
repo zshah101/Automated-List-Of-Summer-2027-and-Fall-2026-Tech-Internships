@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "greenhouse:thenewyorktimes:4765079005"
+    ],
+    "telegram": [
+      "greenhouse:thenewyorktimes:4765079005"
+    ]
   }
 }

@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-20T00:14:37Z</updated>
+  <updated>2026-12-20T05:08:03Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:greenhouse:thenewyorktimes:4765079005</id>
+    <title>The New York Times: Cybersecurity Intern</title>
+    <link href="https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005"/>
+    <updated>2026-12-20T05:08:03Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · New York, NY · LLMs · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e</id>
     <title>Exowatt: Physical Systems &amp; AI Spring Intern (Austin)</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-08T23:46:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Addison, TX; Montpelier, VT · Python, SQL, PyTorch, TensorFlow, scikit-learn · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8443526</id>
-    <title>Smartsheet: Software Engineering Internship - Table Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526"/>
-    <updated>2026-12-18T00:46:24Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
