@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-20T20:16:32Z",
- "data_as_of": "2026-12-20T20:16:32Z",
- "rendered_at": "2026-12-20T20:16:32Z",
+ "generated_at": "2026-12-20T23:45:13Z",
+ "data_as_of": "2026-12-20T23:45:13Z",
+ "rendered_at": "2026-12-20T23:45:13Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -136,25 +136,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-10"
-   }
-  },
-  {
-   "company": "Voloridge",
-   "last_cycle_posted": "",
-   "posted_on": "2026-06-11",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-06-11",
-   "days_until": -192,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-06-11"
    }
   },
   {
@@ -4699,25 +4680,6 @@
    }
   },
   {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -37,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
-   }
-  },
-  {
    "company": "Reliable Robotics",
    "last_cycle_posted": "",
    "posted_on": "2026-11-13",
@@ -7372,6 +7334,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-01"
+   }
+  },
+  {
+   "company": "Voloridge",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-11",
+   "days_until": -192,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-06-11"
    }
   },
   {
@@ -10735,6 +10716,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -37,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {

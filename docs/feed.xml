@@ -5,8 +5,16 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-20T20:16:32Z</updated>
+  <updated>2026-12-20T23:45:13Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017553036</id>
+    <title>AbbVie: 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate)</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017553036"/>
+    <updated>2026-12-20T23:45:13Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, Java, TypeScript, JavaScript, SQL · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:thenewyorktimes:4765079005</id>
     <title>The New York Times: Cybersecurity Intern</title>
@@ -798,13 +806,5 @@
     <updated>2026-12-16T14:32:05Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · New York, NY or San Francisco, CA · TypeScript, SQL, React · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:nationallifeinsurancecompany:4489020009</id>
-    <title>National Life: Data Science Intern – Summer 2027 🛂</title>
-    <link href="https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Addison, TX; Montpelier, VT · Python, SQL, PyTorch, TensorFlow, scikit-learn · sponsorship: no-sponsorship</summary>
   </entry>
 </feed>
