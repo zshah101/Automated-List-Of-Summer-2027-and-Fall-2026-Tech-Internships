@@ -1,9 +1,8 @@
 {
-  "last_digest_at": "2026-12-19T07:15:45Z",
-  "last_digest_roles": 21,
+  "last_digest_at": "2026-12-20T11:03:16Z",
+  "last_digest_roles": 1,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "greenhouse:waymo:8174099",
     "lever:dynamiccatholic:603f082e-07c8-4b1c-ac09-8963c51229ad",
     "lever:dynamiccatholic:e94fa581-892c-4958-9515-0221f862ce57",
     "smartrecruiters:Winsupply1:3743990015046116",
@@ -2002,13 +2001,14 @@
     "oracle:edix.fa.us2.oraclecloud.com:9064",
     "oracle:edix.fa.us2.oraclecloud.com:9065",
     "oracle:edix.fa.us2.oraclecloud.com:9067",
-    "oracle:edix.fa.us2.oraclecloud.com:9069"
+    "oracle:edix.fa.us2.oraclecloud.com:9069",
+    "greenhouse:thenewyorktimes:4765079005"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-19T07:15:45Z",
+      "at": "2026-12-20T11:03:16Z",
       "count": 255
     }
   ]
