@@ -8,7 +8,7 @@
 
 ### 1154 open roles (513 listed below) · 63 new this week
 
-5,381 employers tracked · data as of Dec 20, 2026 at 16:23 UTC
+5,381 employers tracked · data as of Dec 20, 2026 at 20:16 UTC
 
 _969 have a cycle the employer stated · 185 are recent postings whose cycle isn't stated (listed separately, never mixed in)._
 
@@ -92,14 +92,14 @@ If it helps you, a star means a lot and tells me to keep going.
 |---|---|---|---|---|---|
 | Kira | AI Research Engineering Intern (Summer '27) 🆕 | [Apply](https://jobs.ashbyhq.com/kira/d2bdaa5d-e8b1-4605-b23c-e34019611e5e) | New York | Python, SQL, LLMs | Dec 18, 2026 |
 | Tanium ✓ | AI Data Scientist Intern - Summer 2027 🇺🇸 🆕 | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) | Durham +3 more | Python, PyTorch, TensorFlow, scikit-learn | Dec 18, 2026 |
-| Braze ✓ | Application Security Intern 🆕 | [Apply](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City | Python, Java, TypeScript, JavaScript | Dec 18, 2026 |
-| GoFundMe ✓ | Infrastruc​ture Security Intern (2027) 🆕 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380612) | San Francisco, CA | Python, AWS, GCP, Azure | Dec 18, 2026 |
-| GM financial | Intern - Data Engineer 🆕 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX, United States | Python, Java, C++, Git | Dec 18, 2026 |
-| GM financial | Intern - Software Development Engineer 🆕 | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) | Irving, TX, United States | No skills listed | Dec 18, 2026 |
+| Braze ✓ | Application Security Intern | [Apply](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City | Python, Java, TypeScript, JavaScript | Dec 18, 2026 |
+| GoFundMe ✓ | Infrastruc​ture Security Intern (2027) | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380612) | San Francisco, CA | Python, AWS, GCP, Azure | Dec 18, 2026 |
+| GM financial | Intern - Data Engineer | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261488) | Fort Worth, TX, United States | Python, Java, C++, Git | Dec 18, 2026 |
+| GM financial | Intern - Software Development Engineer | [Apply](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496) | Irving, TX, United States | No skills listed | Dec 18, 2026 |
 | Corsair | FP&A Data Scientist Intern | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9027) | Milpitas, CA, United States | Python, SQL | Dec 18, 2026 |
 | Corsair | Jr. Front-End Developer Intern | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042) | Milpitas, CA, United States | TypeScript, JavaScript, React, Next.js | Dec 18, 2026 |
 | Corsair | AI Innovation Intern | [Apply](https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043) | Milpitas, CA, United States | Python, JavaScript, SQL | Dec 18, 2026 |
-| Veolia | Manufactur​ing Software Engineer Intern 🛂 🆕 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) | Boulder, CO, United States | Python, Java, C#, SQL | Dec 17, 2026 |
+| Veolia | Manufactur​ing Software Engineer Intern 🛂 | [Apply](https://jobs.smartrecruiters.com/Veolia/744000167701749) | Boulder, CO, United States | Python, Java, C#, SQL | Dec 17, 2026 |
 | Planet | Intern, Geometric Software Engineer | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | San Francisco, CA | Python, LLMs, AWS, GCP | Dec 17, 2026 |
 | Planet | Intern, Edge AI | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | San Francisco, CA | Python, LLMs, Computer Vision, Git | Dec 17, 2026 |
 | Planet | Intern, Radiometry Software Engineering - Calibration & Validation | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | San Francisco, CA | Python, Rust, Pandas, LLMs | Dec 17, 2026 |
@@ -684,7 +684,7 @@ Internships posted per week, from each role's real published date - redrawn auto
 
 A small Python engine reads public company hiring feeds directly, keeps the roles that match the scope above, de-duplicates across sources, records each role's published date once (so it never shifts), and regenerates this page through GitHub Actions. It polls every company concurrently (async) with retry/backoff and per-host rate limits. The full source is in this repo.
 
-_Engine (last run): 3,232 of 5,747 registered boards returned successfully across 12 ATS platforms (61% of boards attempted, 56% of the full registry) · completed in 1083.3s · 77 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
+_Engine (last run): 3,233 of 5,747 registered boards returned successfully across 12 ATS platforms (60% of boards attempted, 56% of the full registry) · completed in 976.1s · 79 board(s) returned a capped result set, so their roles were not eligible to be closed this run · employer or source-derived date on 99% of open roles._
 
 ## How this list is built
 
