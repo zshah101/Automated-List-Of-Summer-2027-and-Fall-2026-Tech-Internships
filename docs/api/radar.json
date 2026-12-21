@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-21T10:41:32Z",
- "data_as_of": "2026-12-21T10:41:32Z",
- "rendered_at": "2026-12-21T10:41:32Z",
+ "generated_at": "2026-12-21T20:15:49Z",
+ "data_as_of": "2026-12-21T20:15:49Z",
+ "rendered_at": "2026-12-21T20:15:50Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -136,25 +136,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-10"
-   }
-  },
-  {
-   "company": "Voloridge",
-   "last_cycle_posted": "",
-   "posted_on": "2026-06-11",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-06-11",
-   "days_until": -193,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-06-11"
    }
   },
   {
@@ -937,25 +918,6 @@
    }
   },
   {
-   "company": "Verkada",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -118,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
-   }
-  },
-  {
    "company": "Auto-Owners Insurance",
    "last_cycle_posted": "",
    "posted_on": "2026-08-26",
@@ -1651,25 +1613,6 @@
    "days_until": -109,
    "status": "open",
    "url": "https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-03"
-   }
-  },
-  {
-   "company": "The Exploration Company",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-03",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-03",
-   "days_until": -109,
-   "status": "open",
-   "url": "https://jobs.ashbyhq.com/the-exploration-company/86270058-8eec-4692-b49d-97ce59fd54ac",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -3977,25 +3920,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -56,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "onsemi",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4715,25 +4639,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-12"
-   }
-  },
-  {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -38,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
    }
   },
   {
@@ -7394,6 +7299,25 @@
    }
   },
   {
+   "company": "Voloridge",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-11",
+   "days_until": -193,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-06-11"
+   }
+  },
+  {
    "company": "Quantiq",
    "last_cycle_posted": "",
    "posted_on": "2026-06-17",
@@ -8097,6 +8021,25 @@
    }
   },
   {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -118,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
    "company": "Verisk",
    "last_cycle_posted": "",
    "posted_on": "2026-08-26",
@@ -8459,6 +8402,25 @@
   },
   {
    "company": "Skyward",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-03",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-03",
+   "days_until": -109,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-03"
+   }
+  },
+  {
+   "company": "The Exploration Company",
    "last_cycle_posted": "",
    "posted_on": "2026-09-03",
    "precision": "day",
@@ -10358,6 +10320,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -56,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10735,6 +10716,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -38,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {
