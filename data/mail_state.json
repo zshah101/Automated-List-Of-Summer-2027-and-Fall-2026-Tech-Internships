@@ -1,10 +1,8 @@
 {
-  "last_digest_at": "2026-12-20T11:03:16Z",
-  "last_digest_roles": 1,
+  "last_digest_at": "2026-12-21T20:16:44Z",
+  "last_digest_roles": 2,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "lever:dynamiccatholic:603f082e-07c8-4b1c-ac09-8963c51229ad",
-    "lever:dynamiccatholic:e94fa581-892c-4958-9515-0221f862ce57",
     "smartrecruiters:Winsupply1:3743990015046116",
     "workday:saabusa:/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1",
     "smartrecruiters:Eurofins:744000147214369",
@@ -2002,13 +2000,15 @@
     "oracle:edix.fa.us2.oraclecloud.com:9065",
     "oracle:edix.fa.us2.oraclecloud.com:9067",
     "oracle:edix.fa.us2.oraclecloud.com:9069",
-    "greenhouse:thenewyorktimes:4765079005"
+    "greenhouse:thenewyorktimes:4765079005",
+    "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
+    "smartrecruiters:AbbVie:3743990017553036"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-20T11:03:16Z",
+      "at": "2026-12-21T20:16:44Z",
       "count": 255
     }
   ]
