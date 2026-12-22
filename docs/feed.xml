@@ -5,8 +5,24 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-21T20:15:49Z</updated>
+  <updated>2026-12-22T02:23:35Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BEUMERGroup1:744000168308493</id>
+    <title>BEUMER Group: AI Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BEUMERGroup1/744000168308493"/>
+    <updated>2026-12-22T02:23:35Z</updated>
+    <category term="Winter 2027"/>
+    <summary>Winter 2027 · Data &amp; ML/AI · Somerset, New Jersey, United States · $25/hr · Python, SQL, LLMs, Azure, Kubernetes · status: closed</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:BoschGroup:744000168328399</id>
+    <title>Bosch: AI/ML: Foundation Models - Intern</title>
+    <link href="https://jobs.smartrecruiters.com/BoschGroup/744000168328399"/>
+    <updated>2026-12-22T02:23:35Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, Computer Vision · H-1B track record: ~188 approvals (FY2022–2023)</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb</id>
     <title>Centerfield: Software Engineer Intern (6-Month)</title>
@@ -139,9 +155,9 @@
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9043</id>
     <title>Corsair: AI Innovation Intern</title>
     <link href="https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043"/>
-    <updated>2026-12-18T12:52:34Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Milpitas, CA, United States · $30/hr · Python, JavaScript, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:edix.fa.us2.oraclecloud.com:9045</id>
@@ -323,9 +339,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
     <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
-    <updated>2026-12-17T03:02:33Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10631376</id>
@@ -411,9 +427,9 @@
     <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
     <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
     <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
-    <updated>2026-12-16T02:55:59Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
@@ -563,9 +579,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8477285</id>
     <title>Smartsheet: Software Engineering Internship - AI Experience Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285"/>
-    <updated>2026-12-11T22:11:47Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
@@ -643,9 +659,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
     <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
-    <updated>2026-12-11T05:01:56Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
@@ -715,9 +731,9 @@
     <id>urn:intern-engine:greenhouse:smartsheetjobads:8469895</id>
     <title>Smartsheet: Software Engineering Internship - Agent Engineering</title>
     <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895"/>
-    <updated>2026-12-09T23:40:04Z</updated>
+    <updated>2026-12-22T02:23:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs, Databricks · H-1B track record: ~70 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, TypeScript, SQL, LLMs, Databricks · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:waymo:8465430</id>
@@ -790,21 +806,5 @@
     <updated>2026-12-08T23:46:34Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, Java, TypeScript, SQL, LLMs</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290803007</id>
-    <title>Lucid Motors: Intern, AI Strategy and Governance, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, SQL, LLMs, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:lucidmotors:5290807007</id>
-    <title>Lucid Motors: Intern, AI Strategy and Value Realization, Summer 2027</title>
-    <link href="https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007"/>
-    <updated>2026-12-08T23:46:34Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Newark, CA · Python, LLMs</summary>
   </entry>
 </feed>
