@@ -1,16 +1,8 @@
 {
-  "last_digest_at": "2026-12-21T20:16:44Z",
-  "last_digest_roles": 2,
+  "last_digest_at": "2026-12-22T22:14:21Z",
+  "last_digest_roles": 8,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "smartrecruiters:Winsupply1:3743990015046116",
-    "workday:saabusa:/job/East-Syracuse-NY-Collamer/Software-Engineering-Co-Op--Summer-2027-_R-03237-1",
-    "smartrecruiters:Eurofins:744000147214369",
-    "smartrecruiters:InfiniteQuant:744000147161390",
-    "smartrecruiters:InfiniteQuant:744000147163879",
-    "workday:momentive:/job/US-NY-Niskayuna/Summer-2027-Intern---Enterprise-Reporting---Analytics---Data-Science_R9807-1",
-    "workday:momentive:/job/US-NY-Niskayuna/Summer-2027-Intern---Software-Development_R9756",
-    "lever:hermeus:5b08e2df-c9db-4831-aece-67d89e744796",
     "workday:mckesson:/job/USA-CO-Longmont/Software-Installation---IT-Support-Intern---Summer-2027_JR0152304",
     "workday:mckesson:/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152469",
     "workday:mckesson:/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742",
@@ -2002,13 +1994,21 @@
     "oracle:edix.fa.us2.oraclecloud.com:9069",
     "greenhouse:thenewyorktimes:4765079005",
     "ashby:centerfield:05e6e18c-e4d6-41a2-bd47-32fe984aa8fb",
-    "smartrecruiters:AbbVie:3743990017553036"
+    "smartrecruiters:AbbVie:3743990017553036",
+    "oracle:eppr.fa.us2.oraclecloud.com:207157",
+    "oracle:ewvl.fa.us8.oraclecloud.com:2274",
+    "greenhouse:echo:4552580009",
+    "lever:newwesterncorporate:541870bd-a966-4a49-84cb-b9302f2358b0",
+    "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
+    "smartrecruiters:BoschGroup:744000168532854",
+    "smartrecruiters:Intuitive:744000168572679",
+    "smartrecruiters:BoschGroup:744000168328399"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-21T20:16:44Z",
+      "at": "2026-12-22T22:14:21Z",
       "count": 255
     }
   ]
