@@ -1,14 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "greenhouse:cylndrstudios:8510153",
-      "greenhouse:engelhart:8267059",
-      "smartrecruiters:Veolia:744000168774989"
-    ],
-    "telegram": [
-      "greenhouse:cylndrstudios:8510153",
-      "greenhouse:engelhart:8267059",
-      "smartrecruiters:Veolia:744000168774989"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
