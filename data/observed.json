@@ -6769,6 +6769,18 @@
     }
    }
   },
+  "tapestry": {
+   "name": "Tapestry",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-22",
+     "role_ids": [
+      "greenhouse:tapestryenergy:8995772002"
+     ],
+     "count": 1
+    }
+   }
+  },
   "target": {
    "name": "Target",
    "cycles": {
@@ -7742,5 +7754,5 @@
    }
   }
  },
- "updated_at": "2026-12-22T22:13:26Z"
+ "updated_at": "2026-12-23T02:32:51Z"
 }
