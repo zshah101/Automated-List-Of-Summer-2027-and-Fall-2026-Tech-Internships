@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T09:22:54Z",
- "data_as_of": "2026-12-23T09:22:54Z",
- "rendered_at": "2026-12-23T09:22:54Z",
+ "generated_at": "2026-12-23T16:48:59Z",
+ "data_as_of": "2026-12-23T16:48:59Z",
+ "rendered_at": "2026-12-23T16:49:00Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -5231,6 +5231,25 @@
    }
   },
   {
+   "company": "CYLNDR Studios",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-22",
+   "days_until": -1,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-22"
+   }
+  },
+  {
    "company": "Tapestry",
    "last_cycle_posted": "",
    "posted_on": "2026-12-22",
@@ -5247,6 +5266,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-22"
+   }
+  },
+  {
+   "company": "Engelhart",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
    }
   },
   {
@@ -10928,5 +10966,5 @@
    }
   }
  ],
- "count": 575
+ "count": 577
 }

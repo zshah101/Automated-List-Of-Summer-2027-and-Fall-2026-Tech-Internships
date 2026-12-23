@@ -1953,6 +1953,18 @@
     }
    }
   },
+  "cylndr studios": {
+   "name": "CYLNDR Studios",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-22",
+     "role_ids": [
+      "greenhouse:cylndrstudios:8510153"
+     ],
+     "count": 1
+    }
+   }
+  },
   "dandy": {
    "name": "Dandy",
    "cycles": {
@@ -2275,6 +2287,18 @@
      "first_posted": "2026-09-04",
      "role_ids": [
       "workable:enfos-inc:CA15908E0A"
+     ],
+     "count": 1
+    }
+   }
+  },
+  "engelhart": {
+   "name": "Engelhart",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:engelhart:8267059"
      ],
      "count": 1
     }
@@ -7196,6 +7220,7 @@
      "first_posted": "2026-09-18",
      "role_ids": [
       "smartrecruiters:Veolia:744000167701749",
+      "smartrecruiters:Veolia:744000168774989",
       "smartrecruiters:VeoliaEnvironnementSA:744000150460339",
       "smartrecruiters:VeoliaEnvironnementSA:744000160896184",
       "smartrecruiters:VeoliaEnvironnementSA:744000162593839",
@@ -7203,7 +7228,7 @@
       "smartrecruiters:VeoliaEnvironnementSA:744000165163229",
       "smartrecruiters:VeoliaEnvironnementSA:744000165849499"
      ],
-     "count": 7
+     "count": 8
     }
    }
   },
@@ -7754,5 +7779,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T09:22:54Z"
+ "updated_at": "2026-12-23T16:48:59Z"
 }
