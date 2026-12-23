@@ -5052,6 +5052,18 @@
     }
    }
   },
+  "oceanx": {
+   "name": "OceanX",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "greenhouse:oceanx:6301295004"
+     ],
+     "count": 1
+    }
+   }
+  },
   "old mission": {
    "name": "Old Mission",
    "cycles": {
@@ -6110,9 +6122,11 @@
       "greenhouse:samsungresearchamericainternship:8969975002",
       "greenhouse:samsungresearchamericainternship:8971522002",
       "greenhouse:samsungresearchamericainternship:8971836002",
-      "greenhouse:samsungresearchamericainternship:8976875002"
+      "greenhouse:samsungresearchamericainternship:8976875002",
+      "greenhouse:samsungresearchamericainternship:8993554002",
+      "greenhouse:samsungresearchamericainternship:8994178002"
      ],
-     "count": 6
+     "count": 8
     }
    }
   },
@@ -7500,6 +7514,19 @@
     }
    }
   },
+  "wavestone": {
+   "name": "Wavestone",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-23",
+     "role_ids": [
+      "smartrecruiters:Wavestone1:744000168797987",
+      "smartrecruiters:Wavestone1:744000168801429"
+     ],
+     "count": 2
+    }
+   }
+  },
   "wavetronix": {
    "name": "Wavetronix",
    "cycles": {
@@ -7779,5 +7806,5 @@
    }
   }
  },
- "updated_at": "2026-12-23T16:48:59Z"
+ "updated_at": "2026-12-23T21:51:29Z"
 }

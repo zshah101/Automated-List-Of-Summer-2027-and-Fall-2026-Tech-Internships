@@ -1,6 +1,20 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "greenhouse:oceanx:6301295004",
+      "greenhouse:queracomputinginc:5519208008",
+      "greenhouse:samsungresearchamericainternship:8994178002",
+      "greenhouse:samsungresearchamericainternship:8993554002",
+      "smartrecruiters:Wavestone1:744000168801429",
+      "smartrecruiters:Wavestone1:744000168797987"
+    ],
+    "telegram": [
+      "greenhouse:oceanx:6301295004",
+      "greenhouse:queracomputinginc:5519208008",
+      "greenhouse:samsungresearchamericainternship:8994178002",
+      "greenhouse:samsungresearchamericainternship:8993554002",
+      "smartrecruiters:Wavestone1:744000168801429",
+      "smartrecruiters:Wavestone1:744000168797987"
+    ]
   }
 }

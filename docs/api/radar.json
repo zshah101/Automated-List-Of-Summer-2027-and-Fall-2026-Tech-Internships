@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-23T16:48:59Z",
- "data_as_of": "2026-12-23T16:48:59Z",
- "rendered_at": "2026-12-23T16:49:00Z",
+ "generated_at": "2026-12-23T21:51:29Z",
+ "data_as_of": "2026-12-23T21:51:29Z",
+ "rendered_at": "2026-12-23T21:51:29Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -5250,25 +5250,6 @@
    }
   },
   {
-   "company": "Tapestry",
-   "last_cycle_posted": "",
-   "posted_on": "2026-12-22",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-12-22",
-   "days_until": -1,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-12-22"
-   }
-  },
-  {
    "company": "Engelhart",
    "last_cycle_posted": "",
    "posted_on": "2026-12-23",
@@ -5280,6 +5261,44 @@
    "days_until": 0,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/engelhart/jobs/8267059",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
+   "company": "OceanX",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/oceanx/jobs/6301295004",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-23"
+   }
+  },
+  {
+   "company": "Wavestone",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-23",
+   "days_until": 0,
+   "status": "open",
+   "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168801429",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10964,7 +10983,26 @@
     "cycle": "Summer 2027",
     "observed_on": "2026-12-08"
    }
+  },
+  {
+   "company": "Tapestry",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-22",
+   "days_until": -1,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-22"
+   }
   }
  ],
- "count": 577
+ "count": 579
 }
