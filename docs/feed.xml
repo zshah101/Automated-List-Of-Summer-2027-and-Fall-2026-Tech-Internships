@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-23T21:51:29Z</updated>
+  <updated>2026-12-24T02:10:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000168821019</id>
+    <title>Intuitive Surgical: AI Research Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000168821019"/>
+    <updated>2026-12-24T02:10:48Z</updated>
+    <category term="Winter 2026"/>
+    <summary>Winter 2026 · Data &amp; ML/AI · Sunnyvale, CA, United States · Python, PyTorch, TensorFlow, LLMs, Computer Vision · status: closed · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:evolv-technology:46D1F60503</id>
+    <title>Evolve Technology: ML Engineer Intern, Edge AI &amp; Model Optimization (Summer 27)</title>
+    <link href="https://apply.workable.com/evolv-technology/j/46D1F60503/"/>
+    <updated>2026-12-24T02:10:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Waltham, Massachusetts, United States · $20–$27/hr · Python, C++, PyTorch, TensorFlow, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8</id>
+    <title>Weave: Data Engineer Intern</title>
+    <link href="https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8"/>
+    <updated>2026-12-24T02:10:48Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Weave - Headquarters (Lehi, UT) · Python, SQL, Git, Snowflake</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:oceanx:6301295004</id>
     <title>OceanX: Data &amp; AI Intern 🛂</title>
@@ -24,14 +48,6 @@
     <summary>Not stated · Data &amp; ML/AI · Boston, MA, USA · $40–$45/hr · Python, TypeScript, PyTorch, LLMs, React</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8994178002</id>
-    <title>Samsung Research America: 2027 Summer Intern, Agentic Browser Research Engineer</title>
-    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"/>
-    <updated>2026-12-23T21:51:28Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · 665 Clyde Avenue, Mountain View,  CA, USA · Python, TypeScript, JavaScript, HTML/CSS · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8993554002</id>
     <title>Samsung Research America: 2027 Summer Intern, Security Research Engineer (KNOX)</title>
     <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002"/>
@@ -40,12 +56,12 @@
     <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168801429</id>
-    <title>Wavestone: Internship Summer 2027 - Undergraduate Level (Data &amp; AI) 🛂</title>
-    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168801429"/>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8994178002</id>
+    <title>Samsung Research America: 2027 Summer Intern, Agentic Browser Research Engineer</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002"/>
     <updated>2026-12-23T21:51:28Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA, United States (Hybrid) · sponsorship: no-sponsorship</summary>
+    <summary>Summer 2027 · Software · 665 Clyde Avenue, Mountain View,  CA, USA · Python, TypeScript, JavaScript, HTML/CSS · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168797987</id>
@@ -54,6 +70,14 @@
     <updated>2026-12-23T21:51:28Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · Pittsburgh, PA, United States (Hybrid) · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Wavestone1:744000168801429</id>
+    <title>Wavestone: Internship Summer 2027 - Undergraduate Level (Data &amp; AI) 🛂</title>
+    <link href="https://jobs.smartrecruiters.com/Wavestone1/744000168801429"/>
+    <updated>2026-12-23T21:51:28Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Pittsburgh, PA, United States (Hybrid) · sponsorship: no-sponsorship</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:cylndrstudios:8510153</id>
@@ -75,9 +99,9 @@
     <id>urn:intern-engine:greenhouse:tapestryenergy:8995772002</id>
     <title>Tapestry: 2027 Intern, Software Engineering (Backend)</title>
     <link href="https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"/>
-    <updated>2026-12-23T21:32:22Z</updated>
+    <updated>2026-12-23T02:32:51Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY · Python, Java, C++, SQL, Kotlin · status: closed · H-1B track record: ~52 approvals (FY2022–2023)</summary>
+    <summary>Summer 2027 · Software · New York, NY · Python, Java, C++, SQL, Kotlin · H-1B track record: ~52 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:eppr.fa.us2.oraclecloud.com:207157</id>
@@ -782,29 +806,5 @@
     <updated>2026-12-11T05:01:56Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Java, C++, Kotlin, Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8473930</id>
-    <title>Smartsheet: Software Engineering Internship, Resource Management Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8473930"/>
-    <updated>2026-12-22T02:23:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, C#, TypeScript, JavaScript · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:emersoncollective:05b4d15a-6515-4600-8dbe-c20b4cce8d27</id>
-    <title>Emerson Collective: Summer Intern, Technology: Cyber Operations</title>
-    <link href="https://jobs.lever.co/emersoncollective/05b4d15a-6515-4600-8dbe-c20b4cce8d27"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Washington, D.C. · $25/hr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:emersoncollective:0f25cff3-9909-4ed2-a01a-f4b49dd4c56e</id>
-    <title>Emerson Collective: Summer Intern, XQ Institute: Education Programming</title>
-    <link href="https://jobs.lever.co/emersoncollective/0f25cff3-9909-4ed2-a01a-f4b49dd4c56e"/>
-    <updated>2026-12-11T05:01:56Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Oakland, CA · $25/hr</summary>
   </entry>
 </feed>
