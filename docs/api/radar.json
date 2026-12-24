@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T16:43:25Z",
- "data_as_of": "2026-12-24T16:43:25Z",
- "rendered_at": "2026-12-24T16:45:09Z",
+ "generated_at": "2026-12-24T21:45:19Z",
+ "data_as_of": "2026-12-24T21:45:19Z",
+ "rendered_at": "2026-12-24T21:45:20Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -5079,6 +5079,25 @@
    }
   },
   {
+   "company": "Prophet",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-17",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-17",
+   "days_until": -7,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-17"
+   }
+  },
+  {
    "company": "Braze",
    "last_cycle_posted": "",
    "posted_on": "2026-12-18",
@@ -5282,24 +5301,6 @@
    "provenance": {
     "type": "live-role",
     "url": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc"
-   }
-  },
-  {
-   "company": "Prophet",
-   "last_cycle_posted": "",
-   "posted_on": "",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "",
-   "days_until": null,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005",
-   "note": "",
-   "provenance": {
-    "type": "live-role",
-    "url": "https://job-boards.greenhouse.io/prophet/jobs/4765482005"
    }
   },
   {

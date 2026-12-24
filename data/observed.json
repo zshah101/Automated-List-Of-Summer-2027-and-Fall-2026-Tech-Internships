@@ -5509,6 +5509,18 @@
     }
    }
   },
+  "prophet": {
+   "name": "Prophet",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-17",
+     "role_ids": [
+      "greenhouse:prophet:4765482005"
+     ],
+     "count": 1
+    }
+   }
+  },
   "ptc": {
    "name": "PTC",
    "cycles": {
@@ -7818,5 +7830,5 @@
    }
   }
  },
- "updated_at": "2026-12-24T16:43:25Z"
+ "updated_at": "2026-12-24T21:45:19Z"
 }
