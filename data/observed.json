@@ -7563,6 +7563,18 @@
     }
    }
   },
+  "wayve": {
+   "name": "Wayve",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-01",
+     "role_ids": [
+      "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d"
+     ],
+     "count": 1
+    }
+   }
+  },
   "western alliance": {
    "name": "Western Alliance",
    "cycles": {
@@ -7806,5 +7818,5 @@
    }
   }
  },
- "updated_at": "2026-12-24T02:10:48Z"
+ "updated_at": "2026-12-24T09:04:23Z"
 }
