@@ -1,12 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "workable:evolv-technology:46D1F60503",
-      "ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8"
-    ],
-    "telegram": [
-      "workable:evolv-technology:46D1F60503",
-      "ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }

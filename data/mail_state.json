@@ -1,20 +1,8 @@
 {
-  "last_digest_at": "2026-12-22T22:14:21Z",
-  "last_digest_roles": 8,
-  "last_digest_sent": 255,
+  "last_digest_at": "2026-12-24T02:11:35Z",
+  "last_digest_roles": 12,
+  "last_digest_sent": 256,
   "sent_role_ids": [
-    "workday:mckesson:/job/USA-CO-Longmont/Software-Installation---IT-Support-Intern---Summer-2027_JR0152304",
-    "workday:mckesson:/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152469",
-    "workday:mckesson:/job/USA-CO-Longmont/Software-Engineer-Intern---Summer-2027_JR0152742",
-    "workday:mckesson:/job/USA-OH-Columbus/Data-Analyst-Intern---Summer-2027_JR0150844",
-    "workday:mckesson:/job/USA-TX-Irving/Software-Development-Intern---Summer-2027_JR0152635",
-    "ashby:hadrian-automation:2b0423c6-947d-4226-8d23-90743bd5e63e",
-    "ashby:hadrian-automation:f718bcfe-3f5b-4682-a294-697499caf813",
-    "ashby:reflect-orbital:d2ad1427-89aa-404d-8678-7b8e6dace5e2",
-    "ashby:reflect-orbital:d5ade048-5555-4a77-b002-d117254b6e6b",
-    "workday:hp:/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4744",
-    "workday:hp:/job/Spring-Texas-United-States-of-America/Software-Product-Security-Engineer-Intern_UNI4744-1",
-    "greenhouse:generalmatter:5377131008",
     "oracle:ehzq.fa.us2.oraclecloud.com:115752",
     "workday:alliedsolutions:/job/Carmel-IN/AI-Solutions-Intern_R-011074",
     "workday:alliedsolutions:/job/Carmel-IN/Data-Science-Intern_R-011077",
@@ -2002,15 +1990,23 @@
     "oracle:hdhl.fa.us6.oraclecloud.com:1009441",
     "smartrecruiters:BoschGroup:744000168532854",
     "smartrecruiters:Intuitive:744000168572679",
-    "smartrecruiters:BoschGroup:744000168328399"
+    "smartrecruiters:BoschGroup:744000168328399",
+    "ashby:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
+    "workable:evolv-technology:46D1F60503",
+    "greenhouse:oceanx:6301295004",
+    "greenhouse:queracomputinginc:5519208008",
+    "greenhouse:samsungresearchamericainternship:8993554002",
+    "greenhouse:samsungresearchamericainternship:8994178002",
+    "smartrecruiters:Wavestone1:744000168797987",
+    "smartrecruiters:Wavestone1:744000168801429",
+    "greenhouse:cylndrstudios:8510153",
+    "greenhouse:engelhart:8267059",
+    "smartrecruiters:Veolia:744000168774989",
+    "greenhouse:tapestryenergy:8995772002"
   ],
   "last_digest_failed": 0,
-  "subscribers_total": 255,
+  "subscribers_total": 256,
   "send_attempts": [
-    {
-      "at": "2026-12-22T22:14:21Z",
-      "count": 255
-    },
     {
       "at": "2026-12-23T09:23:48Z",
       "count": 1
@@ -2018,6 +2014,10 @@
     {
       "at": "2026-12-23T16:49:54Z",
       "count": 1
+    },
+    {
+      "at": "2026-12-24T02:11:35Z",
+      "count": 256
     }
   ]
 }
