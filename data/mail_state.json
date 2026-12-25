@@ -1,10 +1,8 @@
 {
-  "last_digest_at": "2026-12-24T02:11:35Z",
-  "last_digest_roles": 12,
-  "last_digest_sent": 256,
+  "last_digest_at": "2026-12-25T09:15:48Z",
+  "last_digest_roles": 2,
+  "last_digest_sent": 255,
   "sent_role_ids": [
-    "oracle:ehzq.fa.us2.oraclecloud.com:115752",
-    "workday:alliedsolutions:/job/Carmel-IN/AI-Solutions-Intern_R-011074",
     "workday:alliedsolutions:/job/Carmel-IN/Data-Science-Intern_R-011077",
     "workday:alliedsolutions:/job/Carmel-IN/Software-Delivery-Management-Intern_R-011086",
     "workday:alliedsolutions:/job/Carmel-IN/Software-Engineering-Intern_R-011087",
@@ -2002,14 +2000,16 @@
     "greenhouse:cylndrstudios:8510153",
     "greenhouse:engelhart:8267059",
     "smartrecruiters:Veolia:744000168774989",
-    "greenhouse:tapestryenergy:8995772002"
+    "greenhouse:tapestryenergy:8995772002",
+    "workable:evolv-technology:D87892FB3B",
+    "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d"
   ],
   "last_digest_failed": 0,
-  "subscribers_total": 256,
+  "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-24T02:11:35Z",
-      "count": 256
+      "at": "2026-12-25T09:15:48Z",
+      "count": 255
     }
   ]
 }
