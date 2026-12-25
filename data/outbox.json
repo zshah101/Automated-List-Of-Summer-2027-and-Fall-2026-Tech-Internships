@@ -1,6 +1,10 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "workable:connectprep:620BFD5091"
+    ],
+    "telegram": [
+      "workable:connectprep:620BFD5091"
+    ]
   }
 }
