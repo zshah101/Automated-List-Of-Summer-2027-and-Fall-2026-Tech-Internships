@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-26T20:00:16Z</updated>
+  <updated>2026-12-26T23:56:17Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5</id>
@@ -16,28 +16,28 @@
     <summary>Summer 2027 · Software · New York City · $50 per hour · Rust, TypeScript, Swift, Kotlin</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:eodr.fa.us2.oraclecloud.com:2603028291</id>
-    <title>Tenet Healthcare: Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX</title>
-    <link href="https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"/>
-    <updated>2026-12-26T20:00:16Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Dallas, TX, United States · Python, SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:fda.fa.us1.oraclecloud.com:3330</id>
-    <title>The Manitowoc Company: Summer 2027 Intern - Cybersecurity</title>
-    <link href="https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330"/>
-    <updated>2026-12-26T20:00:16Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Security · Shady Grove, PA, United States</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:eginterns:8770427002</id>
     <title>E-gineering: Summer 2027 Software Development Intern</title>
     <link href="https://job-boards.greenhouse.io/eginterns/jobs/8770427002"/>
     <updated>2026-12-26T20:00:16Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Software · Indianapolis, IN · SQL, LLMs, Azure, Docker, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:enfos:4547269009</id>
+    <title>ENFOS: Software Engineer Intern (Summer 2027)</title>
+    <link href="https://job-boards.greenhouse.io/enfos/jobs/4547269009"/>
+    <updated>2026-12-26T20:00:16Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Chicago, IL · $50/hr · Python, Java, TypeScript, JavaScript, SQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:imanage:4551811009</id>
+    <title>iManage: Applied AI Intern</title>
+    <link href="https://job-boards.greenhouse.io/imanage/jobs/4551811009"/>
+    <updated>2026-12-26T20:00:16Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Chicago, United States · Python, PyTorch, LLMs · H-1B track record: ~17 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:summer_intern_program:4505575009</id>
@@ -56,20 +56,20 @@
     <summary>Summer 2027 · Software · United States (Remote)</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:enfos:4547269009</id>
-    <title>ENFOS: Software Engineer Intern (Summer 2027)</title>
-    <link href="https://job-boards.greenhouse.io/enfos/jobs/4547269009"/>
+    <id>urn:intern-engine:oracle:eodr.fa.us2.oraclecloud.com:2603028291</id>
+    <title>Tenet Healthcare: Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX</title>
+    <link href="https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291"/>
     <updated>2026-12-26T20:00:16Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Chicago, IL · $50/hr · Python, Java, TypeScript, JavaScript, SQL</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Dallas, TX, United States · Python, SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:imanage:4551811009</id>
-    <title>iManage: Applied AI Intern</title>
-    <link href="https://job-boards.greenhouse.io/imanage/jobs/4551811009"/>
+    <id>urn:intern-engine:oracle:fda.fa.us1.oraclecloud.com:3330</id>
+    <title>The Manitowoc Company: Summer 2027 Intern - Cybersecurity</title>
+    <link href="https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330"/>
     <updated>2026-12-26T20:00:16Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Chicago, United States · Python, PyTorch, LLMs · H-1B track record: ~17 approvals (FY2022–2023)</summary>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Shady Grove, PA, United States</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workable:connectprep:620BFD5091</id>
