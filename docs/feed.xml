@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-26T08:53:53Z</updated>
+  <updated>2026-12-26T15:33:43Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:workable:connectprep:620BFD5091</id>
@@ -704,14 +704,6 @@
     <summary>Summer 2027 · Data &amp; ML/AI · New York, NY</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:greenhouse:cssmerge:8982023002</id>
-    <title>Atoms: AI Research Intern  (BS/MS)</title>
-    <link href="https://job-boards.greenhouse.io/cssmerge/jobs/8982023002"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Mountain View, CA · $70/hr · Python, C++, PyTorch · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
     <title>Echodyne: Summer Intern - Software Test Engineering 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-11T05:01:56Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, SQL, LLMs, AWS, GCP</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:8976875002</id>
+    <title>Samsung Research America: 2027 Summer Intern, Software Engineer, Knox Security</title>
+    <link href="https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002"/>
+    <updated>2026-12-11T05:01:56Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · 665 Clyde Avenue, Mountain View,  CA, USA · Java, C++, Kotlin, Linux · H-1B track record: ~98 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
