@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T15:33:43Z",
- "data_as_of": "2026-12-26T15:33:43Z",
- "rendered_at": "2026-12-26T15:33:43Z",
+ "generated_at": "2026-12-26T20:00:16Z",
+ "data_as_of": "2026-12-26T20:00:16Z",
+ "rendered_at": "2026-12-26T20:00:17Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -1697,6 +1697,25 @@
    }
   },
   {
+   "company": "ENFOS",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-04",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-04",
+   "days_until": -113,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/enfos/jobs/4547269009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-04"
+   }
+  },
+  {
    "company": "Hy-Vee",
    "last_cycle_posted": "",
    "posted_on": "2026-09-04",
@@ -3293,6 +3312,25 @@
    }
   },
   {
+   "company": "The Manitowoc Company",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-06",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-06",
+   "days_until": -81,
+   "status": "open",
+   "url": "https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-06"
+   }
+  },
+  {
    "company": "Apple Bank",
    "last_cycle_posted": "",
    "posted_on": "2026-10-07",
@@ -3863,25 +3901,6 @@
    }
   },
   {
-   "company": "MongoDB",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-23",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-23",
-   "days_until": -64,
-   "status": "open",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-23"
-   }
-  },
-  {
    "company": "Scout AI",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -4311,6 +4330,25 @@
    "days_until": -51,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/raft/jobs/6239819004",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-05"
+   }
+  },
+  {
+   "company": "Tenet Healthcare",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-05",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-05",
+   "days_until": -51,
+   "status": "open",
+   "url": "https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -4870,6 +4908,25 @@
    }
   },
   {
+   "company": "E-gineering",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-01",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-01",
+   "days_until": -25,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/eginterns/jobs/8770427002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-01"
+   }
+  },
+  {
    "company": "Moloco",
    "last_cycle_posted": "",
    "posted_on": "2026-12-01",
@@ -5041,6 +5098,25 @@
    }
   },
   {
+   "company": "Cypherpunk",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-10",
+   "days_until": -16,
+   "status": "open",
+   "url": "https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-10"
+   }
+  },
+  {
    "company": "Planet",
    "last_cycle_posted": "",
    "posted_on": "2026-12-10",
@@ -5095,6 +5171,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-12-15"
+   }
+  },
+  {
+   "company": "Endeavour",
+   "last_cycle_posted": "",
+   "posted_on": "2026-12-16",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-12-16",
+   "days_until": -10,
+   "status": "open",
+   "url": "https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-12-16"
    }
   },
   {
@@ -8534,25 +8629,6 @@
    }
   },
   {
-   "company": "ENFOS",
-   "last_cycle_posted": "",
-   "posted_on": "2026-09-04",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-09-04",
-   "days_until": -113,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-09-04"
-   }
-  },
-  {
    "company": "Dropbox",
    "last_cycle_posted": "",
    "posted_on": "2026-09-07",
@@ -10415,6 +10491,25 @@
    }
   },
   {
+   "company": "MongoDB",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-23",
+   "days_until": -64,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-23"
+   }
+  },
+  {
    "company": "Sun Life",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -11042,5 +11137,5 @@
    }
   }
  ],
- "count": 581
+ "count": 586
 }
