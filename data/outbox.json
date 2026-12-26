@@ -1,24 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5",
-      "oracle:eodr.fa.us2.oraclecloud.com:2603028291",
-      "oracle:fda.fa.us1.oraclecloud.com:3330",
-      "greenhouse:eginterns:8770427002",
-      "greenhouse:summer_intern_program:4505575009",
-      "greenhouse:summer_intern_program:4534389009",
-      "greenhouse:enfos:4547269009",
-      "greenhouse:imanage:4551811009"
-    ],
-    "telegram": [
-      "ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5",
-      "oracle:eodr.fa.us2.oraclecloud.com:2603028291",
-      "oracle:fda.fa.us1.oraclecloud.com:3330",
-      "greenhouse:eginterns:8770427002",
-      "greenhouse:summer_intern_program:4505575009",
-      "greenhouse:summer_intern_program:4534389009",
-      "greenhouse:enfos:4547269009",
-      "greenhouse:imanage:4551811009"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
