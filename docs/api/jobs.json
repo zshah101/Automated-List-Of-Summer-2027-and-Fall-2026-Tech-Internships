@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-26T02:03:22Z",
- "data_as_of": "2026-12-26T02:03:22Z",
- "rendered_at": "2026-12-26T02:03:23Z",
+ "generated_at": "2026-12-26T08:53:53Z",
+ "data_as_of": "2026-12-26T08:53:53Z",
+ "rendered_at": "2026-12-26T08:53:53Z",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "h1b_window": "FY2022–2023",
- "count": 1103,
+ "count": 1106,
  "jobs": [
   {
    "id": "workable:connectprep:620BFD5091",
@@ -669,6 +669,33 @@
    ],
    "source": "greenhouse",
    "h1b_approvals": 21,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:gofundme:8380612",
+   "company": "GoFundMe",
+   "title": "Infrastructure Security Intern (2027)",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Security",
+   "location": "San Francisco, CA",
+   "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380612",
+   "posted_at": "2026-12-18T09:41:12-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-12-18T18:10:42Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "AWS",
+    "GCP",
+    "Azure",
+    "Linux"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 11,
    "program": "Internship",
    "remote": false
   },
@@ -5182,32 +5209,6 @@
    "remote": false
   },
   {
-   "id": "greenhouse:mongodb:8346138",
-   "company": "MongoDB",
-   "title": "2027 - AI and People Transformation Intern, NYC",
-   "season": "Summer 2027",
-   "seasons": null,
-   "season_inferred": false,
-   "category": "Data & ML/AI",
-   "location": "New York City",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
-   "posted_at": "2026-11-19T09:05:15-05:00",
-   "posted_at_source": "exact",
-   "first_seen_at": "2026-11-22T01:19:01Z",
-   "sponsorship": "unknown",
-   "salary": null,
-   "skills": [
-    "AWS",
-    "GCP",
-    "Azure",
-    "MongoDB"
-   ],
-   "source": "greenhouse",
-   "h1b_approvals": 106,
-   "program": "Internship",
-   "remote": false
-  },
-  {
    "id": "oracle:edbz.fa.us2.oraclecloud.com:25016336",
    "company": "Texas Instruments",
    "title": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
@@ -5697,6 +5698,30 @@
    ],
    "source": "amazon",
    "h1b_approvals": 23139,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:iconiqhandshake:8386455",
+   "company": "ICONIQ Capital",
+   "title": "2027 AI Engineering Intern",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "New York, New York",
+   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
+   "posted_at": "2026-11-13T15:23:39-05:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-11-30T16:10:53Z",
+   "sponsorship": "no-sponsorship",
+   "salary": "$50/hr",
+   "skills": [
+    "Python",
+    "LLMs"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 14,
    "program": "Internship",
    "remote": false
   },
@@ -11308,6 +11333,36 @@
    "remote": false
   },
   {
+   "id": "greenhouse:hivefinancialsystems:5274887007",
+   "company": "Hive Financial Systems",
+   "title": "Software Internship-2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Software",
+   "location": "Atlanta, Georgia",
+   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
+   "posted_at": "2026-10-26T10:48:00-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-10-26T15:25:10Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "C#",
+    "TypeScript",
+    "JavaScript",
+    "SQL",
+    "GraphQL",
+    "Azure",
+    "Kubernetes"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
    "id": "workday:ptc:/job/Boston-MA-USA/Software-Engineer-Intern--Summer-2027-_JR112943",
    "company": "PTC",
    "title": "Onshape Software Engineer Intern (Summer 2027)",
@@ -14635,6 +14690,30 @@
    ],
    "source": "workday",
    "h1b_approvals": null,
+   "program": "Internship",
+   "remote": false
+  },
+  {
+   "id": "greenhouse:wehrtyou:8257369",
+   "company": "Hudson River Trading",
+   "title": "Data Scientist Intern - 2027",
+   "season": "Summer 2027",
+   "seasons": null,
+   "season_inferred": false,
+   "category": "Data & ML/AI",
+   "location": "New York, NY, United States",
+   "url": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8257369",
+   "posted_at": "2026-10-05T17:26:10-04:00",
+   "posted_at_source": "exact",
+   "first_seen_at": "2026-10-05T23:29:15Z",
+   "sponsorship": "unknown",
+   "salary": null,
+   "skills": [
+    "Python",
+    "Pandas"
+   ],
+   "source": "greenhouse",
+   "h1b_approvals": 29,
    "program": "Internship",
    "remote": false
   },
