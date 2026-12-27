@@ -540,8 +540,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:adelphirealworld": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:48:13Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:alma": {
@@ -739,11 +739,6 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/galileofinancialtechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
-  "greenhouse:gingerlabsinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/gingerlabsinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
-  },
   "greenhouse:glossgenius": {
     "consecutive_failures": 40,
     "last_attempt_at": "2026-12-26T02:03:22Z",
@@ -794,6 +789,11 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/iterable/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
+  "greenhouse:jobsatphamily": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/jobsatphamily/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
   "greenhouse:layerzerolabs": {
     "consecutive_failures": 9,
     "last_attempt_at": "2026-12-26T23:56:17Z",
@@ -839,435 +839,25 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/memphismeats/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
-  "greenhouse:merge": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/merge/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:meriton": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/meriton/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:merqube": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/merqube/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:method": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/method/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:metoxinternationalinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/metoxinternationalinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
-  },
-  "greenhouse:metron": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/metron/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:mettel": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mettel/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:mill": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mill/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:minitab": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/minitab/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:miopartners": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/miopartners/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
-  },
-  "greenhouse:missiononemedia": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/missiononemedia/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
-  },
-  "greenhouse:mitratech": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mitratech/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:mixpanel": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:mizzenandmain": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mizzenandmain/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
-  },
-  "greenhouse:mobilityware": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mobilityware/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
   "greenhouse:modernizingmedicineinc": {
     "consecutive_failures": 48,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/modernizingmedicineinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:moloco": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/moloco/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:momentenergy": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/momentenergy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
-  "greenhouse:momentumcompany3": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/momentumcompany3/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
-  },
-  "greenhouse:momentus": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/momentus/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:mongodb": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mongodb/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:monsterenergy": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/monsterenergy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
-  },
-  "greenhouse:monzo": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/monzo/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:morph": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/morph/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:morsecorp": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/morsecorp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:morsecorpcoop": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/morsecorpcoop/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
-  },
-  "greenhouse:moxxidigital": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/moxxidigital/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
-  "greenhouse:mozilla": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mozilla/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "greenhouse:mqreferrals": {
     "consecutive_failures": 40,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/mqreferrals/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
-  "greenhouse:mrbeastyoutube": {
+  "greenhouse:naughtydog": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mrbeastyoutube/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:mthreerecruitingportal": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/mthreerecruitingportal/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
-  },
-  "greenhouse:muonspace": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/muonspace/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:murj": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/murj/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:myriad360": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/myriad360/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:nanopathinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nanopathinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
-  },
-  "greenhouse:nasdaq": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nasdaq/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:natera": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/natera/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:nationallifeinsurancecompany": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nationallifeinsurancecompany/jobs'\nFor more information check: https://developer.mozilla.org/e"
-  },
-  "greenhouse:nationalpublicradioinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nationalpublicradioinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
-  },
-  "greenhouse:ncinoearlytalent": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ncinoearlytalent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
-  },
-  "greenhouse:ncinoinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ncinoinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:neo4j": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/neo4j/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:neptunemedical": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/neptunemedical/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:nerostechnologies": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nerostechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
-  },
-  "greenhouse:netlify": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/netlify/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:networkbio": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/networkbio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:neuralink": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/neuralink/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:newrelic": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/newrelic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:newsbreak": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/newsbreak/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:newsela": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/newsela/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:newtonresearch": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/newtonresearch/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:nex": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nex/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
-  },
-  "greenhouse:nexla": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nexla/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:nextdoor": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nextdoor/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:nextinsurance66": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nextinsurance66/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
-  },
-  "greenhouse:ngrokinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ngrokinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:nimblegravity": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nimblegravity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
-  },
-  "greenhouse:nimblerobotics": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nimblerobotics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:ninjatrader": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ninjatrader/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
-  },
-  "greenhouse:nisc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nisc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:nmi": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nmi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
-  },
-  "greenhouse:nooks": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nooks/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:northmarq": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/northmarq/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:northspyre": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/northspyre/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:novabiomedical": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/novabiomedical/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:nozominetworks": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nozominetworks/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
-  },
-  "greenhouse:ntconcepts": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ntconcepts/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:nuancelabs": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nuancelabs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:nubank": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nubank/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:numerix": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/numerix/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:nuro": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nuro/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:nyisocoops": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nyisocoops/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:nyisointernships": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/nyisointernships/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
-  },
-  "greenhouse:obsidiansecurity": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/obsidiansecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
-  },
-  "greenhouse:oceanx": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oceanx/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:octaura": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/octaura/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:oddball": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oddball/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:offerup": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/offerup/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:ohio": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ohio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:oklo": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oklo/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:okta": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/okta/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
-  },
-  "greenhouse:okx": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/okx/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
-  },
-  "greenhouse:oldcastlebuildingenvelope": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oldcastlebuildingenvelope/jobs'\nFor more information check: https://developer.mozilla.org/en-U"
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/naughtydog/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
   },
   "greenhouse:oldmissioncapital": {
     "consecutive_failures": 24,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/oldmissioncapital/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
-  },
-  "greenhouse:olsson": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/olsson/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
-  },
-  "greenhouse:omadahealth": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/omadahealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "greenhouse:omguk": {
     "consecutive_failures": 48,
@@ -1275,44 +865,9 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omguk/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:omnicomhealth": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:48:13Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/omnicomhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
-  },
-  "greenhouse:onapsis": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/onapsis/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:onboardmeetings": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/onboardmeetings/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
-  },
-  "greenhouse:oneethos": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oneethos/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
-  "greenhouse:oneimaging": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oneimaging/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
-  },
-  "greenhouse:onxmaps": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/onxmaps/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
-  },
-  "greenhouse:oodlefinance": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/oodlefinance/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
-  },
-  "greenhouse:ooma": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ooma/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "greenhouse:optirtc": {
     "consecutive_failures": 48,
@@ -1324,30 +879,350 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/ottoaviation/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
+  "greenhouse:pantheonpublic": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pantheonpublic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "greenhouse:parachutehealth": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/parachutehealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:parallel": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/parallel/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:paretocaptiveservicesllc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/paretocaptiveservicesllc/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
+  },
+  "greenhouse:pathrobotics": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pathrobotics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:pathward": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pathward/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:patientpoint": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/patientpoint/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:patientpointinviteonly": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/patientpointinviteonly/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
+  },
+  "greenhouse:patterndata": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/patterndata/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:pdtpartners": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pdtpartners/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:peloton": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/peloton/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:pendartechnologies": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pendartechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
+  },
+  "greenhouse:pendo": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pendo/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
+  "greenhouse:penninteractive": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/penninteractive/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:peregrinetechnologies": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/peregrinetechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
+  "greenhouse:perfectserve": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/perfectserve/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:perpay": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/perpay/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "greenhouse:perryellisinternational": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/perryellisinternational/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
+  },
+  "greenhouse:perscholashires": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/perscholashires/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:personalisinc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/personalisinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:phaidra": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/phaidra/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:pharomanagement": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pharomanagement/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:phoenixcontact": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/phoenixcontact/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "greenhouse:piaggiofastforward": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/piaggiofastforward/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
+  },
+  "greenhouse:picoquantitativetrading": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/picoquantitativetrading/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
+  },
+  "greenhouse:pingidentity": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pingidentity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:pinterest": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pinterest/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:pinwheelapi": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pinwheelapi/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:pitchbookdata": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pitchbookdata/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:planetlabs": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:planetscale": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/planetscale/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:plscareers": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/plscareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:pmg": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pmg/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+  },
+  "greenhouse:podium81": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/podium81/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:point72": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/point72/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:pointc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/pointc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
   "greenhouse:postman": {
     "consecutive_failures": 35,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/postman/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "greenhouse:postscript": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/postscript/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:practisinglawinstitute": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/practisinglawinstitute/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
+  },
+  "greenhouse:praxent": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/praxent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:precisionaq": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/precisionaq/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:premierautomation": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/premierautomation/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "greenhouse:presencelearning": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/presencelearning/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
   },
   "greenhouse:pretiuminternships2027": {
     "consecutive_failures": 19,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/pretiuminternships2027/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
+  "greenhouse:proconex": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/proconex/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:profluent": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/profluent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:prolaio": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/prolaio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:prophet": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/prophet/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:protagonist": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/protagonist/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:purestorage": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/purestorage/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
   "greenhouse:qgenda": {
     "consecutive_failures": 10,
     "last_attempt_at": "2026-12-25T16:48:13Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/qgenda/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "greenhouse:quadraturecapital": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quadraturecapital/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "greenhouse:qualifiedhealth": {
     "consecutive_failures": 48,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/qualifiedhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
+  "greenhouse:qualtrics": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/qualtrics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:quantiq": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quantiq/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:quantumspacellc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quantumspacellc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:quberesearchandtechnologies": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en"
+  },
+  "greenhouse:queracomputinginc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/queracomputinginc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "greenhouse:quick-release": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quick-release/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:quince": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/quince/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "greenhouse:rab": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rab/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
+  },
+  "greenhouse:racapitalmanagementllc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/racapitalmanagementllc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/d"
+  },
+  "greenhouse:rackner": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rackner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:radar": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/radar/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
   "greenhouse:radiantsecurity": {
     "consecutive_failures": 49,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/radiantsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:radixuniversity": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/radixuniversity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
+  },
+  "greenhouse:raft": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/raft/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
+  },
+  "greenhouse:ramp": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ramp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
+  },
+  "greenhouse:rapp": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rapp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "greenhouse:rdccareers": {
     "consecutive_failures": 28,
@@ -1359,10 +1234,185 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/reach/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
+  "greenhouse:reach3insights": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/reach3insights/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "greenhouse:readystate": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/readystate/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:realchemistry": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/realchemistry/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:rebuildmanufacturing": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rebuildmanufacturing/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
+  },
+  "greenhouse:recidiviz": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/recidiviz/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:recursionpharmaceuticals": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/recursionpharmaceuticals/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
+  },
+  "greenhouse:redapt": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/redapt/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "greenhouse:reddit": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/reddit/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
   "greenhouse:redis": {
     "consecutive_failures": 48,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/redis/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
+  "greenhouse:redwoodmaterials": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/redwoodmaterials/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/We"
+  },
+  "greenhouse:relativity": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/relativity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:relaypro": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/relaypro/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:reltio": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/reltio/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "greenhouse:remodelhealth": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/remodelhealth/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:renaissancelearning-nam": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/renaissancelearning-nam/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
+  },
+  "greenhouse:rendezvousrobotics": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rendezvousrobotics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
+  },
+  "greenhouse:resonate": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/resonate/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:rexfordindustrial": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rexfordindustrial/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "greenhouse:rfsmart": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rfsmart/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:rhombuspower": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rhombuspower/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:ridgeline": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/ridgeline/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:riotgamesup": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/riotgamesup/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
+  },
+  "greenhouse:rise8": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rise8/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
+  "greenhouse:riversidenaturalfoodsltd": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/riversidenaturalfoodsltd/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
+  },
+  "greenhouse:roadrunner": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/roadrunner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:robinhood": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/robinhood/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:roblox": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/roblox/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "greenhouse:roboforce": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/roboforce/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:rocketems": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rocketems/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:rocketlab": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rocketlab/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:rocketlawyer": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rocketlawyer/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
+  },
+  "greenhouse:rockstargames": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rockstargames/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
+  },
+  "greenhouse:roku": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/roku/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
+  },
+  "greenhouse:rotheramarketsllc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rotheramarketsllc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "greenhouse:rothesaygraduates": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rothesaygraduates/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
+  },
+  "greenhouse:rpa": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/rpa/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:scoutai": {
     "consecutive_failures": 24,
@@ -1404,11 +1454,6 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/temporaltechnologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
-  "greenhouse:testnisc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/testnisc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
-  },
   "greenhouse:thoughtworksreferral": {
     "consecutive_failures": 13,
     "last_attempt_at": "2026-12-26T20:00:16Z",
@@ -1429,19 +1474,14 @@
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/transcarent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
-  "greenhouse:undercontrolroboticsinc": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T10:24:55Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/undercontrolroboticsinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
-  },
   "greenhouse:underdogfantasy": {
     "consecutive_failures": 45,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/underdogfantasy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "greenhouse:unlimitedtechnology": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-25T16:48:13Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/unlimitedtechnology/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "greenhouse:uplifter": {
@@ -1458,6 +1498,11 @@
     "consecutive_failures": 26,
     "last_attempt_at": "2026-12-26T02:03:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/visiersolutionsinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
+  },
+  "greenhouse:waterloocoop": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-27T17:12:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/waterloocoop/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HT"
   },
   "greenhouse:wayve": {
     "consecutive_failures": 30,
@@ -10003,11 +10048,6 @@
     "consecutive_failures": 8,
     "last_attempt_at": "2026-11-30T16:10:53Z",
     "last_error": "BotChallenge: bot challenge (429, cf-mitigated) from riotinto.wd3.myworkdayjobs.com"
-  },
-  "workday:risepoint:risepoint": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-11-30T16:10:53Z",
-    "last_error": "BotChallenge: bot challenge (429, cf-mitigated) from risepoint.wd503.myworkdayjobs.com"
   },
   "workday:rit:careers": {
     "consecutive_failures": 8,

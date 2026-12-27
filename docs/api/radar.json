@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-27T10:24:56Z",
- "data_as_of": "2026-12-27T10:24:56Z",
- "rendered_at": "2026-12-27T10:24:56Z",
+ "generated_at": "2026-12-27T17:12:53Z",
+ "data_as_of": "2026-12-27T17:12:53Z",
+ "rendered_at": "2026-12-27T17:12:53Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -3075,7 +3075,7 @@
    "expected": "2026-10-01",
    "days_until": -87,
    "status": "open",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
    "note": "opens late summer for next year",
    "provenance": {
     "type": "engine-observed",
@@ -3901,6 +3901,25 @@
    }
   },
   {
+   "company": "MongoDB",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-23",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-23",
+   "days_until": -65,
+   "status": "open",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8462940",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-23"
+   }
+  },
+  {
    "company": "Scout AI",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -4501,25 +4520,6 @@
    "days_until": -47,
    "status": "open",
    "url": "https://job-boards.greenhouse.io/addepar1/jobs/8927531002",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-10"
-   }
-  },
-  {
-   "company": "Beli",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-10",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-10",
-   "days_until": -47,
-   "status": "open",
-   "url": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
    "note": "",
    "provenance": {
     "type": "engine-observed",
@@ -10510,25 +10510,6 @@
    }
   },
   {
-   "company": "MongoDB",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-23",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-23",
-   "days_until": -65,
-   "status": "dropped",
-   "url": "",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-23"
-   }
-  },
-  {
    "company": "Sun Life",
    "last_cycle_posted": "",
    "posted_on": "2026-10-23",
@@ -10868,6 +10849,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-08"
+   }
+  },
+  {
+   "company": "Beli",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-10",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-10",
+   "days_until": -47,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-10"
    }
   },
   {
