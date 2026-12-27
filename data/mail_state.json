@@ -1,18 +1,8 @@
 {
-  "last_digest_at": "2026-12-26T20:01:11Z",
-  "last_digest_roles": 1,
+  "last_digest_at": "2026-12-27T21:45:29Z",
+  "last_digest_roles": 9,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:alliedsolutions:/job/Carmel-IN/Software-Delivery-Management-Intern_R-011086",
-    "workday:alliedsolutions:/job/Carmel-IN/Software-Engineering-Intern_R-011087",
-    "workday:copart:/job/Dallas-TX---Headquarters/Software-Engineering-Intern_JR111173",
-    "workday:globalhr:/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineering-Co-op--Summer-Fall-2027-_01870194",
-    "workday:hdsupply:/job/Atlanta-GA-US/Graduate-Intern--Artificial-Intelligence---Data-Science---Summer-2027_R26004952",
-    "workday:iatinsurancegroup:/job/Raleigh-NC/Cyber-Security-Internship_JR100410",
-    "greenhouse:fspco-op012325:8769080002",
-    "greenhouse:nisc:8167858",
-    "greenhouse:testnisc:8167883",
-    "greenhouse:testnisc:8167884",
     "greenhouse:testnisc:8167886",
     "greenhouse:nisc:8092699",
     "greenhouse:testnisc:8174088",
@@ -2002,14 +1992,24 @@
     "greenhouse:tapestryenergy:8995772002",
     "workable:evolv-technology:D87892FB3B",
     "ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
-    "workable:connectprep:620BFD5091"
+    "workable:connectprep:620BFD5091",
+    "greenhouse:clear:8507036",
+    "ashby:cypherpunk:79b9582a-87bb-4540-86b9-06d2b4f30df5",
+    "greenhouse:eginterns:8770427002",
+    "greenhouse:enfos:4469165009",
+    "greenhouse:enfos:4547269009",
+    "greenhouse:imanage:4551811009",
+    "greenhouse:summer_intern_program:4505575009",
+    "greenhouse:summer_intern_program:4534389009",
+    "oracle:eodr.fa.us2.oraclecloud.com:2603028291",
+    "oracle:fda.fa.us1.oraclecloud.com:3330"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-26T20:01:11Z",
-      "count": 1
+      "at": "2026-12-27T21:45:29Z",
+      "count": 255
     }
   ]
 }
