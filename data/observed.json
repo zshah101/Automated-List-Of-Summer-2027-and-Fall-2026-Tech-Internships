@@ -1661,6 +1661,18 @@
     }
    }
   },
+  "clear": {
+   "name": "CLEAR",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-26",
+     "role_ids": [
+      "greenhouse:clear:8507036"
+     ],
+     "count": 1
+    }
+   }
+  },
   "cmu": {
    "name": "Cmu",
    "cycles": {
@@ -7892,5 +7904,5 @@
    }
   }
  },
- "updated_at": "2026-12-26T23:56:17Z"
+ "updated_at": "2026-12-27T03:11:26Z"
 }
