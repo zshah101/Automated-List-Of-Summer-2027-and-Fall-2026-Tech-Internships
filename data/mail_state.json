@@ -2008,10 +2008,6 @@
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-26T15:34:37Z",
-      "count": 255
-    },
-    {
       "at": "2026-12-26T20:01:11Z",
       "count": 1
     }
