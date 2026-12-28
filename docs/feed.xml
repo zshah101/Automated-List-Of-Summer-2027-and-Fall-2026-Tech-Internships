@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-28T01:59:25Z</updated>
+  <updated>2026-12-28T10:00:24Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:greenhouse:clear:8507036</id>
@@ -760,22 +760,6 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Morristown, NJ, United States · SQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:breezy:beli:2fc40eefdc15</id>
-    <title>Beli: Software Engineer Intern - Summer 2027</title>
-    <link href="https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027"/>
-    <updated>2026-12-27T17:12:53Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York, NY · status: closed</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:breezy:beli:7faefc00059e</id>
-    <title>Beli: Data Science Intern - Summer 2027</title>
-    <link href="https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027"/>
-    <updated>2026-12-27T17:12:53Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York, NY · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
     <title>Echodyne: Summer Intern - Software Test Engineering 🇺🇸</title>
     <link href="https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006"/>
@@ -806,5 +790,21 @@
     <updated>2026-12-11T22:11:47Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Software · Remote (United States) · $48.35 · Python, Java · H-1B track record: ~13 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:blueskyinnovators:5509134008</id>
+    <title>Blue Sky Innovators: DevSecOps and Cybersecurity Intern CCI, Secret Clearance Eligible 🇺🇸</title>
+    <link href="https://job-boards.greenhouse.io/blueskyinnovators/jobs/5509134008"/>
+    <updated>2026-12-11T22:11:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Security · Reston, VA · LLMs · sponsorship: citizens-only</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e</id>
+    <title>Toyota Research Institute: Human-Centered AI Research Intern, Human Computer Interaction</title>
+    <link href="https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e"/>
+    <updated>2026-12-11T22:11:47Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Los Altos, CA · $70/hr · Git · H-1B track record: ~10 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
