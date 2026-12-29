@@ -1709,6 +1709,18 @@
     }
    }
   },
+  "codal": {
+   "name": "Codal",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-28",
+     "role_ids": [
+      "greenhouse:codalinc:5520773008"
+     ],
+     "count": 1
+    }
+   }
+  },
   "cohesity": {
    "name": "Cohesity",
    "cycles": {
@@ -1735,6 +1747,18 @@
       "greenhouse:coinbase:8415869"
      ],
      "count": 6
+    }
+   }
+  },
+  "cologix": {
+   "name": "Cologix",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-28",
+     "role_ids": [
+      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9"
+     ],
+     "count": 1
     }
    }
   },
@@ -7904,5 +7928,5 @@
    }
   }
  },
- "updated_at": "2026-12-28T21:04:31Z"
+ "updated_at": "2026-12-29T03:57:00Z"
 }
