@@ -1,11 +1,8 @@
 {
-  "last_digest_at": "2026-12-27T21:45:29Z",
-  "last_digest_roles": 9,
+  "last_digest_at": "2026-12-29T03:57:56Z",
+  "last_digest_roles": 3,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "greenhouse:testnisc:8167886",
-    "greenhouse:nisc:8092699",
-    "greenhouse:testnisc:8174088",
     "greenhouse:testnisc:8174090",
     "greenhouse:testnisc:8174096",
     "oracle:ejhp.fa.us6.oraclecloud.com:2622615",
@@ -2002,18 +1999,21 @@
     "greenhouse:summer_intern_program:4505575009",
     "greenhouse:summer_intern_program:4534389009",
     "oracle:eodr.fa.us2.oraclecloud.com:2603028291",
-    "oracle:fda.fa.us1.oraclecloud.com:3330"
+    "oracle:fda.fa.us1.oraclecloud.com:3330",
+    "greenhouse:codalinc:5520773008",
+    "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
+    "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-27T21:45:29Z",
-      "count": 255
-    },
-    {
       "at": "2026-12-28T10:01:29Z",
       "count": 1
+    },
+    {
+      "at": "2026-12-29T03:57:56Z",
+      "count": 255
     }
   ]
 }

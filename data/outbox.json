@@ -1,14 +1,6 @@
 {
   "pending": {
-    "discord": [
-      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
-      "greenhouse:codalinc:5520773008"
-    ],
-    "telegram": [
-      "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-      "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
-      "greenhouse:codalinc:5520773008"
-    ]
+    "discord": [],
+    "telegram": []
   }
 }
