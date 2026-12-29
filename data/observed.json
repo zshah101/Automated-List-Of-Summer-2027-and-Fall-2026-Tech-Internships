@@ -316,6 +316,19 @@
     }
    }
   },
+  "altren ai": {
+   "name": "ALTREN AI",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-09-01",
+     "role_ids": [
+      "workable:altrenai:263B34D737",
+      "workable:altrenai:AC536E5EE2"
+     ],
+     "count": 2
+    }
+   }
+  },
   "amazon": {
    "name": "Amazon",
    "cycles": {
@@ -970,10 +983,12 @@
     "Summer 2027": {
      "first_posted": "2026-11-10",
      "role_ids": [
+      "ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187",
+      "ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b",
       "breezy:beli:2fc40eefdc15",
       "breezy:beli:7faefc00059e"
      ],
-     "count": 2
+     "count": 4
     }
    }
   },
@@ -7928,5 +7943,5 @@
    }
   }
  },
- "updated_at": "2026-12-29T12:41:02Z"
+ "updated_at": "2026-12-29T20:46:27Z"
 }

@@ -1,6 +1,28 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+      "workable:altrenai:263B34D737",
+      "workable:altrenai:AC536E5EE2",
+      "ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b",
+      "ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187",
+      "lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02",
+      "lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+      "greenhouse:engineersgate:8521152",
+      "smartrecruiters:OurNationalConversation:744000169149440",
+      "greenhouse:sharpelectronics:4562130009"
+    ],
+    "telegram": [
+      "lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+      "workable:altrenai:263B34D737",
+      "workable:altrenai:AC536E5EE2",
+      "ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b",
+      "ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187",
+      "lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02",
+      "lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+      "greenhouse:engineersgate:8521152",
+      "smartrecruiters:OurNationalConversation:744000169149440",
+      "greenhouse:sharpelectronics:4562130009"
+    ]
   }
 }

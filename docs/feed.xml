@@ -5,8 +5,88 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-29T12:41:02Z</updated>
+  <updated>2026-12-29T20:46:27Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
+    <title>ACDS: Part-Time AI Operations Intern</title>
+    <link href="https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:altrenai:263B34D737</id>
+    <title>ALTREN AI: AI Data Science Intern (SOLT) - Summer 2027</title>
+    <link href="https://apply.workable.com/altrenai/j/263B34D737/"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, scikit-learn, Pandas, LLMs</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:workable:altrenai:AC536E5EE2</id>
+    <title>ALTREN AI: AI Data Science Intern (MAQR) - Summer 2027</title>
+    <link href="https://apply.workable.com/altrenai/j/AC536E5EE2/"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
+    <title>Beli: Data Science Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York City · Python, SQL, Pandas, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
+    <title>Woven: Software Engineer, Embedded (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
+    <title>Woven: Software Engineer, Tooling (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
+    <title>Engineers Gate: Quantitative Researcher Intern</title>
+    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Quant · New York · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
+    <title>Our National Conversation: Software Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
+    <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
     <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
@@ -726,85 +806,5 @@
     <updated>2026-12-16T02:55:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167342199</id>
-    <title>Intuitive Surgical: Manufacturing Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167342199"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Hardware · Sunnyvale, CA, United States · Python, C# · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
-    <title>Skydio: Wireless Software Engineer Intern - Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"/>
-    <updated>2026-12-15T06:50:44Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:farmcreditbankoftexas:4551802009</id>
-    <title>Farm Credit Bank of Texas: Data Engineer Intern - Cloud Data Platform, ML &amp; AI</title>
-    <link href="https://job-boards.greenhouse.io/farmcreditbankoftexas/jobs/4551802009"/>
-    <updated>2026-12-15T06:50:44Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Austin, TX · Python, SQL, LLMs, AWS, GCP · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:elvp.fa.us2.oraclecloud.com:2857</id>
-    <title>City of Greeley: Intern (II-III) - AI Development and Testing</title>
-    <link href="https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857"/>
-    <updated>2026-12-15T06:50:44Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Greeley, CO, United States · Python, JavaScript</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:recruitee:guardify:2467795</id>
-    <title>Guardify: Software Engineering Intern</title>
-    <link href="https://guardify.recruitee.com/o/software-engineering-intern-1"/>
-    <updated>2026-12-15T06:50:44Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Omaha, Nebraska, United States</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:RedBull:744000167090889</id>
-    <title>Red Bull: 2027 Internship, Summer - Data Science</title>
-    <link href="https://jobs.smartrecruiters.com/RedBull/744000167090889"/>
-    <updated>2026-12-15T06:50:44Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Morristown, NJ, United States · SQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:echodyneinternships:4734264006</id>
-    <title>Echodyne: Summer Intern - Software Test Engineering 🇺🇸</title>
-    <link href="https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006"/>
-    <updated>2026-12-12T12:08:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Kirkland, WA · $38/hr · Python, Java, JavaScript, Git · sponsorship: citizens-only</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353768</id>
-    <title>Oracle: Intern Conversion - Platform Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"/>
-    <updated>2026-12-12T12:08:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $70.1k–$148.3k/yr</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:eeho.fa.us2.oraclecloud.com:353769</id>
-    <title>Oracle: Intern Conversion - Application Software Engineer</title>
-    <link href="https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"/>
-    <updated>2026-12-12T12:08:07Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · United States · $61k–$132.4k/yr</summary>
   </entry>
 </feed>
