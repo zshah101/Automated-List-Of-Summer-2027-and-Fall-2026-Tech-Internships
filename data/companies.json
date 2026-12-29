@@ -25,6 +25,11 @@
     "ats": "lever"
   },
   {
+    "name": "1five",
+    "slug": "1five",
+    "ats": "ashby"
+  },
+  {
     "name": "1Password",
     "slug": "1password",
     "ats": "ashby"
@@ -1170,6 +1175,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "All Purpose",
+    "slug": "allpurpose",
+    "ats": "ashby"
+  },
+  {
     "name": "Allegiant Air",
     "slug": "allegiantair",
     "ats": "lever"
@@ -1470,6 +1480,11 @@
     "name": "Altos Labs",
     "slug": "altoslabs",
     "ats": "greenhouse"
+  },
+  {
+    "name": "ALTREN AI",
+    "slug": "altrenai",
+    "ats": "workable"
   },
   {
     "name": "Always Compassionate Home Care",
@@ -3844,6 +3859,11 @@
     "ats": "breezy"
   },
   {
+    "name": "Beli",
+    "slug": "beli",
+    "ats": "ashby"
+  },
+  {
     "name": "Belk",
     "slug": "belk",
     "ats": "workday",
@@ -4146,6 +4166,11 @@
     "name": "Bisnow",
     "slug": "bisnow",
     "ats": "lever"
+  },
+  {
+    "name": "Bitdeer",
+    "slug": "bitdeer",
+    "ats": "breezy"
   },
   {
     "name": "BitGo",
@@ -7495,6 +7520,11 @@
     "name": "Concentric",
     "slug": "concentric",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Concept",
+    "slug": "concept",
+    "ats": "ashby"
   },
   {
     "name": "Concept Plus",
@@ -17357,6 +17387,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Lendable",
+    "slug": "zable",
+    "ats": "ashby"
+  },
+  {
     "name": "Lendbuzz",
     "slug": "lendbuzz",
     "ats": "lever"
@@ -20851,6 +20886,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Newtson Industries",
+    "slug": "newtson",
+    "ats": "ashby"
+  },
+  {
     "name": "NewYork-Presbyterian",
     "slug": "nyp",
     "ats": "workday",
@@ -22327,6 +22367,11 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "OUHealthCareers"
+  },
+  {
+    "name": "Our National Conversation",
+    "slug": "OurNationalConversation",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Oura",
@@ -30458,6 +30503,11 @@
     "site": "transperfect"
   },
   {
+    "name": "TransPerfect",
+    "slug": "transperfect",
+    "ats": "recruitee"
+  },
+  {
     "name": "TransUnion",
     "slug": "transunion",
     "ats": "workday",
@@ -31140,6 +31190,13 @@
     "ats": "workday",
     "wd": "wd108",
     "site": "Direct_Apply"
+  },
+  {
+    "name": "United Airlines",
+    "slug": "united",
+    "ats": "workday",
+    "wd": "wd108",
+    "site": "United_Airlines"
   },
   {
     "name": "United Franchise Group",
