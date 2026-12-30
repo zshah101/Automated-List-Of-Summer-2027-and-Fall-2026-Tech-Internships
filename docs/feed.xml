@@ -5,8 +5,40 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-29T20:46:27Z</updated>
+  <updated>2026-12-30T01:53:42Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
+    <title>Beli: Data Science Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · New York City · Python, SQL, Pandas, Tableau</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
+    <title>Beli: Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
+    <title>Engineers Gate: Quantitative Researcher Intern</title>
+    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Quant · New York · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
+    <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
+    <link href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59</id>
     <title>ACDS: Part-Time AI Operations Intern</title>
@@ -14,6 +46,30 @@
     <updated>2026-12-29T20:46:27Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · Lowell, AR · 15 USD/hr</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
+    <title>Woven: Software Engineer, Tooling (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
+    <title>Woven: Software Engineer, Embedded (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
+    <title>Our National Conversation: Software Development Intern</title>
+    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
+    <updated>2026-12-29T20:46:27Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:workable:altrenai:263B34D737</id>
@@ -32,62 +88,6 @@
     <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b</id>
-    <title>Beli: Software Engineer Intern - Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/Beli/6650a9e5-30e8-4742-979c-7bc3efe0845b"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · New York City · Python, TypeScript, JavaScript, Angular, Django</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
-    <title>Beli: Data Science Intern - Summer 2027</title>
-    <link href="https://jobs.ashbyhq.com/Beli/25876312-d48f-4464-bf22-3080b0ed9187"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · New York City · Python, SQL, Pandas, Tableau</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02</id>
-    <title>Woven: Software Engineer, Embedded (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Ann Arbor, MI · $30–$55/hr · C++, Docker, Linux, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296</id>
-    <title>Woven: Software Engineer, Tooling (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Ann Arbor, MI · Python, C++, Rust, JavaScript, AWS</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:engineersgate:8521152</id>
-    <title>Engineers Gate: Quantitative Researcher Intern</title>
-    <link href="https://job-boards.greenhouse.io/engineersgate/jobs/8521152"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Quant · New York · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:OurNationalConversation:744000169149440</id>
-    <title>Our National Conversation: Software Development Intern</title>
-    <link href="https://jobs.smartrecruiters.com/OurNationalConversation/744000169149440"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Los Angeles, CA, United States (Remote) · Python, JavaScript, Git</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:sharpelectronics:4562130009</id>
-    <title>Sharp Electronics: AI &amp; Automation Summer Intern 🛂</title>
-    <link href="https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009"/>
-    <updated>2026-12-29T20:46:27Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Montvale, New Jersey, United States · Python, JavaScript, LLMs · sponsorship: no-sponsorship</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
     <title>Codal: Full Stack Software Engineer Intern - Summer 2027 Internship</title>
     <link href="http://codal.jobs?gh_jid=5520773008"/>
@@ -97,7 +97,7 @@
   </entry>
   <entry>
     <id>urn:intern-engine:lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9</id>
-    <title>Cologix: Data Center AI and Software Development Intern 🛂</title>
+    <title>Cologix: Summer Internship - Data Center AI and Software Development 🛂</title>
     <link href="https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9"/>
     <updated>2026-12-29T03:57:00Z</updated>
     <category term="Summer 2027"/>
@@ -747,9 +747,9 @@
     <id>urn:intern-engine:ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333</id>
     <title>Shield AI: June 2027 Co-Op Software Engineer - Hardware Test - 6381</title>
     <link href="https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"/>
-    <updated>2026-12-16T02:55:59Z</updated>
+    <updated>2026-12-30T01:34:35Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Seattle, WA, US · $35 – $75 · Python, SQL, Bash, Linux, Git</summary>
+    <summary>Summer 2027 · Hardware · Seattle, WA, US · $35 – $75 · Python, SQL, Bash, Linux, Git · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290310004</id>
