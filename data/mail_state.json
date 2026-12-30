@@ -1,18 +1,8 @@
 {
-  "last_digest_at": "2026-12-29T03:57:56Z",
-  "last_digest_roles": 3,
+  "last_digest_at": "2026-12-30T08:56:37Z",
+  "last_digest_roles": 10,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "greenhouse:testnisc:8174090",
-    "greenhouse:testnisc:8174096",
-    "oracle:ejhp.fa.us6.oraclecloud.com:2622615",
-    "oracle:hdhl.fa.us6.oraclecloud.com:1007497",
-    "smartrecruiters:Winsupply1:3743990015014717",
-    "workday:caci:/job/King-of-Prussia-PA-US/Software-Engineering-Co-op---Fall-2026_331472",
-    "workday:caci:/job/Sterling-VA-US/DevOps-Software-Engineering-Intern---Summer-2027_331466",
-    "workday:magna:/job/Southfield-Michigan-US/Intern---Engineering-Software_R00258617",
-    "workday:mastercard:/job/OFallon-Missouri/Data-Scientist-Intern--Summer-2027---St-Louis--MO--US_R-284877",
-    "workday:philips:/job/Cambridge-US-Massachusetts-United-States/Co-op---Software-Development-Engineer--Automation----Cambridge--MA---Fall-2026_590708",
     "workday:stryker:/job/Flower-Mound-Texas/Commercial-Operations-Software-Engineering-Intern---Flower-Mound--TX_R572941",
     "greenhouse:devtechnology:8726074002",
     "greenhouse:devtechnology:8726212002",
@@ -2002,13 +1992,23 @@
     "oracle:fda.fa.us1.oraclecloud.com:3330",
     "greenhouse:codalinc:5520773008",
     "lever:cologix:c623c1e7-6951-46bf-abd7-9504ccb8c6b9",
-    "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8"
+    "lever:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
+    "ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187",
+    "ashby:beli:6650a9e5-30e8-4742-979c-7bc3efe0845b",
+    "greenhouse:engineersgate:8521152",
+    "greenhouse:sharpelectronics:4562130009",
+    "lever:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+    "lever:woven-by-toyota:2560d437-1b0f-4fdf-80be-c2e9a1b13296",
+    "lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02",
+    "smartrecruiters:OurNationalConversation:744000169149440",
+    "workable:altrenai:263B34D737",
+    "workable:altrenai:AC536E5EE2"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-29T03:57:56Z",
+      "at": "2026-12-30T08:56:37Z",
       "count": 255
     }
   ]
