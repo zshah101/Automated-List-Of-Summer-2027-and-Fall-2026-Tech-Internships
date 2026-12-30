@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-30T01:53:42Z</updated>
+  <updated>2026-12-30T08:55:43Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:ashby:beli:25876312-d48f-4464-bf22-3080b0ed9187</id>
@@ -744,14 +744,6 @@
     <summary>Winter 2027 · Hardware · Burlingame, California, United States · $38–$50/hr · Python, C++, CUDA, Linux, Verilog · status: closed</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:ashby:shield:489116f1-7611-4c12-949e-b03bfc36b333</id>
-    <title>Shield AI: June 2027 Co-Op Software Engineer - Hardware Test - 6381</title>
-    <link href="https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333"/>
-    <updated>2026-12-30T01:34:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Hardware · Seattle, WA, US · $35 – $75 · Python, SQL, Bash, Linux, Git · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:greenhouse:corcepttherapeutics:6290310004</id>
     <title>Corcept Therapeutics: Data Science &amp; Engineering Intern (Market Planning &amp; Operations)</title>
     <link href="https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004"/>
@@ -776,14 +768,6 @@
     <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:lever:questanalytics:1ae59516-1e3c-4206-b9c5-9b6bf79b63c0</id>
-    <title>Quest Analytics: Data Engineer Intern - Summer 2027 🛂</title>
-    <link href="https://jobs.lever.co/questanalytics/1ae59516-1e3c-4206-b9c5-9b6bf79b63c0"/>
-    <updated>2026-12-22T02:23:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Overland Park, KS · Python, SQL · sponsorship: no-sponsorship · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
     <title>Woven: Machine Learning Platform Engineer (Internship)</title>
     <link href="https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"/>
@@ -792,19 +776,35 @@
     <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:oracle:ewvl.fa.us8.oraclecloud.com:2164</id>
-    <title>Savannah River National Laboratory: ASPIRE Software Developer Undergraduate Intern 🇺🇸</title>
-    <link href="https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2164"/>
-    <updated>2026-12-22T22:13:26Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Aiken, SC, United States · Python, C#, SQL, Linux · sponsorship: citizens-only · status: closed</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
     <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
     <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
     <updated>2026-12-16T02:55:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
+    <updated>2026-12-16T02:55:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167342199</id>
+    <title>Intuitive Surgical: Manufacturing Software Engineering Intern</title>
+    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167342199"/>
+    <updated>2026-12-16T02:55:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Hardware · Sunnyvale, CA, United States · Python, C# · H-1B track record: ~14 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:ashby:skydio:2282be30-b1b5-41d5-b0b3-d72215338639</id>
+    <title>Skydio: Wireless Software Engineer Intern - Summer 2027</title>
+    <link href="https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639"/>
+    <updated>2026-12-15T06:50:44Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · San Mateo, California, United States · $47/hr · Python, C++, SQL · H-1B track record: ~26 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
