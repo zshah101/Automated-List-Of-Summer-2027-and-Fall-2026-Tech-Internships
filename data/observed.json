@@ -5120,6 +5120,18 @@
     }
    }
   },
+  "nuro": {
+   "name": "Nuro",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-12-30",
+     "role_ids": [
+      "greenhouse:nuro:8470421"
+     ],
+     "count": 1
+    }
+   }
+  },
   "nvidia": {
    "name": "NVIDIA",
    "cycles": {
@@ -7943,5 +7955,5 @@
    }
   }
  },
- "updated_at": "2026-12-30T23:02:53Z"
+ "updated_at": "2026-12-31T03:54:48Z"
 }

@@ -5,15 +5,15 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-30T23:02:53Z</updated>
+  <updated>2026-12-31T03:54:48Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd</id>
-    <title>Woven: Software Engineer, Full Stack (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd"/>
-    <updated>2026-12-30T23:02:53Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Ann Arbor, MI · Python, TypeScript, JavaScript, SQL, React</summary>
+    <id>urn:intern-engine:greenhouse:nuro:8470421</id>
+    <title>Nuro: 2027 Summer Intern, Embedded Software Engineer</title>
+    <link href="https://nuro.ai/careersitem?gh_jid=8470421"/>
+    <updated>2026-12-31T03:54:48Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Mountain View, California (HQ) · C++ · H-1B track record: ~137 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:asteraearlycareer2027:4767506005</id>
@@ -22,6 +22,14 @@
     <updated>2026-12-30T23:02:53Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · San Jose, CA · $35/hr · H-1B track record: ~29 approvals (FY2022–2023)</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd</id>
+    <title>Woven: Software Engineer, Full Stack (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/8a2a89e6-21ea-48ae-b62e-fec680b8aedd"/>
+    <updated>2026-12-30T23:02:53Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Software · Ann Arbor, MI · Python, TypeScript, JavaScript, SQL, React</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1</id>
@@ -635,17 +643,17 @@
     <id>urn:intern-engine:greenhouse:schonfeld:8498386</id>
     <title>Schonfeld: 2027 Quantitative Research Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498386"/>
-    <updated>2026-12-17T21:03:28Z</updated>
+    <updated>2026-12-31T03:39:42Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States</summary>
+    <summary>Summer 2027 · Quant · Greenwich, Connecticut, United States · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:schonfeld:8498389</id>
     <title>Schonfeld: 2027 Software Engineering Intern</title>
     <link href="https://job-boards.greenhouse.io/schonfeld/jobs/8498389"/>
-    <updated>2026-12-17T21:03:28Z</updated>
+    <updated>2026-12-31T03:39:42Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL</summary>
+    <summary>Summer 2027 · Software · Greenwich, Connecticut, United States · C#, SQL · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com:42891</id>
@@ -726,14 +734,6 @@
     <updated>2026-12-17T03:02:33Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · San Francisco, CA · Python, PyTorch, TensorFlow, LLMs, Computer Vision</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:greenhouse:smartsheetjobads:8497149</id>
-    <title>Smartsheet: Software Engineering Internship - Create, Onboarding &amp; Learning Team</title>
-    <link href="https://job-boards.greenhouse.io/smartsheetjobads/jobs/8497149"/>
-    <updated>2026-12-22T02:23:35Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Software · Bellevue, WA, USA · Python, Java, TypeScript, JavaScript, Kotlin · status: closed · H-1B track record: ~70 approvals (FY2022–2023)</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:amazon:amazon:10631376</id>
