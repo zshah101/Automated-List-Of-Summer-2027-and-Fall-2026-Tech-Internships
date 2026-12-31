@@ -1,14 +1,8 @@
 {
-  "last_digest_at": "2026-12-30T08:56:37Z",
-  "last_digest_roles": 10,
+  "last_digest_at": "2026-12-31T12:28:23Z",
+  "last_digest_roles": 6,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:stryker:/job/Flower-Mound-Texas/Commercial-Operations-Software-Engineering-Intern---Flower-Mound--TX_R572941",
-    "greenhouse:devtechnology:8726074002",
-    "greenhouse:devtechnology:8726212002",
-    "greenhouse:devtechnology:8726259002",
-    "greenhouse:devtechnology:8728292002",
-    "workday:aoins:/job/Lansing-MI/Business-Intelligence-Developer-Internship---Summer-2027_R_14417",
     "workday:genpt:/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235",
     "workday:genpt:/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029236",
     "workday:genpt:/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238",
@@ -2002,13 +1996,19 @@
     "lever:woven-by-toyota:a732926c-44b0-460a-81da-e68eb4e73f02",
     "smartrecruiters:OurNationalConversation:744000169149440",
     "workable:altrenai:263B34D737",
-    "workable:altrenai:AC536E5EE2"
+    "workable:altrenai:AC536E5EE2",
+    "greenhouse:nuro:8470421",
+    "greenhouse:asteraearlycareer2027:4767506005",
+    "lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
+    "rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1",
+    "rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706",
+    "rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-30T08:56:37Z",
+      "at": "2026-12-31T12:28:23Z",
       "count": 255
     }
   ]
