@@ -5961,6 +5961,13 @@
     "site": "CBC_Radio-Canada_Jobs"
   },
   {
+    "name": "Cbha",
+    "slug": "cbha.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "cbha.fa.us2.oraclecloud.com",
+    "site": "CX_1"
+  },
+  {
     "name": "Cboe",
     "slug": "cboe",
     "ats": "workday",
@@ -8286,6 +8293,13 @@
     "site": "CSL_External"
   },
   {
+    "name": "Cspire Telapex",
+    "slug": "cspire-telapex",
+    "ats": "workday",
+    "wd": "wd12",
+    "site": "internships"
+  },
+  {
     "name": "CTB",
     "slug": "emsl.fa.us2.oraclecloud.com",
     "ats": "oracle",
@@ -9805,6 +9819,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "apply"
+  },
+  {
+    "name": "Ebfr",
+    "slug": "ebfr.fa.us2.oraclecloud.com",
+    "ats": "oracle",
+    "host": "ebfr.fa.us2.oraclecloud.com",
+    "site": "CX_3001"
   },
   {
     "name": "Echo Global Logistics",
@@ -19604,6 +19625,13 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "universityrecruiting"
+  },
+  {
+    "name": "Mii",
+    "slug": "mii",
+    "ats": "workday",
+    "wd": "wd5",
+    "site": "csm"
   },
   {
     "name": "Mikata Health",
