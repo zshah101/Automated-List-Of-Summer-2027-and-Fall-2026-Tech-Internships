@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2026-12-31T20:30:47Z</updated>
+  <updated>2027-01-01T01:55:57Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:greenhouse:samsungresearchamericainternship:9001225002</id>
@@ -688,14 +688,6 @@
     <summary>Not stated · Data &amp; ML/AI · Charlotte, NC, United States · Python, SQL, LLMs, Azure, Git · sponsorship: citizens-only</summary>
   </entry>
   <entry>
-    <id>urn:intern-engine:smartrecruiters:Intuitive:744000167742699</id>
-    <title>Intuitive Surgical: Software Engineering Intern</title>
-    <link href="https://jobs.smartrecruiters.com/Intuitive/744000167742699"/>
-    <updated>2026-12-22T09:03:46Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Software · Sunnyvale, CA, United States · Python, C++, Kubernetes, Docker, Linux · status: closed · H-1B track record: ~14 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
     <id>urn:intern-engine:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306</id>
     <title>Honeywell: Full Stack Software Engineer Co-op - Masters (Atlanta, GA)</title>
     <link href="https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/159306"/>
@@ -806,5 +798,13 @@
     <updated>2026-12-16T02:55:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
+    <title>Woven: Machine Learning Platform Engineer (Internship)</title>
+    <link href="https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"/>
+    <updated>2026-12-16T02:55:59Z</updated>
+    <category term="Not stated"/>
+    <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
   </entry>
 </feed>
