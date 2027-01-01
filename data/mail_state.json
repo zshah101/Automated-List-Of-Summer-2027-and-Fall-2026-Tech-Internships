@@ -1,11 +1,8 @@
 {
-  "last_digest_at": "2026-12-31T12:28:23Z",
-  "last_digest_roles": 6,
+  "last_digest_at": "2027-01-01T18:28:44Z",
+  "last_digest_roles": 3,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:genpt:/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029235",
-    "workday:genpt:/job/Birmingham-AL-USA/Software-Engineer---QA-Analyst-Intern_R26_0000029236",
-    "workday:genpt:/job/Birmingham-AL-USA/Web-Developer-Intern_R26_0000029238",
     "workday:ingredion:/job/Westchester-IL/AI---Data-Scientist-Intern_Req-40007-1",
     "workday:trwd:/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218",
     "workday:usfoods:/job/Rosemont-IL/Intern---AI-Automation--Hybrid--Onsite---Remote-_R282109",
@@ -2002,13 +1999,16 @@
     "lever:woven-by-toyota:8a2a89e6-21ea-48ae-b62e-fec680b8aedd",
     "rippling:loop:0919abc2-5aad-45ef-8139-da04aea0d0b1",
     "rippling:loop:16667b24-c2c9-4d08-813c-00a8339ae706",
-    "rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe"
+    "rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
+    "oracle:ebfr.fa.us2.oraclecloud.com:11988",
+    "greenhouse:samsungresearchamericainternship:9001225002",
+    "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2026-12-31T12:28:23Z",
+      "at": "2027-01-01T18:28:44Z",
       "count": 255
     }
   ]
