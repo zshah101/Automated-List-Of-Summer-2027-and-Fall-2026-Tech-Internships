@@ -5,8 +5,32 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2027-01-02T14:20:36Z</updated>
+  <updated>2027-01-02T19:41:40Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
+  <entry>
+    <id>urn:intern-engine:oracle:elhe.fa.us8.oraclecloud.com:2517</id>
+    <title>Elhe: Embedded Software Engineering Intern - Summer 2027 🛂</title>
+    <link href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517"/>
+    <updated>2027-01-02T19:41:40Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Software · Idaho Falls, ID, United States · $26.94/hr · Python, C++, MATLAB · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:elhe.fa.us8.oraclecloud.com:2502</id>
+    <title>Elhe: Cybersecurity Awareness Program Intern - Summer 2027 🛂</title>
+    <link href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2502"/>
+    <updated>2027-01-02T19:41:40Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Idaho Falls, ID, United States · $26.94/hr · sponsorship: no-sponsorship</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:oracle:elhe.fa.us8.oraclecloud.com:2093</id>
+    <title>Elhe: Cyber Security Research Intern - Summer 2027 🛂</title>
+    <link href="https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2093"/>
+    <updated>2027-01-02T19:41:40Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Security · Idaho Falls, ID, United States · $26.94/hr · sponsorship: no-sponsorship</summary>
+  </entry>
   <entry>
     <id>urn:intern-engine:oracle:ebfr.fa.us2.oraclecloud.com:11988</id>
     <title>Ebfr: 2027 Software Engineering Intern</title>
@@ -782,29 +806,5 @@
     <updated>2026-12-16T02:55:59Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Data &amp; ML/AI · New York, New York, United States · 22 USD/hr · Python, Java, JavaScript, LLMs, GraphQL</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:woven-by-toyota:bdfc9bba-b623-4c73-a45e-88341a15bc4c</id>
-    <title>Woven: Machine Learning Platform Engineer (Internship)</title>
-    <link href="https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Not stated"/>
-    <summary>Not stated · Data &amp; ML/AI · Palo Alto, CA · $30–$55/hr · Python, Go, AWS, GCP, Kubernetes</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:oracle:ibwujb.fa.ocs.oraclecloud.com:11333</id>
-    <title>Ralliant: AI Product Quality &amp; Innovation Intern (Summer 2027)</title>
-    <link href="https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
-    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
-    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
-    <updated>2026-12-16T02:55:59Z</updated>
-    <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>

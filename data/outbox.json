@@ -1,6 +1,16 @@
 {
   "pending": {
-    "discord": [],
-    "telegram": []
+    "discord": [
+      "oracle:elhe.fa.us8.oraclecloud.com:2517",
+      "oracle:elhe.fa.us8.oraclecloud.com:2502",
+      "oracle:elhe.fa.us8.oraclecloud.com:2093",
+      "greenhouse:brex:8936403002"
+    ],
+    "telegram": [
+      "oracle:elhe.fa.us8.oraclecloud.com:2517",
+      "oracle:elhe.fa.us8.oraclecloud.com:2502",
+      "oracle:elhe.fa.us8.oraclecloud.com:2093",
+      "greenhouse:brex:8936403002"
+    ]
   }
 }

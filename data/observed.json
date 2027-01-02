@@ -2317,6 +2317,20 @@
     }
    }
   },
+  "elhe": {
+   "name": "Elhe",
+   "cycles": {
+    "Summer 2027": {
+     "first_posted": "2026-09-22",
+     "role_ids": [
+      "oracle:elhe.fa.us8.oraclecloud.com:2093",
+      "oracle:elhe.fa.us8.oraclecloud.com:2502",
+      "oracle:elhe.fa.us8.oraclecloud.com:2517"
+     ],
+     "count": 3
+    }
+   }
+  },
   "ellipsis labs": {
    "name": "Ellipsis Labs",
    "cycles": {
@@ -7968,5 +7982,5 @@
    }
   }
  },
- "updated_at": "2027-01-02T14:20:36Z"
+ "updated_at": "2027-01-02T19:41:40Z"
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T14:20:36Z",
- "data_as_of": "2027-01-02T14:20:36Z",
- "rendered_at": "2027-01-02T14:20:36Z",
+ "generated_at": "2027-01-02T19:41:40Z",
+ "data_as_of": "2027-01-02T19:41:40Z",
+ "rendered_at": "2027-01-02T19:41:40Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -929,25 +929,6 @@
    "days_until": -130,
    "status": "open",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
-   }
-  },
-  {
-   "company": "Verkada",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -130,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -2856,6 +2837,25 @@
    }
   },
   {
+   "company": "Elhe",
+   "last_cycle_posted": "",
+   "posted_on": "2026-09-22",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-09-22",
+   "days_until": -102,
+   "status": "open",
+   "url": "https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-09-22"
+   }
+  },
+  {
    "company": "ABB",
    "last_cycle_posted": "",
    "posted_on": "2026-09-24",
@@ -3882,25 +3882,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -68,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "onsemi",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4487,6 +4468,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-10"
+   }
+  },
+  {
+   "company": "Brex",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-11",
+   "days_until": -52,
+   "status": "open",
+   "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-11"
    }
   },
   {
@@ -8229,6 +8229,25 @@
    }
   },
   {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -130,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
    "company": "Verisk",
    "last_cycle_posted": "",
    "posted_on": "2026-08-26",
@@ -10623,6 +10642,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -68,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -10965,25 +11003,6 @@
    }
   },
   {
-   "company": "Brex",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-11",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-11",
-   "days_until": -52,
-   "status": "dropped",
-   "url": "",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-11"
-   }
-  },
-  {
    "company": "EP Wealth Advisors",
    "last_cycle_posted": "",
    "posted_on": "2026-11-11",
@@ -11269,5 +11288,5 @@
    }
   }
  ],
- "count": 593
+ "count": 594
 }
