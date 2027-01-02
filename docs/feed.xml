@@ -5,7 +5,7 @@
   <subtitle>Auto-detected internships, newest finds first.</subtitle>
   <link href="https://zshah101.github.io/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships/feed.xml" rel="self"/>
   <link href="https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships"/>
-  <updated>2027-01-02T06:26:23Z</updated>
+  <updated>2027-01-02T14:20:36Z</updated>
   <author><name>Internship Engine</name><uri>https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships</uri></author>
   <entry>
     <id>urn:intern-engine:oracle:ebfr.fa.us2.oraclecloud.com:11988</id>
@@ -147,9 +147,9 @@
     <id>urn:intern-engine:workable:altrenai:AC536E5EE2</id>
     <title>ALTREN AI: AI Data Science Intern (MAQR) - Summer 2027</title>
     <link href="https://apply.workable.com/altrenai/j/AC536E5EE2/"/>
-    <updated>2026-12-29T20:46:27Z</updated>
+    <updated>2027-01-02T14:20:36Z</updated>
     <category term="Summer 2027"/>
-    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas</summary>
+    <summary>Summer 2027 · Data &amp; ML/AI · Santa Monica, California, United States · $50/hr · Python, PyTorch, TensorFlow, scikit-learn, Pandas · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:greenhouse:codalinc:5520773008</id>
@@ -462,14 +462,6 @@
     <updated>2026-12-20T05:08:03Z</updated>
     <category term="Not stated"/>
     <summary>Not stated · Security · New York, NY · LLMs · H-1B track record: ~52 approvals (FY2022–2023)</summary>
-  </entry>
-  <entry>
-    <id>urn:intern-engine:lever:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e</id>
-    <title>Exowatt: Physical Systems &amp; AI Spring Intern (Austin)</title>
-    <link href="https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e"/>
-    <updated>2026-12-19T13:27:26Z</updated>
-    <category term="Spring 2027"/>
-    <summary>Spring 2027 · Data &amp; ML/AI · Austin, TX · Git · status: closed</summary>
   </entry>
   <entry>
     <id>urn:intern-engine:ashby:kira:d2bdaa5d-e8b1-4605-b23c-e34019611e5e</id>
@@ -806,5 +798,13 @@
     <updated>2026-12-16T02:55:59Z</updated>
     <category term="Summer 2027"/>
     <summary>Summer 2027 · Data &amp; ML/AI · Beaverton, OR, United States · Python</summary>
+  </entry>
+  <entry>
+    <id>urn:intern-engine:smartrecruiters:AbbVie:3743990017463056</id>
+    <title>AbbVie: 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern</title>
+    <link href="https://jobs.smartrecruiters.com/AbbVie/3743990017463056"/>
+    <updated>2026-12-16T02:55:59Z</updated>
+    <category term="Summer 2027"/>
+    <summary>Summer 2027 · Data &amp; ML/AI · North Chicago, IL, United States (Hybrid) · Python, HTML/CSS · H-1B track record: ~303 approvals (FY2022–2023)</summary>
   </entry>
 </feed>
