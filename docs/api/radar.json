@@ -1,7 +1,7 @@
 {
- "generated_at": "2027-01-02T00:24:47Z",
- "data_as_of": "2027-01-02T00:24:47Z",
- "rendered_at": "2027-01-02T00:24:47Z",
+ "generated_at": "2027-01-02T06:26:23Z",
+ "data_as_of": "2027-01-02T06:26:23Z",
+ "rendered_at": "2027-01-02T06:26:23Z",
  "cycle": "Summer 2027",
  "source": "https://github.com/zshah101/Automated-List-Of-Summer-2027-and-Fall-2026-Tech-Internships",
  "companies": [
@@ -136,25 +136,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-06-10"
-   }
-  },
-  {
-   "company": "Voloridge",
-   "last_cycle_posted": "",
-   "posted_on": "2026-06-11",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-06-11",
-   "days_until": -205,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-06-11"
    }
   },
   {
@@ -929,25 +910,6 @@
    "days_until": -130,
    "status": "open",
    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/155522",
-   "note": "fall opening",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-08-25"
-   }
-  },
-  {
-   "company": "Verkada",
-   "last_cycle_posted": "",
-   "posted_on": "2026-08-25",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-08-25",
-   "days_until": -130,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
    "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
@@ -3037,7 +2999,7 @@
    "expected": "2026-10-01",
    "days_until": -93,
    "status": "open",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8138090",
    "note": "opens late summer for next year",
    "provenance": {
     "type": "engine-observed",
@@ -3901,25 +3863,6 @@
    }
   },
   {
-   "company": "Hive Financial Systems",
-   "last_cycle_posted": "",
-   "posted_on": "2026-10-26",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-10-26",
-   "days_until": -68,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-10-26"
-   }
-  },
-  {
    "company": "onsemi",
    "last_cycle_posted": "",
    "posted_on": "2026-10-26",
@@ -4620,25 +4563,6 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-12"
-   }
-  },
-  {
-   "company": "ICONIQ Capital",
-   "last_cycle_posted": "",
-   "posted_on": "2026-11-13",
-   "precision": "day",
-   "rolling": false,
-   "confidence": "verified",
-   "source": "engine",
-   "expected": "2026-11-13",
-   "days_until": -50,
-   "status": "open",
-   "url": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8386455",
-   "note": "",
-   "provenance": {
-    "type": "engine-observed",
-    "cycle": "Summer 2027",
-    "observed_on": "2026-11-13"
    }
   },
   {
@@ -7545,6 +7469,25 @@
    }
   },
   {
+   "company": "Voloridge",
+   "last_cycle_posted": "",
+   "posted_on": "2026-06-11",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-06-11",
+   "days_until": -205,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-06-11"
+   }
+  },
+  {
    "company": "Quantiq",
    "last_cycle_posted": "",
    "posted_on": "2026-06-17",
@@ -8241,6 +8184,25 @@
    "status": "dropped",
    "url": "",
    "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-08-25"
+   }
+  },
+  {
+   "company": "Verkada",
+   "last_cycle_posted": "",
+   "posted_on": "2026-08-25",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-08-25",
+   "days_until": -130,
+   "status": "dropped",
+   "url": "",
+   "note": "fall opening",
    "provenance": {
     "type": "engine-observed",
     "cycle": "Summer 2027",
@@ -10623,6 +10585,25 @@
    }
   },
   {
+   "company": "Hive Financial Systems",
+   "last_cycle_posted": "",
+   "posted_on": "2026-10-26",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-10-26",
+   "days_until": -68,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-10-26"
+   }
+  },
+  {
    "company": "Commonwealth Fusion Systems",
    "last_cycle_posted": "",
    "posted_on": "2026-10-27",
@@ -11038,6 +11019,25 @@
     "type": "engine-observed",
     "cycle": "Summer 2027",
     "observed_on": "2026-11-11"
+   }
+  },
+  {
+   "company": "ICONIQ Capital",
+   "last_cycle_posted": "",
+   "posted_on": "2026-11-13",
+   "precision": "day",
+   "rolling": false,
+   "confidence": "verified",
+   "source": "engine",
+   "expected": "2026-11-13",
+   "days_until": -50,
+   "status": "dropped",
+   "url": "",
+   "note": "",
+   "provenance": {
+    "type": "engine-observed",
+    "cycle": "Summer 2027",
+    "observed_on": "2026-11-13"
    }
   },
   {
