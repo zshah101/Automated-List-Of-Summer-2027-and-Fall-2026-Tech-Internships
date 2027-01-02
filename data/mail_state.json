@@ -1,11 +1,8 @@
 {
-  "last_digest_at": "2027-01-01T18:28:44Z",
+  "last_digest_at": "2027-01-02T19:42:25Z",
   "last_digest_roles": 3,
   "last_digest_sent": 255,
   "sent_role_ids": [
-    "workday:ingredion:/job/Westchester-IL/AI---Data-Scientist-Intern_Req-40007-1",
-    "workday:trwd:/job/Fort-Worth-TX/Summer-2027-Infrastructure-Engineering-Intern--T036-_JR100218",
-    "workday:usfoods:/job/Rosemont-IL/Intern---AI-Automation--Hybrid--Onsite---Remote-_R282109",
     "workday:usfoods:/job/Rosemont-IL/Intern---Cybersecurity-Operations--Hybrid--Onsite---Remote-_R282117",
     "workday:usfoods:/job/Rosemont-IL/Intern---Cybersecurity-Risk--Hybrid--Onsite---Remote-_R282118",
     "workday:usfoods:/job/Rosemont-IL/Intern---Data-Analyst--Hybrid--Onsite---Remote-_R282121",
@@ -2002,13 +1999,16 @@
     "rippling:loop:7acccfe9-1876-46a5-b8d3-c83fd0451cbe",
     "oracle:ebfr.fa.us2.oraclecloud.com:11988",
     "greenhouse:samsungresearchamericainternship:9001225002",
-    "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028"
+    "oracle:fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com:388028",
+    "oracle:elhe.fa.us8.oraclecloud.com:2093",
+    "oracle:elhe.fa.us8.oraclecloud.com:2502",
+    "oracle:elhe.fa.us8.oraclecloud.com:2517"
   ],
   "last_digest_failed": 0,
   "subscribers_total": 255,
   "send_attempts": [
     {
-      "at": "2027-01-01T18:28:44Z",
+      "at": "2027-01-02T19:42:25Z",
       "count": 255
     }
   ]
