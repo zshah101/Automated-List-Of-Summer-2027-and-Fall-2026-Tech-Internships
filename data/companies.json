@@ -10054,6 +10054,13 @@
     "ats": "lever"
   },
   {
+    "name": "Elhe",
+    "slug": "elhe.fa.us8.oraclecloud.com",
+    "ats": "oracle",
+    "host": "elhe.fa.us8.oraclecloud.com",
+    "site": "CX_1002"
+  },
+  {
     "name": "Eli Health",
     "slug": "eli",
     "ats": "ashby"
@@ -11335,6 +11342,11 @@
     "name": "Fellow",
     "slug": "fellowai",
     "ats": "ashby"
+  },
+  {
+    "name": "Femsa",
+    "slug": "FEMSA",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Fenwick & West",
@@ -26330,6 +26342,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "SantanderCareers"
+  },
+  {
+    "name": "Sapitbusinesssysteme",
+    "slug": "SAPITBusinessSysteme",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Saputo",
